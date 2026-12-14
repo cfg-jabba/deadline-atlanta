@@ -179,10 +179,10 @@ function makeNormals(d, ground) {
 // ---------------------------------------------------------------- render tiers
 // h: internal height cap, dyn: dynamic resolution range. maxl: lights per grid cell.
 export const TIERS = {
-  potato: { id: 'potato', label: 'POTATO', desc: 'lowest cost: no shadows, no post', h: 400, dyn: [0.6, 1], linear: false, shadow: 0, taps: 0, maxl: 4, spec: false, detail: false, ao: 0, vol: 0, bloom: 0, haze: false, fxaa: false, soft: false, spot: 0, post: 'simple', pixel: false, flatn: false },
+  potato: { id: 'potato', label: 'POTATO', desc: 'lowest cost: no shadows, no post', h: 720, dyn: [0.8, 1], linear: false, shadow: 0, taps: 0, maxl: 4, spec: false, detail: false, ao: 0, vol: 0, bloom: 0, haze: false, fxaa: false, soft: false, spot: 0, post: 'simple', pixel: false, flatn: false },
   retro: { id: 'retro', label: 'RETRO', desc: 'the original 270p pixel look', h: 0, dyn: null, linear: false, shadow: 1024, taps: 1, maxl: 8, spec: false, detail: false, ao: 0, vol: 0, bloom: 0, haze: false, fxaa: false, soft: false, spot: 0, post: 'retro', pixel: true, flatn: true },
-  ps3: { id: 'ps3', label: 'PS3', desc: '720p HDR, bloom, shadows, AO, haze', h: 720, dyn: [0.6, 1], linear: true, shadow: 1024, taps: 4, maxl: 16, spec: true, detail: true, ao: 8, vol: 6, bloom: 5, haze: true, fxaa: true, soft: true, spot: 0, post: 'cine', pixel: false, flatn: false },
-  high: { id: 'high', label: 'HIGH', desc: 'native res, 2K shadows, shadowed flashlight', h: 1440, dyn: [0.7, 1], linear: true, shadow: 2048, taps: 8, maxl: 16, spec: true, detail: true, ao: 12, vol: 10, bloom: 6, haze: true, fxaa: true, soft: true, spot: 1024, post: 'cine', pixel: false, flatn: false },
+  ps3: { id: 'ps3', label: 'PS3', desc: '1080p HDR, bloom, shadows, AO, haze', h: 1080, dyn: [0.85, 1], linear: true, shadow: 1024, taps: 4, maxl: 16, spec: true, detail: true, ao: 8, vol: 6, bloom: 5, haze: true, fxaa: true, soft: true, spot: 0, post: 'cine', pixel: false, flatn: false },
+  high: { id: 'high', label: 'HIGH', desc: 'native res, 2K shadows, shadowed flashlight', h: 2160, dyn: [0.9, 1], linear: true, shadow: 2048, taps: 8, maxl: 16, spec: true, detail: true, ao: 12, vol: 10, bloom: 6, haze: true, fxaa: true, soft: true, spot: 1024, post: 'cine', pixel: false, flatn: false },
 };
 const LADDER = ['potato', 'ps3', 'high'];        // auto steps along this; RETRO is a style, never picked by auto
 const GRID = 64, CELL = 2, MAXLIGHTS = 255;

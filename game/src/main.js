@@ -12,6 +12,16 @@ import { loadDZA, Rig, Animator } from './anim.js';
 const DEV = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
 const canvas = document.getElementById('gl');
 const R = new Renderer(canvas), A = new Audio(), I = new Input(canvas), pad = new Pad(I);
+// held weapons: the arsenal models, one per weapon id (+X forward, grip at the origin), drawn in the rider's right hand
+const GUNS = {};
+for (const id of Object.keys(WEAPONS)) loadDZM(`assets/models/weapons/${id}.dzm`).then((d) => { GUNS[id] = R.addMesh(d); }).catch(() => {});
+// the right hand's grip point in rig space: 7 cm past the wrist along the forearm line, posed
+function handGrip(an) {
+  const rg = an.rig, h = rg.idx['hand.R'], f = rg.idx['forearm.R']; if (h == null || f == null || !an.pg) return null;
+  const H = rg.head, Rg = an.Rg, pg = an.pg, g = h * 9; let dx = H[h * 3] - H[f * 3], dy = H[h * 3 + 1] - H[f * 3 + 1], dz = H[h * 3 + 2] - H[f * 3 + 2];
+  const l = Math.hypot(dx, dy, dz) || 1; dx *= 0.07 / l; dy *= 0.07 / l; dz *= 0.07 / l;
+  return [pg[h * 3] + Rg[g] * dx + Rg[g + 1] * dy + Rg[g + 2] * dz, pg[h * 3 + 1] + Rg[g + 3] * dx + Rg[g + 4] * dy + Rg[g + 5] * dz, pg[h * 3 + 2] + Rg[g + 6] * dx + Rg[g + 7] * dy + Rg[g + 8] * dz];
+}
 // internal render height. HD is the default; CLASSIC is the old chunky-pixel look, kept only as an option
 const QUALITY = { potato: 360, classic: 270, crisp: 540, hd: 900 };
 const save = Object.assign({ scrip: 0, unlocked: [], wins: 0, best: 0, runs: 0, m666: false, hero: 'lonely', skin: 'street' }, JSON.parse(localStorage.getItem('deadline_save') || '{}'));
@@ -93,6 +103,13 @@ function newGame(opts) {
 function menuScene() {
   menuGame = new Game(eng, { hero: save.hero, seed: 1337 + (Date.now() / 86400000 | 0) });
   menuGame.admin.god = true; menuGame.admin.spawnMul = 0.5; menuGame.radioQ = []; menuGame.menu = true;
+  // the title shot looks from the south (+z), 8-9 m out and 2.7 m left. Stand the rider where that whole corridor is open
+  // street, so no pole, car or wall fills the frame (the owner: "menu screen still stupid fucked up").
+  { const p = menuGame.p, wd = menuGame.world;
+    const clear = (x, z) => { for (let dz = -1.5; dz <= 10.5; dz += 0.5) for (let dx = -5.5; dx <= 1.5; dx += 0.5) if (wd.solid(x + dx, z + dz)) return false; return true; };
+    if (!clear(p.x, p.z)) { let best = null;
+      for (let r = 2; r <= 60 && !best; r += 2) for (let a = 0; a < 6.283 && !best; a += 0.39) { const x = p.x + Math.cos(a) * r, z = p.z + Math.sin(a) * r; if (x > 8 && z > 8 && x < 376 && z < 360 && clear(x, z)) best = [x, z]; }
+      if (best) { p.x = best[0]; p.z = best[1]; } } }
   game = null; setupWorldMeshes(menuGame);
 }
 
@@ -240,6 +257,9 @@ function draw(g, dt, time) {
         reloadDur: edge(p, '_rlA', p.reloadT) || edge(p, '_bdA', p.bandT), dashDur: edge(p, '_dsA', p.dashT), hit, dead: down,
         select: !game && !aiming && p.reloadT <= 0 });
       R.instSkin(set.skin, R.pose(pal), p.x, (p.y || 0), p.z, an.bodyYaw, HS, HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
+      { const gun = GUNS[p.weapon], hp = gun && !down && handGrip(an);   // the gun in his right hand, pointing down the aim
+        if (hp) { const c = Math.cos(an.bodyYaw), sn = Math.sin(an.bodyYaw), mx = hp[0] * HS, my = hp[1] * HS, mz = hp[2] * HS;
+          const GS = HS * 1.8; R.inst(gun, p.x + mx * c - mz * sn, (p.y || 0) + my, p.z + mx * sn + mz * c, p.face, GS, GS, GS); } }   // 1.8x: a real 23 cm pistol vanishes from the play camera
       R.rim(set.skin, game ? 1 : 0.7);          // hero back-light (engine.js): an all-black fit still cuts a silhouette
       R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5.5, 0.85, 0.9, 1, 0.9);   // the lead's hero key light
     } else if (hm) {
