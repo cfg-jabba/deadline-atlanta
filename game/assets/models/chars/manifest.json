@@ -1,6 +1,42 @@
 {
  "models": [
   {
+   "id": "a_opium",
+   "group": "crew",
+   "frames": {
+    "idle": "a_opium_idle.dzm",
+    "walkA": "a_opium_walkA.dzm",
+    "walkB": "a_opium_walkB.dzm",
+    "attack": "a_opium_attack.dzm"
+   },
+   "height": 1.816,
+   "tris": 12004,
+   "grip_r": {
+    "idle": [
+     0.06,
+     0.808,
+     0.272
+    ],
+    "walkA": [
+     0.288,
+     0.903,
+     0.237
+    ],
+    "walkB": [
+     -0.212,
+     0.821,
+     0.233
+    ],
+    "attack": [
+     0.563,
+     1.482,
+     -0.028
+    ]
+   },
+   "source": "sheet A row 1 col 1",
+   "grade": 0.7
+  },
+  {
    "id": "a_trader",
    "group": "npc",
    "frames": {
@@ -9,28 +45,28 @@
     "walkB": "a_trader_walkB.dzm",
     "attack": "a_trader_attack.dzm"
    },
-   "height": 1.825,
-   "tris": 4000,
+   "height": 1.812,
+   "tris": 8004,
    "grip_r": {
     "idle": [
-     -0.028,
-     0.817,
-     0.278
+     0.051,
+     0.812,
+     0.282
     ],
     "walkA": [
-     0.377,
-     0.983,
-     0.265
+     0.277,
+     0.883,
+     0.249
     ],
     "walkB": [
-     -0.239,
-     0.821,
-     0.255
+     -0.218,
+     0.804,
+     0.241
     ],
     "attack": [
-     0.515,
-     1.495,
-     -0.014
+     0.541,
+     1.469,
+     -0.031
     ]
    },
    "source": "sheet A row 3 col 4",
