@@ -45,6 +45,7 @@ export const BOX_POOL = ['smg', 'smg', 'shotgun', 'shotgun', 'hmg', 'stake', 'st
 // t = run time minutes; hp scales on spawn
 export const ENEMIES = {
   walker:  { hp: 34, speed: [2.0, 3.0], dmg: 9, r: 0.45, xp: 1, cash: 5, scale: 1, groan: true },
+  dancer:  { hp: 28, speed: [4.4, 5.2], dmg: 8, r: 0.4, xp: 3, cash: 30, scale: 0.95 },
   runner:  { hp: 24, speed: [5.0, 5.8], dmg: 7, r: 0.4, xp: 2, cash: 7, scale: 0.95, tint: [.6, .48, .44] },
   brute:   { hp: 320, speed: [1.7, 2.0], dmg: 24, r: 0.9, xp: 8, cash: 35, scale: 1.55, tint: [.07, .07, .09], elite: true },
   bloater: { hp: 70, speed: [1.6, 1.9], dmg: 6, r: 0.75, xp: 3, cash: 12, scale: 1.25, wide: 1.5, tint: [.85, .68, .08], burst: true },

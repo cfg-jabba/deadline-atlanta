@@ -341,7 +341,7 @@ export class Game {
   }
   moveCircle(o, dx, dz, rad) {
     const wd = this.world, roof = this.onRoof();
-    const blocked = (x, z) => !roof && (wd.solid(x - rad, z - rad) || wd.solid(x + rad, z - rad) || wd.solid(x - rad, z + rad) || wd.solid(x + rad, z + rad));
+    const blocked = (x, z) => !roof && wd.hitCircle(x, z, rad);   // circle vs the exact rects, so you slide along walls and fit between posts
     if (!blocked(o.x + dx, o.z)) o.x += dx;
     if (!blocked(o.x, o.z + dz)) o.z += dz;
   }
@@ -629,6 +629,16 @@ export class Game {
     }
     if (d.boss) { this.shout('THE COUNT IS DUST', '#f33', true); p.score += 50000; this.pendingCards = (this.pendingCards || 0) + 2; this.slowmo = 1; this.blast(z.x, z.z, 10, 300, true); }
   }
+  clubCheck() {
+    const b = this.world.club; if (!b || b.woke) return;
+    const cx = (b.x0 + b.x1) / 2, cz = (b.z0 + b.z1) / 2;
+    if (Math.hypot(this.p.x - cx, this.p.z - cz) > 34) return;
+    b.woke = true; const r = this.r, NEON = [[1, .2, .75], [.65, .25, 1], [1, .75, .2], [.2, .9, 1]];
+    const dx = b.front === 3 ? b.x0 - 2 : b.front === 1 ? b.x1 + 2 : cx, dz = b.front === 0 ? b.z1 + 2 : b.front === 2 ? b.z0 - 2 : cz;
+    for (let i = 0; i < 12; i++) { const z = this.spawnAt('dancer', dx + r.range(-3, 3), dz + r.range(-5, 5)); z.shirt = NEON[i % 4]; z.hp = z.maxHp = ENEMIES.dancer.hp * (1 + this.t / 60 * 0.1); }
+    this.shout('MAGIC CITY', '#f5c', true);
+    this.say('Dispatch: Magic City. The night shift never clocked out. They are fast and they are coming. Make it rain.', 4);
+  }
   spawnAt(kind, x, z, y = 0) {
     const d = ENEMIES[kind]; const zz = { kind, d, x, z, y, vx: 0, vz: 0, face: 0, hp: d.hp, maxHp: d.hp, speed: d.speed[1] * 1.2, phase: 0, atkT: 0, atkCd: 0, flash: 0, burnT: 0, slowT: 0, shirt: SHIRTS[0], e1: 0.5, dead: 0, thrall: 0, blinkT: 3, nova: 0, groanT: 99 };
     this.zombies.push(zz); return zz;
@@ -809,7 +819,7 @@ export class Game {
     this.prompt = ''; const use = I.hit('e');
     if (this.phase === 'lost' || this.phase === 'won') { this.endT = (this.endT || 0) + dt; return; }
     if (!this.onRoof()) {
-      this.gearSignals(dt);
+      this.gearSignals(dt); this.clubCheck();
       for (const g of wd.gearSpots) {
         if (g.taken || !g.live) continue;
         if (g.carrier) { g.x = g.carrier.x; g.z = g.carrier.z; continue; }

@@ -1,10 +1,10 @@
 {
  "name": "DEADLINE: ATLANTA",
- "built": "2026-12-14 06:01 UTC",
- "id": "1d8b31bb22",
- "files": 523,
- "bytes": 21972804,
- "models": 155,
+ "built": "2026-12-14 07:03 UTC",
+ "id": "9154494830",
+ "files": 525,
+ "bytes": 22426767,
+ "models": 156,
  "pages": [
   "game/index.html",
   "game/tools/propview.html",
@@ -39,6 +39,7 @@
   "game/assets/models/chars/a_opium_walkB.dzm",
   "game/assets/models/chars/a_trader_attack.dzm",
   "game/assets/models/chars/a_trader_idle.dzm",
+  "game/assets/models/chars/a_trader_skin.dzm",
   "game/assets/models/chars/a_trader_walkA.dzm",
   "game/assets/models/chars/a_trader_walkB.dzm",
   "game/assets/models/chars/manifest.json",
@@ -198,8 +199,8 @@
    "bytes": 14058
   },
   "game": {
-   "files": 295,
-   "bytes": 7518678
+   "files": 297,
+   "bytes": 7973064
   },
   "site": {
    "files": 43,

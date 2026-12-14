@@ -166,6 +166,7 @@ export class World {
   constructor(seed, map = MAP) {
     this.seed = seed >>> 0; this.map = map; this.r = RNG(this.seed);
     this.tiles = new Uint8Array(N2);          // 0 free, 1 wall, 2 low obstacle
+    this.pfull = new Uint8Array(N2); this.part = new Map();   // exact collision: a solid tile is full, or holds the real rects that only partly cover it
     this.zone = new Uint8Array(N2); this.gmat = new Uint8Array(N2); this.dist = new Int8Array(N2).fill(-1);
     this.bidx = new Int16Array(N2).fill(-1); this.occ = new Uint8Array(N2); this.ridx = new Int16Array(N2).fill(-1);
     this.fwy = new Uint8Array(N2); this.rail = new Uint8Array(N2); this.elev = new Uint8Array(N2);
@@ -202,11 +203,37 @@ export class World {
 
   // ---------------------------------------------------------------- tiles
   t(x, z) { x |= 0; z |= 0; if (x < 0 || z < 0 || x >= W || z >= W) return 1; return this.tiles[z * W + x]; }
-  solid(x, z) { return this.t(Math.floor(x), Math.floor(z)) !== 0; }
+  // exact collision: the tile grid says where something is, the rects say exactly where (a 0.3 m post is 0.3 m, not a 1 m block)
+  solid(x, z) {
+    const tx = Math.floor(x), tz = Math.floor(z); if (tx < 0 || tz < 0 || tx >= W || tz >= W) return true;
+    const i = tz * W + tx; if (!this.tiles[i]) return false; if (this.pfull[i]) return true;
+    const L = this.part.get(i); if (!L) return true;
+    for (const b of L) if (x >= b[0] && x < b[2] && z >= b[1] && z < b[3]) return true;
+    return false;
+  }
+  hitCircle(x, z, rad) {
+    const r2 = rad * rad, x0 = Math.floor(x - rad), x1 = Math.floor(x + rad), z0 = Math.floor(z - rad), z1 = Math.floor(z + rad);
+    for (let tz = z0; tz <= z1; tz++) for (let tx = x0; tx <= x1; tx++) {
+      if (tx < 0 || tz < 0 || tx >= W || tz >= W) return true;
+      const i = tz * W + tx; if (!this.tiles[i]) continue;
+      const L = this.pfull[i] ? null : this.part.get(i);
+      if (!L) { const cx = Math.max(tx, Math.min(x, tx + 1)) - x, cz = Math.max(tz, Math.min(z, tz + 1)) - z; if (cx * cx + cz * cz < r2) return true; continue; }
+      for (const b of L) {
+        const bx0 = Math.max(b[0], tx), bz0 = Math.max(b[1], tz), bx1 = Math.min(b[2], tx + 1), bz1 = Math.min(b[3], tz + 1);
+        const cx = Math.max(bx0, Math.min(x, bx1)) - x, cz = Math.max(bz0, Math.min(z, bz1)) - z; if (cx * cx + cz * cz < r2) return true;
+      }
+    }
+    return false;
+  }
   wall(x, z) { return this.t(Math.floor(x), Math.floor(z)) === 1; }
   fill(x0, z0, x1, z1, v) {
     for (let z = Math.max(0, Math.floor(z0)); z < Math.min(W, Math.ceil(z1)); z++)
-      for (let x = Math.max(0, Math.floor(x0)); x < Math.min(W, Math.ceil(x1)); x++) this.tiles[z * W + x] = v;
+      for (let x = Math.max(0, Math.floor(x0)); x < Math.min(W, Math.ceil(x1)); x++) {
+        const i = z * W + x; this.tiles[i] = v;
+        if (!v || (x0 <= x && x1 >= x + 1 && z0 <= z && z1 >= z + 1)) { this.pfull[i] = v ? 1 : 0; this.part.delete(i); continue; }
+        if (this.pfull[i]) continue;
+        let L = this.part.get(i); if (!L) this.part.set(i, L = []); L.push([x0, z0, x1, z1]);
+      }
   }
   free(x0, z0, x1, z1) {
     for (let z = Math.floor(z0); z < Math.ceil(z1); z++) for (let x = Math.floor(x0); x < Math.ceil(x1); x++) if (this.t(x, z)) return false;
@@ -415,7 +442,7 @@ export class World {
     // a partition splits deep buildings into a front room and a back room
     const deep = front % 2 === 0 ? b.z1 - b.z0 : b.x1 - b.x0, wide = front % 2 === 0 ? b.x1 - b.x0 : b.z1 - b.z0;
     b.part = null;
-    if (deep >= 13 && b.itype !== 'church' && b.itype !== 'warehouse' && b.itype !== 'lobby' && b.itype !== 'theatre') {
+    if (deep >= 13 && b.itype !== 'church' && b.itype !== 'warehouse' && b.itype !== 'lobby' && b.itype !== 'theatre' && b.itype !== 'club') {
       const fd = b.doors[0]; const at = front === 0 ? b.z1 - 1 - Math.round(deep * 0.55) : front === 2 ? b.z0 + Math.round(deep * 0.55) : front === 1 ? b.x1 - 1 - Math.round(deep * 0.55) : b.x0 + Math.round(deep * 0.55);
       const gap = fd ? fd.a : this.doorSpot(b, front, null);
       b.part = { at, gap };
@@ -467,6 +494,7 @@ export class World {
       }
       case 'warehouse': for (let v = 2; v < V - 1.5; v += 3.2) { at('rack', -U / 2 + 2.2, v, rotIn); at('rack', U / 2 - 2.2, v, rotIn); } at('crates', 0, V - 1.2); at('crates', U * 0.2, 2.6); break;
       case 'lobby': at('counter', 0, V * 0.55, rotIn); at('kiosk', -U / 2 + 0.8, 1.2, rotIn); at('couch', U / 2 - 0.7, 2.5, side(1)); break;
+      case 'club': at('counter', -U / 2 + 1.6, V * 0.5, side(-1)); for (let v = 2.2; v < V - 1.6; v += 2.4) at('couch', U / 2 - 0.8, v, side(1)); at('table', 0, V * 0.4); at('table', 0, V - 2); break;
       case 'theatre': for (let v = 3; v < V - 2.2; v += 1.3) { at('seats', -U / 4 - 0.6, v, rotIn); at('seats', U / 4 + 0.6, v, rotIn); } at('counter', -U / 2 + 1.8, 1.4); break;
       case 'annex': {
         // the drill target: an Outerscope label safe on the back wall, records on the walls, servers humming
@@ -634,6 +662,7 @@ export class World {
           const b = this.addBuilding({ x0: l.x0, z0: l.z0, x1: l.x1, z1: l.z1, h: 20, style: 'mill', col: [126, 62, 46], front: l.front ?? 3, landmark: l });
           b.stacks = [[l.x1 - 3, l.z0 + 3], [l.x1 - 3, l.z1 - 4]]; break;
         }
+        case 'club': { const b = this.addBuilding({ x0: l.x0, z0: l.z0, x1: l.x1, z1: l.z1, h: 9, style: 'theatre', col: [40, 22, 50], front: l.front ?? 3, enter: true, itype: 'club', landmark: l }); if (b) { l.building = b; this.club = b; this.areaGround(l, M.PAD); } break; }
         case 'theatre': this.addBuilding({ x0: l.x0, z0: l.z0, x1: l.x1, z1: l.z1, h: 17, style: 'theatre', col: [150, 118, 88], front: l.front ?? 1, enter: true, itype: 'theatre', landmark: l }); break;
         case 'mall': {
           const b = this.addBuilding({ x0: l.x0, z0: l.z0, x1: l.x1, z1: l.z1, h: 11, style: 'mall', col: [176, 166, 148], front: l.front ?? 0, landmark: l });
@@ -799,7 +828,7 @@ export class World {
       const blown = r() < 0.3; tanks.push({ x, z, rad, h: 9 + r() * 5, blown, col: [[176, 172, 164], [150, 150, 146], [190, 186, 176]][(r() * 3) | 0] });
     }
     for (const q of tanks) {
-      for (let z = Math.floor(q.z - q.rad); z <= q.z + q.rad; z++) for (let x = Math.floor(q.x - q.rad); x <= q.x + q.rad; x++) if (Math.hypot(x + 0.5 - q.x, z + 0.5 - q.z) < q.rad + 0.3) { this.tiles[z * W + x] = 1; this.occ[z * W + x] = 3; }
+      for (let z = Math.floor(q.z - q.rad); z <= q.z + q.rad; z++) for (let x = Math.floor(q.x - q.rad); x <= q.x + q.rad; x++) if (Math.hypot(x + 0.5 - q.x, z + 0.5 - q.z) < q.rad + 0.3) { this.tiles[z * W + x] = 1; this.pfull[z * W + x] = 1; this.part.delete(z * W + x); this.occ[z * W + x] = 3; }
       this.mark(q.x - q.rad - 1, q.z - q.rad - 1, q.x + q.rad + 1, q.z + q.rad + 1, 2);
       this.props.push({ kind: 'tank', ...q });
       if (q.blown) { this.all.smokers.push({ x: q.x, y: q.h * 0.6, z: q.z }, { x: q.x + 2, y: q.h * 0.6, z: q.z - 2 }); this.paint.push({ kind: 'scorch', x: q.x, z: q.z, r: q.rad + 7 }); for (let k = 0; k < 3; k++) { const ang = r() * 6.28; this.all.fires.push({ x: q.x + Math.cos(ang) * (q.rad + 2), z: q.z + Math.sin(ang) * (q.rad + 2) }); } }
@@ -1479,7 +1508,7 @@ export class World {
     for (const b of this.buildings) if (b.enter) {
       const x0 = (b.x0 + 1) * S, z0 = (b.z0 + 1) * S, w = (b.x1 - b.x0 - 2) * S, h = (b.z1 - b.z0 - 2) * S;
       if (b.itype === 'house' || b.itype === 'bar') { g.fillStyle = r() < 0.5 ? 'rgba(120,40,40,0.55)' : 'rgba(50,60,100,0.5)'; g.fillRect(x0 + w * 0.2, z0 + h * 0.25, w * 0.5, h * 0.3); }
-      else if (b.itype === 'church' || b.itype === 'theatre' || b.itype === 'annex') { g.fillStyle = b.itype === 'annex' ? 'rgba(170,20,30,0.85)' : 'rgba(130,20,26,0.7)'; if (b.front % 2 === 0) g.fillRect(x0 + w / 2 - 4, z0, 8, h); else g.fillRect(x0, z0 + h / 2 - 4, w, 8); }
+      else if (b.itype === 'church' || b.itype === 'theatre' || b.itype === 'annex' || b.itype === 'club') { g.fillStyle = b.itype === 'club' ? 'rgba(255,60,200,0.9)' : b.itype === 'annex' ? 'rgba(170,20,30,0.85)' : 'rgba(130,20,26,0.7)'; if (b.front % 2 === 0) g.fillRect(x0 + w / 2 - 4, z0, 8, h); else g.fillRect(x0, z0 + h / 2 - 4, w, 8); }
       g.fillStyle = 'rgba(0,0,0,0.25)'; g.fillRect(x0, z0, w, 2); g.fillRect(x0, z0, 2, h);
     }
     // the plaza's name in gold under the Spire, and the elevator box
@@ -1650,8 +1679,8 @@ export class World {
       // marquee over the walk and a tall blade sign
       const mz = f === 1 ? [x1, z0 + 3, x1 + 3.2, z1 - 3] : f === 3 ? [x0 - 3.2, z0 + 3, x0, z1 - 3] : f === 0 ? [x0 + 3, z1, x1 - 3, z1 + 3.2] : [x0 + 3, z0 - 3.2, x1 - 3, z0];
       mb.box(mz[0], 4.2, mz[1], mz[2], 5.4, mz[3], [40, 30, 30, 255], { top: [30, 24, 24, 255] }); const g2 = 0.08;
-      mb.box(mz[0] - g2, 4.4, mz[1] - g2, mz[2] + g2, 5.2, mz[3] + g2, [255, 214, 120, K.GLOW], { top: [30, 24, 24, 255] });
-      const bx = f === 1 ? x1 + 0.4 : f === 3 ? x0 - 0.4 : cx, bz = f === 0 ? z1 + 0.4 : f === 2 ? z0 - 0.4 : cz; mb.box(bx - 0.35, 6, bz - 0.35, bx + 0.35, h + 6, bz + 0.35, [255, 40, 50, K.GLOW]);
+      mb.box(mz[0] - g2, 4.4, mz[1] - g2, mz[2] + g2, 5.2, mz[3] + g2, b.itype === 'club' ? [255, 60, 200, K.GLOW] : [255, 214, 120, K.GLOW], { top: [30, 24, 24, 255] });
+      const bx = f === 1 ? x1 + 0.4 : f === 3 ? x0 - 0.4 : cx, bz = f === 0 ? z1 + 0.4 : f === 2 ? z0 - 0.4 : cz; mb.box(bx - 0.35, 6, bz - 0.35, bx + 0.35, h + 6, bz + 0.35, b.itype === 'club' ? [170, 70, 255, K.GLOW] : [255, 40, 50, K.GLOW]);
       if (!b.enter) this.sectionSlab(mb, b); return;
     } else if (b.style === 'mall') {
       mb.box(x0, 0, z0, x1, h, z1, F, { top: [96, 92, 88, 255], bottom: false });

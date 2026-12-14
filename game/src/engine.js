@@ -129,8 +129,19 @@ export async function loadDZM(url) {
   if (dv.getUint32(0, true) !== 0x314D5A44) throw new Error('bad dzm ' + url);
   const n = dv.getUint32(4, true), scale = dv.getFloat32(8, true);
   let off = 12; const pos = new Int16Array(buf.slice(off, off + n * 6)); off += n * 6; if (off % 4) off += 2;
-  const col = new Uint8Array(buf.slice(off, off + n * 4));
-  return { n, scale, pos, col, smooth: true };
+  const col = new Uint8Array(buf.slice(off, off + n * 4)); off += n * 4;
+  const d = { n, scale, pos, col, smooth: true };
+  // SKN1 (skinned characters): u32 bones; per bone name[16] i32 parent f32 head xyz (metres, model space);
+  // then joints u8x4 and weights unorm8x4 per vertex. Bind pose = the stored mesh, every bone frame axis-aligned.
+  if (buf.byteLength >= off + 8 && dv.getUint32(off, true) === 0x314E4B53) {
+    const nb = dv.getUint32(off + 4, true); off += 8; const bones = [];
+    for (let b = 0; b < nb; b++, off += 32) {
+      let name = ''; for (let k = 0; k < 16; k++) { const c = dv.getUint8(off + k); if (c) name += String.fromCharCode(c); }
+      bones.push({ name, parent: dv.getInt32(off + 16, true), head: [dv.getFloat32(off + 20, true), dv.getFloat32(off + 24, true), dv.getFloat32(off + 28, true)] });
+    }
+    d.skin = { bones, jnt: new Uint8Array(buf.slice(off, off + n * 4)), wgt: new Uint8Array(buf.slice(off + n * 4, off + n * 8)) };
+  }
+  return d;
 }
 
 // per-vertex normals packed as Int8x4: xyz normal, w = 127 for smooth (character) meshes, 0 for flat
@@ -175,6 +186,7 @@ export const TIERS = {
 };
 const LADDER = ['potato', 'ps3', 'high'];        // auto steps along this; RETRO is a style, never picked by auto
 const GRID = 64, CELL = 2, MAXLIGHTS = 255;
+const MAXBONES = 32, MAXSKIN = 64;      // bone palette texture: 96 x 64 RGBA32F
 const LK_PLAIN = 0, LK_FIRE = 1, LK_LAMP = 2, LK_FILL = 3;   // fill: diffuse only (no glint, no haze), for helper lights with no visible source
 const SCALES = [1, 0.9, 0.8, 0.7, 0.6];
 const GFX_KEY = 'deadline_gfx';
@@ -184,7 +196,22 @@ const INST = `
 layout(location=0) in vec3 aPos; layout(location=1) in vec4 aCol;
 layout(location=2) in vec4 iA; layout(location=3) in vec4 iB; layout(location=4) in vec4 iC; layout(location=5) in vec4 iD;
 layout(location=6) in vec4 aNrm;
-uniform mat4 uVP; uniform float uScale;`;
+layout(location=7) in vec4 aJnt; layout(location=8) in vec4 aWgt;
+uniform mat4 uVP; uniform float uScale;
+uniform highp sampler2D uBones;   // skinned instances: row iD.z-1, 3 texels (a 3x4 matrix) per bone
+vec3 skin(vec3 p, inout vec3 n){
+  int row = int(iD.z + 0.5) - 1;
+  if (row < 0) return p;
+  vec4 r0 = vec4(0.0), r1 = vec4(0.0), r2 = vec4(0.0);
+  for (int k = 0; k < 4; k++) {
+    float w = aWgt[k]; if (w <= 0.0) continue;
+    int b = int(aJnt[k] + 0.5) * 3;
+    r0 += w * texelFetch(uBones, ivec2(b, row), 0); r1 += w * texelFetch(uBones, ivec2(b + 1, row), 0); r2 += w * texelFetch(uBones, ivec2(b + 2, row), 0);
+  }
+  n = vec3(dot(r0.xyz, n), dot(r1.xyz, n), dot(r2.xyz, n));
+  vec4 q = vec4(p, 1.0);
+  return vec3(dot(r0, q), dot(r1, q), dot(r2, q));
+}`;
 
 const VS = `#version 300 es
 precision highp float;
@@ -192,11 +219,13 @@ ${INST}
 out vec3 vW; out vec3 vN; out vec3 vCol; out float vFlash; flat out float vMat; flat out float vSm;
 void main(){
   vec3 p = aPos * uScale * 32767.0;
-  float ly = p.y;
+  float ly = p.y;                 // bind-pose height: the dress modes colour by it
+  vec3 n = aNrm.xyz;
+  p = skin(p, n);
   p *= iB.xyz;
   float c = cos(iA.w), s = sin(iA.w);
   vec3 w = vec3(p.x*c - p.z*s, p.y, p.x*s + p.z*c) + iA.xyz;
-  vec3 n = aNrm.xyz / iB.xyz; n = vec3(n.x*c - n.z*s, n.y, n.x*s + n.z*c);
+  n /= iB.xyz; n = vec3(n.x*c - n.z*s, n.y, n.x*s + n.z*c);
   vec3 col = aCol.rgb;
   float mode = iD.x; vMat = floor(aCol.a*255.0+0.5);
   if (mode > 0.5 && mode < 1.5) {           // zombie: rotten skin / torn shirt / pants by height
@@ -442,7 +471,8 @@ const SVS = `#version 300 es
 precision highp float;
 ${INST}
 void main(){
-  vec3 p = aPos * uScale * 32767.0 * iB.xyz;
+  vec3 n = vec3(0.0, 1.0, 0.0);
+  vec3 p = skin(aPos * uScale * 32767.0, n) * iB.xyz;
   float c = cos(iA.w), s = sin(iA.w);
   gl_Position = uVP * vec4(vec3(p.x*c - p.z*s, p.y, p.x*s + p.z*c) + iA.xyz, 1.0);
 }`;
@@ -885,6 +915,7 @@ export class Renderer {
     gl.bindVertexArray(null);
     // light data: row 0 pos+radius, row 1 display colour*intensity + kind, row 2 linear colour (spec, haze)
     this.lightTex = this._tex2(256, 3, gl.RGBA32F, gl.NEAREST);
+    this.boneTex = this._tex2(MAXBONES * 3, MAXSKIN, gl.RGBA32F, gl.NEAREST); this.boneData = new Float32Array(MAXBONES * 12 * MAXSKIN); this.boneN = 0;
     this.cellMaxl = 0; this.cellTexObj = null;
     // grade LUT
     this.lut = gl.createTexture(); gl.bindTexture(gl.TEXTURE_3D, this.lut);
@@ -960,6 +991,7 @@ export class Renderer {
     } else P.simple = compile(gl, FVS, SIMPLE);
     // fixed sampler units
     gl.useProgram(P.scene.p); this._units(P.scene); gl.useProgram(P.sceneCut.p); this._units(P.sceneCut);
+    gl.useProgram(P.depth.p); gl.uniform1i(P.depth.u.uBones, 7);
     gl.useProgram(P.part.p); gl.uniform1i(P.part.u.uDepth, 0); gl.uniform1i(P.part.u.uNoise, 1);
     if (P.aov) { gl.useProgram(P.aov.p); gl.uniform1i(P.aov.u.uDepth, 0); gl.uniform1i(P.aov.u.uLights, 1); gl.uniform1i(P.aov.u.uCells, 2); gl.uniform1i(P.aov.u.uShadow, 3); }
     if (P.blur) { gl.useProgram(P.blur.p); gl.uniform1i(P.blur.u.uSrc, 0); gl.uniform1i(P.blur.u.uDepth, 1); }
@@ -968,7 +1000,7 @@ export class Renderer {
   }
   _units(S) {
     const gl = this.gl, u = S.u;
-    gl.uniform1i(u.uGround, 0); gl.uniform1i(u.uLights, 1); gl.uniform1i(u.uCells, 2); gl.uniform1i(u.uShadow, 3); gl.uniform1i(u.uSpotSh, 4); gl.uniform1i(u.uDetail, 5);
+    gl.uniform1i(u.uBones, 7); gl.uniform1i(u.uGround, 0); gl.uniform1i(u.uLights, 1); gl.uniform1i(u.uCells, 2); gl.uniform1i(u.uShadow, 3); gl.uniform1i(u.uSpotSh, 4); gl.uniform1i(u.uDetail, 5);
   }
   // render targets for the current tier + size
   _targets() {
@@ -1034,11 +1066,19 @@ export class Renderer {
     gl.enableVertexAttribArray(6); gl.vertexAttribPointer(6, 4, gl.BYTE, true, 0, 0);
     const ib = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, ib);
     for (let i = 0; i < 4; i++) { gl.enableVertexAttribArray(2 + i); gl.vertexAttribPointer(2 + i, 4, gl.FLOAT, false, IST * 4, i * 16); gl.vertexAttribDivisor(2 + i, 1); }
+    m.bufs = [pb, cb, nb, ib];
+    if (d.skin) {      // joints as plain 0..255 floats, weights normalised
+      const jb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, jb); gl.bufferData(gl.ARRAY_BUFFER, d.skin.jnt, gl.STATIC_DRAW);
+      gl.enableVertexAttribArray(7); gl.vertexAttribPointer(7, 4, gl.UNSIGNED_BYTE, false, 0, 0);
+      const wb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, wb); gl.bufferData(gl.ARRAY_BUFFER, d.skin.wgt, gl.STATIC_DRAW);
+      gl.enableVertexAttribArray(8); gl.vertexAttribPointer(8, 4, gl.UNSIGNED_BYTE, true, 0, 0);
+      m.bufs.push(jb, wb);
+    }
     gl.bindVertexArray(null);
-    m.vao = vao; m.ib = ib; m.bufs = [pb, cb, nb, ib]; m.ibCap = 0;
+    m.vao = vao; m.ib = ib; m.ibCap = 0;
   }
   addMesh(d) {
-    const m = { id: this.meshes.length, n: d.n, scale: d.scale, cap: 64, data: new Float32Array(64 * IST), cnt: 0, ibCap: 0, static: false, src: d, smooth: !!d.smooth, _ground: undefined };
+    const m = { id: this.meshes.length, n: d.n, scale: d.scale, cap: 64, data: new Float32Array(64 * IST), cnt: 0, ibCap: 0, static: false, src: d, smooth: !!d.smooth, _ground: undefined, skin: d.skin || null };
     m.nrm = makeNormals(d, false);
     this._upload(m);
     this.meshes.push(m); return m;
@@ -1049,6 +1089,19 @@ export class Renderer {
     const o = m.cnt++ * IST, d = m.data;
     d[o] = x; d[o + 1] = y; d[o + 2] = z; d[o + 3] = yaw; d[o + 4] = sx; d[o + 5] = sy; d[o + 6] = sz; d[o + 7] = flash;
     d[o + 8] = tr; d[o + 9] = tg; d[o + 10] = tb; d[o + 11] = ta; d[o + 12] = mode; d[o + 13] = e1; d[o + 14] = 0; d[o + 15] = 0;
+  }
+  // skinned characters: pose(mats) stores one bone palette (Float32Array, 12 floats a bone: the 3x4 rows of
+  // bind -> posed, model space) and returns its row; instSkin draws a skinned mesh with that row. Every palette
+  // lives in one float texture, so the player, followers and the select screen all skin in the same pass.
+  pose(mats) {
+    if (this.boneN >= MAXSKIN) return -1;
+    const row = this.boneN++, nb = Math.min(MAXBONES, mats.length / 12 | 0);
+    this.boneData.set(mats.subarray(0, nb * 12), row * MAXBONES * 12);
+    return row;
+  }
+  instSkin(m, row, x, y, z, yaw, sx = 1, sy = 1, sz = 1, flash = 0, tr = 0, tg = 0, tb = 0, ta = 0, mode = 0, e1 = 0) {
+    this.inst(m, x, y, z, yaw, sx, sy, sz, flash, tr, tg, tb, ta, mode, e1);
+    if (row >= 0 && m.skin) m.data[(m.cnt - 1) * IST + 14] = row + 1;
   }
   pt(x, y, z, size, r, g, b, a, add = false) {
     if (add) { if (this.ptAddN >= this.ptCap) return; const o = this.ptAddN++ * 8, d = this.ptAdd; d[o] = x; d[o + 1] = y; d[o + 2] = z; d[o + 3] = size; d[o + 4] = r; d[o + 5] = g; d[o + 6] = b; d[o + 7] = a; }
@@ -1254,6 +1307,10 @@ export class Renderer {
       if (m.cnt > m.ibCap) { gl.bufferData(gl.ARRAY_BUFFER, m.data.byteLength, gl.DYNAMIC_DRAW); m.ibCap = m.cap; }
       gl.bufferSubData(gl.ARRAY_BUFFER, 0, m.data, 0, m.cnt * IST);
     }
+    // bone palettes (unit 7 is theirs alone; unit 0 is left active so later texture creation never lands on it)
+    gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, this.boneTex);
+    if (this.boneN) gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, MAXBONES * 3, this.boneN, gl.RGBA, gl.FLOAT, this.boneData, 0);
+    gl.activeTexture(gl.TEXTURE0);
     // colours: the lead tunes env in display space; linear tiers convert
     const cv = T.linear ? (c) => [lin(c[0]), lin(c[1]), lin(c[2])] : (c) => c;
     const amb = env.amb, sunCol = env.sunCol, sunLin = [lin(sunCol[0]), lin(sunCol[1]), lin(sunCol[2])], fog = cv(env.fog), sunDir = norm3(env.moonDir || env.sunDir);
@@ -1339,6 +1396,7 @@ export class Renderer {
     this._pb(null); this._gpuEnd();
     gl.bindVertexArray(null);
     for (const m of this.meshes) if (!m.keep) m.cnt = 0;
+    this.boneN = 0;
     this.lights.length = 0;
     this.cpuMs = this.cpuMs * 0.9 + (performance.now() - t0) * 0.1;
   }
@@ -1367,7 +1425,7 @@ export class Renderer {
     S.sort((a, b) => (b.live - a.live) || (a.cur - b.cur));   // live cuts win the two shader slots
     return S.length > 2 ? S.slice(0, 2) : S;
   }
-  _reset() { for (const m of this.meshes) if (!m.keep) m.cnt = 0; this.lights.length = 0; this.ptN = 0; this.ptAddN = 0; }
+  _reset() { for (const m of this.meshes) if (!m.keep) m.cnt = 0; this.boneN = 0; this.lights.length = 0; this.ptN = 0; this.ptAddN = 0; }
 
   _full(prog, fbo, w, h) { const gl = this.gl; gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.viewport(0, 0, w, h); gl.useProgram(prog.p); }
   _cine(env, sunCol) {

@@ -236,7 +236,7 @@ export class UI {
   }
   // radar: player-centred, north-up, 70 m radius; health arc on the left of the ring, blood on the right
   radar(g) {
-    const c = this.mctx, S = this.mm.width, cx = S / 2, RR = S / 2 - 18, wd = g.world, p = g.p, s = g.s, range = 70, k = RR / range;
+    const c = this.mctx, S = this.mm.width, cx = S / 2, RR = S / 2 - 18, wd = g.world, p = g.p, s = g.s, range = 55, k = RR / range;
     if (this.mmWorld !== wd) {
       this.mmWorld = wd; const B = Math.min(2048, Math.max(768, Math.round(W * 3))); const off = document.createElement('canvas'); off.width = off.height = B; const o = off.getContext('2d');
       o.fillStyle = '#16120f'; o.fillRect(0, 0, B, B);
@@ -250,14 +250,14 @@ export class UI {
     }
     c.clearRect(0, 0, S, S);
     c.save(); c.beginPath(); c.arc(cx, cx, RR, 0, 7); c.clip();
-    c.fillStyle = '#0c0a09'; c.fillRect(0, 0, S, S);
-    const K = this.mmK; c.globalAlpha = 0.95;
+    c.fillStyle = '#1b1714'; c.fillRect(0, 0, S, S);
+    const K = this.mmK; c.filter = 'brightness(1.75) contrast(1.3) saturate(1.2)';
     c.drawImage(this.mmBg, (p.x - range) * K, (p.z - range) * K, range * 2 * K, range * 2 * K, cx - RR, cx - RR, RR * 2, RR * 2);
-    c.globalAlpha = 1;
+    c.filter = 'none';
     const at = (x, z) => [cx + (x - p.x) * k, cx + (z - p.z) * k];
     const dot = (x, z, col, r) => { const [u, v] = at(x, z); c.fillStyle = col; c.beginPath(); c.arc(u, v, r, 0, 7); c.fill(); };
     let n = 0;
-    for (const z of g.zombies) { if (z.dead || Math.abs(z.x - p.x) > range || Math.abs(z.z - p.z) > range) continue; if (++n > 260) break; dot(z.x, z.z, z.d.boss ? '#ff2020' : z.d.elite ? '#ff6aa8' : '#c8302a', z.d.boss ? 7 : z.d.elite ? 3.5 : 2.4); }
+    for (const z of g.zombies) { if (z.dead || Math.abs(z.x - p.x) > range || Math.abs(z.z - p.z) > range) continue; if (++n > 260) break; dot(z.x, z.z, z.d.boss ? '#ff2020' : z.kind === 'dancer' ? '#ff4fd8' : z.d.elite ? '#ff6aa8' : '#ff3a2e', z.d.boss ? 8 : z.d.elite ? 4.6 : 3.4); }
     for (const m of wd.machines) { const d = MACHINES.find((q) => q.id === m.id); dot(m.x, m.z, `rgb(${d.col.map((v) => v * 255 | 0)})`, 4); }
     for (const b of wd.boxes) dot(b.x, b.z, '#f2c14e', 4);
     for (const r of wd.relays) dot(r.x, r.z, r.cd > 0 ? '#5a3030' : '#ff4a3a', 4);
@@ -274,7 +274,8 @@ export class UI {
     if (p.gears >= 6) pin(wd.elevator.x, wd.elevator.z, '#ffdd33', 8, true);
     if (g.hit && !g.hit.dead) pin(g.hit.x, g.hit.z, '#f2c14e', 6);
     // you
-    c.save(); c.translate(cx, cx); c.rotate(p.aim); c.fillStyle = '#fff'; c.strokeStyle = '#000'; c.lineWidth = 2; c.beginPath(); c.moveTo(11, 0); c.lineTo(-7, -7); c.lineTo(-3, 0); c.lineTo(-7, 7); c.closePath(); c.fill(); c.stroke(); c.restore();
+    c.fillStyle = 'rgba(255,255,255,.22)'; c.beginPath(); c.arc(cx, cx, 13, 0, 7); c.fill();
+    c.save(); c.translate(cx, cx); c.rotate(p.aim); c.scale(1.4, 1.4); c.fillStyle = '#fff'; c.strokeStyle = '#000'; c.lineWidth = 2; c.beginPath(); c.moveTo(11, 0); c.lineTo(-7, -7); c.lineTo(-3, 0); c.lineTo(-7, 7); c.closePath(); c.fill(); c.stroke(); c.restore();
     // the ring: track, health (left, fills from the bottom), blood (right, tick at Nova's 30)
     const gap = 0.16, lw = 13, rr = RR + 8;
     c.lineCap = 'butt'; c.lineWidth = lw + 4; c.strokeStyle = 'rgba(0,0,0,.65)'; c.beginPath(); c.arc(cx, cx, rr, 0, 7); c.stroke();

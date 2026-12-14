@@ -83,7 +83,8 @@
     { "id": "annex_cab", "kind": "annex", "name": "OUTERSCOPE ANNEX: CABBAGETOWN", "x0": 262, "z0": 196, "x1": 286, "z1": 216, "front": 1 },
     { "id": "annex_we", "kind": "annex", "name": "OUTERSCOPE ANNEX: WEST END", "x0": 106, "z0": 294, "x1": 132, "z1": 316, "front": 3 },
     { "id": "annex_bh", "kind": "annex", "name": "OUTERSCOPE ANNEX: BANKHEAD", "x0": 106, "z0": 97, "x1": 132, "z1": 119, "front": 2 },
-    { "id": "annex_z6", "kind": "annex", "name": "OUTERSCOPE ANNEX: ZONE 6", "x0": 304, "z0": 344, "x1": 330, "z1": 366, "front": 2 }
+    { "id": "annex_z6", "kind": "annex", "name": "OUTERSCOPE ANNEX: ZONE 6", "x0": 304, "z0": 344, "x1": 330, "z1": 366, "front": 2 },
+    {"id": "magiccity", "kind": "club", "name": "MAGIC CITY", "x0": 155, "z0": 244, "x1": 177, "z1": 262, "front": 3}
   ],
   "markers": [
     { "type": "start", "x": 210, "z": 8, "name": "NORTH CHECKPOINT (PEACHTREE)" },

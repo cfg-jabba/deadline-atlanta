@@ -7,6 +7,7 @@ import { CAST, MACHINES, ENEMIES, WEAPONS } from './data.js';
 import { UI } from './ui.js';
 import { Pad } from './pad.js';
 import { buildProps } from './props.js';
+import { loadDZA, Rig, Animator } from './anim.js';
 
 const DEV = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
 const canvas = document.getElementById('gl');
@@ -56,7 +57,14 @@ async function loadCast() {
   const want = (id, url, f) => jobs.push(loadDZM(url).then((d) => { (HERO[id] = HERO[id] || {})[f] = R.addMesh(d); ui?.loading(jobs.length); }));
   for (const c of [...CAST, { id: 'zombie' }]) {
     const m = c.model && kit.get(c.model);
-    if (m) { for (const [f, file] of Object.entries(m.frames)) want(c.id, `assets/models/chars/${file}`, f); continue; }
+    if (m) {
+      for (const [f, file] of Object.entries(m.frames)) want(c.id, `assets/models/chars/${file}`, f);
+      // skeletal animation (tools/charsheet/anim.py): a skinned bind mesh + its clips. The frames stay as the fallback.
+      if (m.skin && m.anim) jobs.push(Promise.all([loadDZM(`assets/models/chars/${m.skin}`), loadDZA(`assets/models/chars/${m.anim}`)])
+        .then(([d, a]) => { if (!d.skin) return; const set = (HERO[c.id] = HERO[c.id] || {}); set.skin = R.addMesh(d); set.rig = new Rig(d.skin, a); })
+        .catch((e) => console.warn('skin', c.id, e)));
+      continue;
+    }
     if (c.stand) continue;
     for (const f of ['idle', 'walkA', 'walkB']) want(c.id, `assets/models/${c.id}_${f}.dzm`, f);
   }
@@ -201,22 +209,46 @@ function draw(g, dt, time) {
   // ---- player + decoys
   const skinMode = save.skin === 'opium' ? 2 : 0;
   const heroMesh = (id, phase, moving, firing) => { const set = HERO[id]; if (!set) return null; if (firing && set.attack) return set.attack; if (!moving) return set.idle; const sn = Math.sin(phase); return sn > 0.35 ? set.walkA : sn < -0.35 ? set.walkB : set.idle; };
+  // skinned riders: one Animator per body, fed the game's own state. Events are edges of the game's timers.
+  const animOf = (o, set) => (o._anim && o._anim.rig === set.rig ? o._anim : (o._anim = new Animator(set.rig)));
+  const edge = (o, k, v) => { const was = o[k] || 0; o[k] = v; return v > 0 && !(was > 0) ? v : 0; };
   if (g.phase !== 'lost' || g.why !== 'nuke') {
     const moving = Math.abs(p.phase - (p._lp || 0)) > 0.001; p._lp = p.phase;
-    if (g.muzzleN !== p._mn) { p._mn = g.muzzleN; p._shotAt = time; }
-    const hm = heroMesh(g.cast.id, p.phase, moving, time - (p._shotAt ?? -9) < 0.3);
-    if (hm) {
+    let shot = false; if (g.muzzleN !== p._mn) { p._mn = g.muzzleN; p._shotAt = time; shot = true; }
+    const set = HERO[g.cast.id], hm = set?.rig ? null : heroMesh(g.cast.id, p.phase, moving, time - (p._shotAt ?? -9) < 0.3);
+    if (set?.rig) {
+      const lord = p.lordT > 0, down = p.downT > 0 || (g.phase === 'lost'), an = animOf(p, set);
+      const hit = p.flash > (p._flA || 0) + 0.4; p._flA = p.flash;
+      const pal = an.update({ x: p.x, z: p.z, aim: p.face, dt, aiming: time - (p._shotAt ?? -9) < 0.8, shot,
+        reloadDur: edge(p, '_rlA', p.reloadT) || edge(p, '_bdA', p.bandT), dashDur: edge(p, '_dsA', p.dashT), hit, dead: down, select: !game });
+      R.instSkin(set.skin, R.pose(pal), p.x, (p.y || 0), p.z, an.bodyYaw, 1, 1, 1, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
+      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5, 0.85, 0.9, 1, 0.6);   // the lead's hero key light
+    } else if (hm) {
       const lord = p.lordT > 0, down = p.downT > 0 || (g.phase === 'lost');
       R.inst(hm, p.x, (p.y || 0), p.z, p.face, 1, down ? 0.35 : 1, 1, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
+      // hero key light: a soft cool-white fill just above and in front, so the main character reads at night from the play camera
+      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5, 0.85, 0.9, 1, 0.6);
     }
     shadow(p.x, p.y || 0, p.z, 0.9);
   }
-  for (const d of g.decoys) { const hm = HERO[g.cast.id]?.idle; if (hm) R.inst(hm, d.x, 0, d.z, p.face, 1, 1, 1, 0, 0.5, 0, 0.05, 0.8); }
+  if (g.decoys.length && HERO[g.cast.id]?.rig) {     // decoys share one idling body
+    const set = HERO[g.cast.id], an = animOf(g, set), row = R.pose(an.update({ x: 0, z: 0, aim: p.face, dt }));
+    for (const d of g.decoys) R.instSkin(set.skin, row, d.x, 0, d.z, an.bodyYaw, 1, 1, 1, 0, 0.5, 0, 0.05, 0.8);
+  } else for (const d of g.decoys) { const hm = HERO[g.cast.id]?.idle; if (hm) R.inst(hm, d.x, 0, d.z, p.face, 1, 1, 1, 0, 0.5, 0, 0.05, 0.8); }
   for (const v of g.survivors) {
     if (v.state === 'gone') continue;
-    const hm = heroMesh(v.cast.id, v.phase, v.state === 'follow'); if (!hm) continue;
-    if (v.state === 'dead') { R.inst(hm, v.x, v.y, v.z, v.face, 1, 0.2, 1, 0, 0.3, 0, 0, 0.5); continue; }
-    R.inst(hm, v.x, v.y, v.z, v.face); shadow(v.x, v.y, v.z, 0.8);
+    const vs = HERO[v.cast.id];
+    if (vs?.rig) {
+      const an = animOf(v, vs), dead = v.state === 'dead';
+      const pal = an.update({ x: v.x, z: v.z, aim: v.face, dt, dead, hit: (v.flash || 0) > (v._flA || 0) + 0.4 }); v._flA = v.flash || 0;
+      R.instSkin(vs.skin, R.pose(pal), v.x, v.y, v.z, an.bodyYaw, 1, 1, 1, 0, dead ? 0.3 : 0, 0, 0, dead ? 0.5 : 0);
+      if (dead) continue;
+      shadow(v.x, v.y, v.z, 0.8);
+    } else {
+      const hm = heroMesh(v.cast.id, v.phase, v.state === 'follow'); if (!hm) continue;
+      if (v.state === 'dead') { R.inst(hm, v.x, v.y, v.z, v.face, 1, 0.2, 1, 0, 0.3, 0, 0, 0.5); continue; }
+      R.inst(hm, v.x, v.y, v.z, v.face); shadow(v.x, v.y, v.z, 0.8);
+    }
     if (v.state === 'follow') for (let k = 0; k < 12; k++) { const a = k / 12 * 6.283 + time; pt(v.x + Math.cos(a) * 0.75, v.y + 0.06, v.z + Math.sin(a) * 0.75, 0.11, 0.25, 0.85, 1, 0.75, true); }   // party ring
     if (v.state === 'wait') { const pulse = 0.5 + 0.5 * Math.sin(time * 4); R.light(v.x, 2.5, v.z, 8, 0.2, 0.9, 1, 1.2 * pulse); for (let k = 0; k < 6; k++) pt(v.x, 2.4 + k * 1.2 + (time * 2 % 1.2), v.z, 0.25, 0.3, 0.9, 1, 0.5 * pulse, true); }
   }
@@ -227,6 +259,7 @@ function draw(g, dt, time) {
     const sc = d.scale, dy = z.dead ? -z.dead * 1.4 : 0, squash = z.dead ? Math.max(0.15, 1 - z.dead * 1.5) : 1;
     const lunge = z.atkT > 0 ? 0.25 * (1 - z.atkT / 0.55) : 0;
     const ox = Math.cos(z.face) * lunge, oz = Math.sin(z.face) * lunge;
+    if (z.kind === 'dancer' && !z.dead && ((time * 9 + z.x) % 1) < 0.5) pt(z.x + Math.sin(time * 5 + z.z) * 0.4, 1.2 + Math.cos(time * 7 + z.x) * 0.5, z.z + Math.cos(time * 6 + z.x) * 0.4, 0.07, z.shirt[0], z.shirt[1], z.shirt[2], 1, true);
     if (d.vamp) R.inst(mesh, z.x + ox, z.y + dy, z.z + oz, z.face, sc, sc * squash, sc, z.flash, d.tint[0], d.tint[1], d.tint[2], 0.82, 0);
     else R.inst(mesh, z.x + ox, z.y + dy, z.z + oz, z.face, sc * (d.wide || 1), sc * squash, sc * (d.wide || 1), z.flash, z.shirt[0], z.shirt[1], z.shirt[2], 0, 1, z.e1);
     if (!z.dead) {
