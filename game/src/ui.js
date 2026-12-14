@@ -363,7 +363,13 @@ export class UI {
     // you are here: a bobbing chevron over the rider's head, gold on a dark outline, so the main character never gets lost in the horde
     if (g.phase !== 'lost') { const s = R.project(p.x, py + 2.75, p.z); if (s) { const x = s[0], yy = s[1] - 6 + Math.sin(time * 4) * 3;
       c.lineJoin = 'round'; c.beginPath(); c.moveTo(x - 14, yy - 14); c.lineTo(x + 14, yy - 14); c.lineTo(x, yy + 5); c.closePath();
-      c.shadowColor = 'rgba(255,216,74,.7)'; c.shadowBlur = 12; c.lineWidth = 5; c.strokeStyle = 'rgba(0,0,0,.85)'; c.stroke(); c.fillStyle = p.hp / g.s.hpMax < 0.25 && (this.frame >> 3) % 2 ? '#ff4a3a' : '#ffd84a'; c.fill(); c.shadowBlur = 0; } }
+      c.shadowColor = 'rgba(255,216,74,.7)'; c.shadowBlur = 12; c.lineWidth = 5; c.strokeStyle = 'rgba(0,0,0,.85)'; c.stroke(); c.fillStyle = p.hp / g.s.hpMax < 0.25 && (this.frame >> 3) % 2 ? '#ff4a3a' : '#ffd84a'; c.fill(); c.shadowBlur = 0;
+      const nm = (g.cast.nick || g.cast.name || '').toUpperCase(); c.font = FONT(15); c.textAlign = 'center'; c.lineWidth = 4; c.strokeStyle = 'rgba(0,0,0,.9)'; c.strokeText(nm, x, yy - 20); c.fillStyle = '#fff'; c.fillText(nm, x, yy - 20); } }
+    // run start: the rider's name, big, so nobody watching a demo wonders who they are playing
+    if (g.t < 4 && g.phase !== 'lost') { const a = Math.min(1, g.t * 2, (4 - g.t) * 1.5); c.globalAlpha = a; c.textAlign = 'center'; c.lineWidth = 8; c.strokeStyle = 'rgba(0,0,0,.85)';
+      c.font = FONT(64); const nm = (g.cast.nick || '').toUpperCase(); c.strokeText(nm, w / 2, h * 0.36); c.fillStyle = '#fff'; c.fillText(nm, w / 2, h * 0.36);
+      if (g.cast.crew === 'opium') { c.font = FONT(20); c.lineWidth = 5; c.strokeText('OPIUM', w / 2, h * 0.36 + 34); c.fillStyle = '#ffd84a'; c.fillText('OPIUM', w / 2, h * 0.36 + 34); }
+      c.globalAlpha = 1; }
     // stamina: a small wheel beside the rider, only while it is being spent
     const sf = p.stam / g.s.stamMax; this.stamA = Math.max(0, Math.min(1, (this.stamA || 0) + (sf < 0.995 ? dt * 6 : -dt * 2)));
     if (this.stamA > 0.01) { const s = R.project(p.x, py + 1.1, p.z); if (s) { const x = s[0] + 30, yy = s[1] - 8; c.globalAlpha = this.stamA; c.lineWidth = 4; c.strokeStyle = 'rgba(0,0,0,.6)'; c.beginPath(); c.arc(x, yy, 9, 0, 7); c.stroke(); c.strokeStyle = sf < 0.25 ? '#ff5a4f' : '#f2e15a'; c.beginPath(); c.arc(x, yy, 9, -Math.PI / 2, -Math.PI / 2 + sf * Math.PI * 2); c.stroke(); c.globalAlpha = 1; } }

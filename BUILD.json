@@ -1,9 +1,9 @@
 {
  "name": "DEADLINE: ATLANTA",
- "built": "2026-12-14 07:08 UTC",
- "id": "e42a71921a",
+ "built": "2026-12-14 07:19 UTC",
+ "id": "e3c7583c76",
  "files": 526,
- "bytes": 23076972,
+ "bytes": 23077951,
  "models": 157,
  "pages": [
   "game/index.html",
@@ -201,7 +201,7 @@
   },
   "game": {
    "files": 298,
-   "bytes": 8622846
+   "bytes": 8623825
   },
   "site": {
    "files": 43,

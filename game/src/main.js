@@ -160,7 +160,7 @@ const camS = { x: 0, z: 0, y: 0 };
 function draw(g, dt, time) {
   const p = g.p, s = g.s, wd = g.world, roof = g.onRoof();
   // camera: high top-down, leaning toward the aim like the old GTA cams
-  let fx = p.x, fz = p.z, fy = p.y || 0, H = 19, D = 16, fov = 42;
+  let fx = p.x, fz = p.z, fy = p.y || 0, H = 14.5, D = 12, fov = 42;   // 18.8 m: close enough that the rider reads as himself
   if (game) {
     let lx = 0, lz = 0;
     if (I.usingPad) { const lean = I.padAimActive || I.padFire ? 4.5 : 2; lx = Math.cos(p.aim) * lean; lz = Math.sin(p.aim) * lean; }
@@ -215,19 +215,23 @@ function draw(g, dt, time) {
   if (g.phase !== 'lost' || g.why !== 'nuke') {
     const moving = Math.abs(p.phase - (p._lp || 0)) > 0.001; p._lp = p.phase;
     let shot = false; if (g.muzzleN !== p._mn) { p._mn = g.muzzleN; p._shotAt = time; shot = true; }
+    const HS = game ? 1.12 : 1;   // hero proportions in play: the rider stands a head over the horde
     const set = HERO[g.cast.id], hm = set?.rig ? null : heroMesh(g.cast.id, p.phase, moving, time - (p._shotAt ?? -9) < 0.3);
     if (set?.rig) {
       const lord = p.lordT > 0, down = p.downT > 0 || (g.phase === 'lost'), an = animOf(p, set);
       const hit = p.flash > (p._flA || 0) + 0.4; p._flA = p.flash;
-      const pal = an.update({ x: p.x, z: p.z, aim: p.face, dt, aiming: time - (p._shotAt ?? -9) < 0.8, shot,
-        reloadDur: edge(p, '_rlA', p.reloadT) || edge(p, '_bdA', p.bandT), dashDur: edge(p, '_dsA', p.dashT), hit, dead: down, select: !game });
-      R.instSkin(set.skin, R.pose(pal), p.x, (p.y || 0), p.z, an.bodyYaw, 1, 1, 1, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
-      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5, 0.85, 0.9, 1, 0.6);   // the lead's hero key light
+      const aiming = time - (p._shotAt ?? -9) < 0.8;
+      // the title screen is the attract fight: he grooves between bursts and fights like in a run when the dead come
+      const pal = an.update({ x: p.x, z: p.z, aim: p.face, dt, aiming, shot,
+        reloadDur: edge(p, '_rlA', p.reloadT) || edge(p, '_bdA', p.bandT), dashDur: edge(p, '_dsA', p.dashT), hit, dead: down,
+        select: !game && !aiming && p.reloadT <= 0 });
+      R.instSkin(set.skin, R.pose(pal), p.x, (p.y || 0), p.z, an.bodyYaw, HS, HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
+      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5.5, 0.85, 0.9, 1, 0.9);   // the lead's hero key light
     } else if (hm) {
       const lord = p.lordT > 0, down = p.downT > 0 || (g.phase === 'lost');
-      R.inst(hm, p.x, (p.y || 0), p.z, p.face, 1, down ? 0.35 : 1, 1, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
+      R.inst(hm, p.x, (p.y || 0), p.z, p.face, HS, down ? 0.35 * HS : HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
       // hero key light: a soft cool-white fill just above and in front, so the main character reads at night from the play camera
-      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5, 0.85, 0.9, 1, 0.6);
+      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5.5, 0.85, 0.9, 1, 0.9);
     }
     shadow(p.x, p.y || 0, p.z, 0.9);
   }

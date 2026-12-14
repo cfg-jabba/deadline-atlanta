@@ -96,7 +96,8 @@ export class Animator {
     if (this.px !== undefined && dt > 0) { vx = (s.x - this.px) / dt; vz = (s.z - this.pz) / dt; if (Math.hypot(vx, vz) > 45) vx = vz = 0; }   // dashes run 30 m/s; more is a teleport
     this.dist = Math.hypot(vx, vz) * dt;          // the ground actually covered this frame: it drives the cycle phase
     this.px = s.x; this.pz = s.z;
-    const k = 1 - Math.exp(-dt * 14); this.vx = (this.vx || 0) + (vx - (this.vx || 0)) * k; this.vz = (this.vz || 0) + (vz - (this.vz || 0)) * k;
+    const k = 1 - Math.exp(-dt * 30);         // 33 ms: the game moves at exact speeds, this only rounds off frame noise
+    this.vx = (this.vx || 0) + (vx - (this.vx || 0)) * k; this.vz = (this.vz || 0) + (vz - (this.vz || 0)) * k;
     const speed = Math.hypot(this.vx, this.vz);
     // state machine
     if (s.dead) this._set('death', 0.12);
