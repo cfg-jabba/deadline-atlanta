@@ -90,7 +90,7 @@ export class UI {
   }
   riderInfo() {
     const i = Math.max(0, CAST.findIndex((q) => q.id === this.hero)), c = CAST[i], s = this.eng.save, skin = SKINS.find((k) => k.id === s.skin) || SKINS[0];
-    $('#ridername').innerHTML = `${c.nick}<small>RIDER ${i + 1} / ${CAST.length}</small>`;
+    $('#ridername').innerHTML = `${c.nick}<small>RIDER ${i + 1} / ${CAST.length}</small>`; { const pn = $('#playname'); if (pn) pn.textContent = c.nick; }   // PLAY AS DESTROY LONELY: you know who you are before you start
     $('#riderinfo').innerHTML = `<div class="nick">${c.nick}</div><div class="who">${c.name} · ${c.hood}</div><p class="blurb">"${c.blurb}"</p>
       <div class="perk">${c.perk}</div><div class="wpn">Starts with <b>${WEAPONS[c.weapon].name}</b></div>
       <div class="fit"><button data-act="fit" data-nonav>FIT: ${skin.name.replace(' (default)', '')} <kbd class="only-pad py pb">Y</kbd></button></div>`;
@@ -108,7 +108,7 @@ export class UI {
     this.show('settings'); const st = this.eng.settings;
     $('#set-q').innerHTML = [['hd', 'HD'], ['crisp', 'MEDIUM'], ['potato', 'LOW'], ['classic', 'RETRO PIXEL']].map(([q, n]) => `<button class="${st.quality === q ? 'sel' : ''}" data-act="quality" data-arg="${q}">${n}</button>`).join('');
     $('#set-z').innerHTML = [150, 260, 380].map((q) => `<button class="${st.maxZ === q ? 'sel' : ''}" data-act="maxz" data-arg="${q}">${q}</button>`).join('');
-    $('#set-vol').value = st.vol; $('#set-shake').textContent = st.shake ? 'ON' : 'OFF'; $('#set-zoom').textContent = (st.zoom || 0) <= 0.15 ? 'CLOSE' : st.zoom < 0.75 ? 'MID' : 'FAR'; $('#set-scan').textContent = st.scan ? 'ON' : 'OFF';
+    $('#set-vol').value = st.vol; $('#set-shake').textContent = st.shake ? 'ON' : 'OFF'; $('#set-zoom').textContent = (st.zoom || 0) < -0.12 ? 'SHOULDER' : (st.zoom || 0) <= 0.15 ? 'CLOSE' : st.zoom < 0.75 ? 'MID' : 'FAR'; $('#set-scan').textContent = st.scan ? 'ON' : 'OFF';
     if (this.keepFocus) { const el = document.querySelector(`#settings [data-act="${this.keepFocus[0]}"]${this.keepFocus[1] ? `[data-arg="${this.keepFocus[1]}"]` : ''}`); if (el) this.focus(el); this.keepFocus = null; }
   }
   act(a, arg, el, src) {
@@ -134,7 +134,7 @@ export class UI {
       case 'quality': this.cb.quality(arg); this.keepFocus = ['quality', arg]; this.settings(); break;
       case 'maxz': st.maxZ = +arg; this.eng.persist(); this.keepFocus = ['maxz', arg]; this.settings(); break;
       case 'shake': st.shake = !st.shake; this.eng.persist(); this.keepFocus = ['shake']; this.settings(); break;
-      case 'zoom': st.zoom = (st.zoom || 0) <= 0.15 ? 0.5 : st.zoom < 0.75 ? 1 : 0; this.eng.persist(); this.keepFocus = ['zoom']; this.settings(); break;   // the mouse wheel also zooms in a run
+      case 'zoom': st.zoom = (st.zoom || 0) < -0.12 ? 0 : (st.zoom || 0) <= 0.15 ? 0.5 : st.zoom < 0.75 ? 1 : -0.32; this.eng.persist(); this.keepFocus = ['zoom']; this.settings(); break;   // the mouse wheel also zooms in a run
       case 'scan': st.scan = !st.scan; this.eng.R.post.scan = st.scan ? 1 : 0; this.eng.persist(); this.keepFocus = ['scan']; this.settings(); break;
       case 'how': this.howFrom = $('#pause').classList.contains('on') ? 'pause' : null; this.show('how'); break;
       case 'back':

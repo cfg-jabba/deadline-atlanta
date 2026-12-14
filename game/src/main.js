@@ -102,7 +102,7 @@ function newGame(opts) {
 }
 function menuScene() {
   menuGame = new Game(eng, { hero: save.hero, seed: 1337 + (Date.now() / 86400000 | 0) });
-  menuGame.admin.god = true; menuGame.admin.spawnMul = 0.5; menuGame.radioQ = []; menuGame.menu = true;
+  menuGame.admin.god = true; menuGame.admin.spawnMul = 0; menuGame.admin.noSpawn = true; menuGame.radioQ = []; menuGame.menu = true;
   // the title shot looks from the south (+z), 8-9 m out and 2.7 m left. Stand the rider where that whole corridor is open
   // street, so no pole, car or wall fills the frame (the owner: "menu screen still stupid fucked up").
   { const p = menuGame.p, wd = menuGame.world;
@@ -135,7 +135,7 @@ function frame(now) {
   const running = game && !paused && !cardsOpen;
   if (running || (!game && menuGame)) {
     acc += dt;
-    const aimW = R.unproject(I.mx, I.my, (g.p.y || 0) + 1.2);
+    const aimW = g.camYaw != null ? [g.p.x + Math.cos(g.camYaw) * 14, g.p.z + Math.sin(g.camYaw) * 14] : R.unproject(I.mx, I.my, (g.p.y || 0) + 1.2);
     let n = 0;
     while (acc >= 1 / 60 && n++ < 5) {
       if (game) g.step(I, aimW); else menuStep(g);
@@ -149,9 +149,8 @@ function frame(now) {
 function menuStep(g) {
   // the attract loop: the messenger holds a fire-lit corner while the dead come
   const fakeI = { down: () => false, hit: () => false, mdown: false, stick: () => null, pad: null, rdown: false };
-  const z = g.nearestZ(g.p.x, g.p.z, 18);
-  fakeI.mdown = !!z && g.t % 3 < 2.2;
-  const aim = z ? [z.x, z.z] : [g.p.x + Math.cos(g.t * 0.3) * 5, g.p.z + Math.sin(g.t * 0.3) * 5];
+  // he faces the camera (+z) with a slow sway, gun low: a hero pose, not a fight
+  const aim = [g.p.x + Math.sin(g.t * 0.35) * 1.6, g.p.z + 6];
   g.step(fakeI, aim); g.timeLeft = 18 * 60;
   if (g.p.ammo <= 0 && g.p.reloadT <= 0) g.p.reloadT = 1;
 }
@@ -179,9 +178,12 @@ let zoomSave = 0;
 canvas.addEventListener('wheel', (e) => {
   if (!game) return;
   e.preventDefault();
-  settings.zoom = clamp((settings.zoom || 0) + Math.sign(e.deltaY) * 0.08, 0, 1);
+  settings.zoom = clamp((settings.zoom || 0) + Math.sign(e.deltaY) * 0.08, -0.32, 1);
   clearTimeout(zoomSave); zoomSave = setTimeout(() => eng.persist(), 400);
 }, { passive: false });
+let otsK = 0, camYaw = null;
+canvas.addEventListener('mousedown', () => { if (game && otsK >= 0.5 && document.pointerLockElement !== canvas) canvas.requestPointerLock?.(); });
+addEventListener('mousemove', (e) => { if (game && otsK >= 0.5 && camYaw !== null && ui.screen !== 'pause') camYaw += e.movementX * (document.pointerLockElement === canvas ? 0.0024 : 0.006); });
 function draw(g, dt, time) {
   const p = g.p, s = g.s, wd = g.world, roof = g.onRoof();
   // camera: high top-down, leaning toward the aim like the old GTA cams
@@ -191,16 +193,17 @@ function draw(g, dt, time) {
     // CLOSE / MID / FAR, or the mouse wheel in a run): 0 is 9.9 m out, the rider about a fifth of the screen tall;
     // 1 is the old wide shot.
     const zm = clamp(settings.zoom || 0, 0, 1);
-    H = 7.5 + 11.5 * zm; D = 6.5 + 9.5 * zm;
+    otsK = I.isTouch ? 0 : clamp(-(settings.zoom || 0) / 0.24, 0, 1);   // 0 top-down .. 1 over the shoulder (desktop only)
+    H = 6.2 + 4.3 * zm; D = 5.4 + 3.1 * zm;   // CLOSE 8.2 m, FAR capped at 13.5 m: never zoom out past the owner's rule
     const leanMax = 2.2 + 3.8 * zm;   // close in, a smaller lean keeps him in frame
     let lx = 0, lz = 0;
     if (I.usingPad) { const lean = (I.padAimActive || I.padFire ? 4.5 : 2) * leanMax / 6; lx = Math.cos(p.aim) * lean; lz = Math.sin(p.aim) * lean; }
     else { const aim = R.unproject(I.mx, I.my, fy + 1.2); lx = (aim[0] - p.x) * 0.22; lz = (aim[1] - p.z) * 0.22; const ll = Math.hypot(lx, lz); if (ll > leanMax) { lx *= leanMax / ll; lz *= leanMax / ll; } }
-    if (!I.isTouch) { fx += lx; fz += lz; }
-    if (roof) { H = 24; D = 19; }
+    if (!I.isTouch && otsK < 0.5) { fx += lx * (1 - otsK); fz += lz * (1 - otsK); }
+    if (roof) { H = 24; D = 19; otsK = 0; }
   } else if (['title', 'how', 'settings', 'boosters'].includes(ui.screen)) {
     // the menu: a low three-quarter shot, the rider holding a fire-lit corner on the right of the frame
-    H = 4.6; D = 8.2; fov = 36; fy = (p.y || 0) + 0.35; fx = p.x - 2.7; fz = p.z + 0.6;
+    H = 0.45; D = 4.3; fov = 36; fy = (p.y || 0) + 1.05; fx = p.x - 0.42; fz = p.z;   // character-select hero shot: eye level, him filling ~3/4 of the height right of centre, menu on the left (owner: "should be closer ... him standing there with the main menu options to the left")
     if (innerWidth < 760) { fx = p.x + 0.4; fz = p.z - 3.7; H = 5.4; D = 9.5; }   // portrait phones: the rider stands below the menu
   }
   else { const a = time * 0.05; fx = p.x + Math.cos(a) * 10; fz = p.z + Math.sin(a) * 6; H = 26; D = 22; }
@@ -208,8 +211,24 @@ function draw(g, dt, time) {
   if (Math.abs(camS.x - fx) > 40 || Math.abs(camS.y - fy) > 20) { camS.x = fx; camS.z = fz; camS.y = fy; }
   eng.shakeV = Math.max(0, eng.shakeV - dt * 1.6);
   const sh = eng.shakeV * eng.shakeV * 2.2, sx = (Math.random() - 0.5) * sh, sz = (Math.random() - 0.5) * sh;
-  R.setCamera([camS.x + sx, camS.y + H, camS.z + D + sz], [camS.x + sx, camS.y, camS.z + sz], fov);
+  let eye = [camS.x + sx, camS.y + H, camS.z + D + sz], look = [camS.x + sx, camS.y, camS.z + sz];
+  if (game && otsK > 0) {
+    // RE4 / Dead Space framing: low behind the right shoulder, the rider on the left third, the crosshair dead ahead
+    if (camYaw === null) camYaw = p.face;
+    const fwx = Math.cos(camYaw), fwz = Math.sin(camYaw), rtx = -fwz, rtz = fwx, py = p.y || 0;
+    let back = 3.0; for (let t = 0.15; t <= 1.001; t += 0.085) if (wd.solid(p.x - fwx * 3.0 * t + rtx * 0.8 * t, p.z - fwz * 3.0 * t + rtz * 0.8 * t)) { back = Math.max(0.9, 3.0 * (t - 0.1)); break; }
+    const oe = [p.x - fwx * back + rtx * 0.8, py + 2.05, p.z - fwz * back + rtz * 0.8], ol = [oe[0] + fwx * 10, py + 1.35, oe[2] + fwz * 10], u = otsK * otsK * (3 - 2 * otsK);
+    eye = eye.map((v, i) => v + (oe[i] - v) * u); look = look.map((v, i) => v + (ol[i] - v) * u); fov += (58 - fov) * u;
+  } else camYaw = null;
+  R.setCamera(eye, look, fov);
+  g.camYaw = game && otsK >= 0.5 && camYaw !== null ? camYaw : null;
+  if (g.camYaw !== null) {   // aim straight down the view: feed the projected aim point back as the mouse
+    const fwx = Math.cos(camYaw), fwz = Math.sin(camYaw), ap = R.project(p.x + fwx * 14, (p.y || 0) + 1.2, p.z + fwz * 14); if (ap) { I.mx = ap[0]; I.my = ap[1]; }
+  }
 
+  if (!game) {   // the title hero shot: a warm key from the camera side and a cool rim behind, so he reads against the dark street
+    const py = p.y || 0; R.light(p.x - 0.9, py + 2.0, p.z + 2.4, 6.5, 1, 0.9, 0.78, 1.6); R.light(p.x + 0.9, py + 2.3, p.z - 1.4, 5, 0.45, 0.6, 1, 1.5);
+  }
   // ---- lights: the city is dead, the fires are not
   const flick = (i) => 0.75 + 0.25 * Math.sin(time * 13 + i * 7.1) * Math.sin(time * 7.3 + i * 3.3);
   for (let i = 0; i < wd.lights.length; i++) {
@@ -259,15 +278,15 @@ function draw(g, dt, time) {
       R.instSkin(set.skin, R.pose(pal), p.x, (p.y || 0), p.z, an.bodyYaw, HS, HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
       { const gun = GUNS[p.weapon], hp = gun && !down && handGrip(an);   // the gun in his right hand, pointing down the aim
         if (hp) { const c = Math.cos(an.bodyYaw), sn = Math.sin(an.bodyYaw), mx = hp[0] * HS, my = hp[1] * HS, mz = hp[2] * HS;
-          const GS = HS * 1.8; R.inst(gun, p.x + mx * c - mz * sn, (p.y || 0) + my, p.z + mx * sn + mz * c, p.face, GS, GS, GS); } }   // 1.8x: a real 23 cm pistol vanishes from the play camera
-      R.rim(set.skin, game ? 1 : 0.7);          // hero back-light (engine.js): an all-black fit still cuts a silhouette
-      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5.5, 0.85, 0.9, 1, 0.9);   // the lead's hero key light
+          const GS = HS * 1.15; R.inst(gun, p.x + mx * c - mz * sn, (p.y || 0) + my, p.z + mx * sn + mz * c, p.face, GS, GS, GS); } }   // near real size: the owner called 1.8x "massive"
+      R.rim(set.skin, game ? 1.6 : 1.5);          // hero back-light (engine.js): an all-black fit still cuts a silhouette
+      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 6.5, 0.9, 0.92, 1, 1.35);   // the lead's hero key light
     } else if (hm) {
       const lord = p.lordT > 0, down = p.downT > 0 || (g.phase === 'lost');
       R.inst(hm, p.x, (p.y || 0), p.z, p.face, HS, down ? 0.35 * HS : HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
-      R.rim(hm, game ? 1 : 0.7);
+      R.rim(hm, game ? 1.6 : 1.5);
       // hero key light: a soft cool-white fill just above and in front, so the main character reads at night from the play camera
-      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5.5, 0.85, 0.9, 1, 0.9);
+      R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 6.5, 0.9, 0.92, 1, 1.35);
     }
     shadow(p.x, p.y || 0, p.z, 0.9);
   }

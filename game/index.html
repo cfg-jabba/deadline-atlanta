@@ -46,6 +46,7 @@ kbd.pb { border-radius: 50%; min-width: 1.6em; padding: 1px 0; } kbd.pa { border
 .menu > button { text-align: left; font-size: 26px; padding: 7px 16px; background: transparent; border: none; color: var(--dim); clip-path: polygon(0 0, 100% 0, 96% 100%, 0 100%); }
 .menu > button:hover, body.nav .menu > button.focus { color: #fff; background: linear-gradient(90deg, var(--red), rgba(226,36,44,.0)); }
 .menu > button.play { font-size: 46px; color: #fff; padding: 4px 16px 6px; letter-spacing: .08em; }
+.menu > button.play small.playas { display: block; font-size: 13px; letter-spacing: .34em; color: #f5c542; margin-bottom: 2px; text-shadow: 0 0 10px rgba(245,197,66,.45); }
 .menu > button.play kbd { font-size: 14px; vertical-align: middle; margin-left: 10px; opacity: .8; }
 .menu > button.on666 { color: #ff3b3b; }
 .rider { display: flex; align-items: center; gap: 6px; margin: 4px 0 10px; }
@@ -194,7 +195,7 @@ body.nav #cards .cardwrap.focus .card { outline: 2px solid #fff; }
     <div class="logo">DEAD<span>LINE</span><small>ATLANTA</small></div>
     <div class="tag">18 MINUTES TO DAWN · 6 GEARS · 1 WAY OUT</div>
     <div class="menu">
-      <button class="play" data-act="start" data-first>PLAY <kbd class="only-kb">ENTER</kbd><kbd class="pb pa only-pad">A</kbd></button>
+      <button class="play" data-act="start" data-first><small class="playas">PLAY AS</small><span id="playname">PLAY</span> <kbd class="only-kb">ENTER</kbd><kbd class="pb pa only-pad">A</kbd></button>
       <div class="rider"><button data-act="prevhero" aria-label="previous rider">◀</button><div id="ridername"></div><button data-act="nexthero" aria-label="next rider">▶</button></div>
       <button id="b666" data-act="t666" style="display:none">666 MODE: OFF</button>
       <button data-act="how">HOW TO PLAY</button>

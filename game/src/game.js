@@ -270,6 +270,7 @@ export class Game {
     if (ms) { mx = ms.x * ms.m; mz = ms.y * ms.m; }
     if (as) { if (as.m > 0.2) { aimA = this.aimAssist(Math.atan2(as.y, as.x)); fire = true; } }
     if (I.padMove) { mx = I.padMove.x; mz = I.padMove.y; }
+    if (this.camYaw != null && !I.padMove) { const c = Math.cos(this.camYaw), sn = Math.sin(this.camYaw), f = -mz, rt = mx; mx = c * f - sn * rt; mz = sn * f + c * rt; }   // over the shoulder: W walks into the view
     if (I.usingPad && I.padAim != null) aimA = this.aimAssist(I.padAim);   // pad aim snaps gently onto a target in a 12° cone
     if (I.padFire) fire = true;
     // after a perk pick (or any menu), the trigger has to come up once before the gun talks again
