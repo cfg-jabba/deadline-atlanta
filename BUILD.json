@@ -1,9 +1,9 @@
 {
  "name": "DEADLINE: ATLANTA",
- "built": "2026-12-14 07:19 UTC",
- "id": "e3c7583c76",
- "files": 526,
- "bytes": 23077951,
+ "built": "2026-12-14 07:22 UTC",
+ "id": "207cc15c02",
+ "files": 528,
+ "bytes": 23201655,
  "models": 157,
  "pages": [
   "game/index.html",
@@ -188,7 +188,7 @@
   "game/assets/models/zombie_walkA.dzm",
   "game/assets/models/zombie_walkB.dzm"
  ],
- "manifestAssets": 300,
+ "manifestAssets": 301,
  "folderLinksFixed": 8,
  "broken": [],
  "unlinked": [],
@@ -200,8 +200,8 @@
    "bytes": 14058
   },
   "game": {
-   "files": 298,
-   "bytes": 8623825
+   "files": 300,
+   "bytes": 8747529
   },
   "site": {
    "files": 43,
