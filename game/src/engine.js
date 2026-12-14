@@ -216,7 +216,7 @@ vec3 skin(vec3 p, inout vec3 n){
 const VS = `#version 300 es
 precision highp float;
 ${INST}
-out vec3 vW; out vec3 vN; out vec3 vCol; out float vFlash; flat out float vMat; flat out float vSm;
+out vec3 vW; out vec3 vN; out vec3 vCol; out float vFlash; flat out float vMat; flat out float vSm; flat out float vHero;
 void main(){
   vec3 p = aPos * uScale * 32767.0;
   float ly = p.y;                 // bind-pose height: the dress modes colour by it
@@ -237,14 +237,15 @@ void main(){
   } else if (mode > 1.5 && mode < 2.5) {    // OPIUM BLACK dress: all black + silver, skin kept
     float l = dot(col, vec3(0.3,0.59,0.11));
     bool skinish = col.r > col.g && col.g > col.b && col.r - col.b > 0.12 && col.r - col.b < 0.45 && ly > 1.35;
-    if (!skinish) col = l > 0.62 ? vec3(0.78,0.8,0.85) : vec3(0.05 + l*0.12);
+    // the head (hair, face) is who the rider is: from the top-down camera it is the part you see, so it keeps its colour
+    if (!skinish && ly < 1.5) col = l > 0.62 ? vec3(0.78,0.8,0.85) : vec3(0.05 + l*0.12);
   } else {
     col = mix(col, iC.rgb, iC.a);
   }
 #ifdef LINEAR
   col = pow(col, vec3(2.2));
 #endif
-  vCol = col; vFlash = iB.w; vW = w; vN = n; vSm = aNrm.w;
+  vCol = col; vFlash = iB.w; vW = w; vN = n; vSm = aNrm.w; vHero = iD.w;
   gl_Position = uVP * vec4(w, 1.0);
 }`;
 
@@ -252,7 +253,7 @@ const FS = `#version 300 es
 precision highp float;
 precision highp usampler2D;
 precision highp sampler2DShadow;
-in vec3 vW; in vec3 vN; in vec3 vCol; in float vFlash; flat in float vMat; flat in float vSm;
+in vec3 vW; in vec3 vN; in vec3 vCol; in float vFlash; flat in float vMat; flat in float vSm; flat in float vHero;
 uniform vec3 uAmb, uSunDir, uSunCol, uSunLin, uFog, uFocus, uEye;
 uniform vec4 uSpot, uSpotDir;
 uniform float uFogR, uTime, uGroundMode, uWorld, uEmisK;
@@ -457,6 +458,16 @@ void main(){
 #else
   vec3 col = base * diff + emis + vec3(vFlash);
 #endif
+  // hero back-light: an additive cool fresnel edge on the player alone (iD.w = strength). It does not multiply the
+  // albedo, so an all-black fit at night still cuts a clean silhouette off any street, roof or crowd.
+  if (vHero > 0.0) {
+    float f = pow(1.0 - clamp(dot(N, V), 0.0, 1.0), 4.0);   // the edge only: from above most of a body grazes the view
+#ifdef LINEAR
+    col += vec3(0.2, 0.26, 0.38) * f * vHero;
+#else
+    col += vec3(0.34, 0.4, 0.5) * f * vHero;
+#endif
+  }
   float fd = length(vW.xz - uFocus.xz);
   float fog = clamp((fd - uFogR*0.45) / uFogR, 0.0, 1.0);
   col = mix(col, uFog, fog * fog);
@@ -1103,6 +1114,8 @@ export class Renderer {
     this.inst(m, x, y, z, yaw, sx, sy, sz, flash, tr, tg, tb, ta, mode, e1);
     if (row >= 0 && m.skin) m.data[(m.cnt - 1) * IST + 14] = row + 1;
   }
+  // the hero back-light on the instance just submitted to m (0 = off, 1 = the player's default)
+  rim(m, k = 1) { if (m.cnt) m.data[(m.cnt - 1) * IST + 15] = k; }
   pt(x, y, z, size, r, g, b, a, add = false) {
     if (add) { if (this.ptAddN >= this.ptCap) return; const o = this.ptAddN++ * 8, d = this.ptAdd; d[o] = x; d[o + 1] = y; d[o + 2] = z; d[o + 3] = size; d[o + 4] = r; d[o + 5] = g; d[o + 6] = b; d[o + 7] = a; }
     else { if (this.ptN >= this.ptCap) return; const o = this.ptN++ * 8, d = this.ptData; d[o] = x; d[o + 1] = y; d[o + 2] = z; d[o + 3] = size; d[o + 4] = r; d[o + 5] = g; d[o + 6] = b; d[o + 7] = a; }

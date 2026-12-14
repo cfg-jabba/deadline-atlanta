@@ -87,8 +87,10 @@ export class Animator {
   _freeze() { this.fq.set(this.q); this.fo.set(this.o); this.fadeT = 0; this.fadeDur = FADE; }
   _set(state, fade = FADE) { if (this.state === state) return; this._freeze(); this.fadeDur = fade; this.state = state; this.stateT = 0; }
 
-  // s: {x, z, aim (yaw), dt, aiming, shot, reloadDur (>0 starts a reload), dashDur (>0 starts a dash), hit, dead, select}
+  // s: {x, z, aim (yaw), dt, aiming, shot, reloadDur (>0 starts a reload), dashDur (>0 starts a dash), hit, dead, select,
+  //     scale (the instance scale the body is drawn at: its stride grows with it, so the feet still keep to the ground)}
   update(s) {
+    this.scale = s.scale || 1;
     const dt = Math.min(0.1, Math.max(0, s.dt)), R = this.rig, C = R.clips;
     this.t += dt; this.stateT += dt; this.fadeT += dt;
     // ground velocity from the positions the game moved us to
@@ -177,7 +179,7 @@ export class Animator {
       if (speed >= cyc[i].speed) { a = cyc[i]; b = cyc[Math.min(i + 1, cyc.length - 1)]; w = b === a ? 0 : clamp((speed - a.speed) / (b.speed - a.speed), 0, 1); }
     }
     const stride = a.stride + (b.stride - a.stride) * w;
-    this.phase = (this.phase + this.dir * this.dist / Math.max(0.1, stride) + 1) % 1;
+    this.phase = (this.phase + this.dir * this.dist / Math.max(0.1, stride * this.scale) + 1) % 1;
     const idleW = 1 - smooth((speed - 0.15) / 0.9);
     sample(a, this.phase * a.dur, this.q, this.o);
     if (w > 0.001) { sample(b, this.phase * b.dur, this.tq, this.to); this._mix(this.tq, this.to, w); }

@@ -222,14 +222,16 @@ function draw(g, dt, time) {
       const hit = p.flash > (p._flA || 0) + 0.4; p._flA = p.flash;
       const aiming = time - (p._shotAt ?? -9) < 0.8;
       // the title screen is the attract fight: he grooves between bursts and fights like in a run when the dead come
-      const pal = an.update({ x: p.x, z: p.z, aim: p.face, dt, aiming, shot,
+      const pal = an.update({ x: p.x, z: p.z, aim: p.face, dt, aiming, shot, scale: HS,
         reloadDur: edge(p, '_rlA', p.reloadT) || edge(p, '_bdA', p.bandT), dashDur: edge(p, '_dsA', p.dashT), hit, dead: down,
         select: !game && !aiming && p.reloadT <= 0 });
       R.instSkin(set.skin, R.pose(pal), p.x, (p.y || 0), p.z, an.bodyYaw, HS, HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
+      R.rim(set.skin, game ? 1 : 0.7);          // hero back-light (engine.js): an all-black fit still cuts a silhouette
       R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5.5, 0.85, 0.9, 1, 0.9);   // the lead's hero key light
     } else if (hm) {
       const lord = p.lordT > 0, down = p.downT > 0 || (g.phase === 'lost');
       R.inst(hm, p.x, (p.y || 0), p.z, p.face, HS, down ? 0.35 * HS : HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
+      R.rim(hm, game ? 1 : 0.7);
       // hero key light: a soft cool-white fill just above and in front, so the main character reads at night from the play camera
       R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 5.5, 0.85, 0.9, 1, 0.9);
     }
