@@ -360,6 +360,10 @@ export class UI {
       c.strokeStyle = 'rgba(0,0,0,.85)'; c.lineWidth = 6; c.strokeText(a.text, w / 2, y); c.fillStyle = a.col; c.fillText(a.text, w / 2, y); y += a.big ? 46 : 32;
     }
     c.globalAlpha = 1;
+    // you are here: a bobbing chevron over the rider's head, gold on a dark outline, so the main character never gets lost in the horde
+    if (g.phase !== 'lost') { const s = R.project(p.x, py + 2.75, p.z); if (s) { const x = s[0], yy = s[1] - 6 + Math.sin(time * 4) * 3;
+      c.lineJoin = 'round'; c.beginPath(); c.moveTo(x - 14, yy - 14); c.lineTo(x + 14, yy - 14); c.lineTo(x, yy + 5); c.closePath();
+      c.shadowColor = 'rgba(255,216,74,.7)'; c.shadowBlur = 12; c.lineWidth = 5; c.strokeStyle = 'rgba(0,0,0,.85)'; c.stroke(); c.fillStyle = p.hp / g.s.hpMax < 0.25 && (this.frame >> 3) % 2 ? '#ff4a3a' : '#ffd84a'; c.fill(); c.shadowBlur = 0; } }
     // stamina: a small wheel beside the rider, only while it is being spent
     const sf = p.stam / g.s.stamMax; this.stamA = Math.max(0, Math.min(1, (this.stamA || 0) + (sf < 0.995 ? dt * 6 : -dt * 2)));
     if (this.stamA > 0.01) { const s = R.project(p.x, py + 1.1, p.z); if (s) { const x = s[0] + 30, yy = s[1] - 8; c.globalAlpha = this.stamA; c.lineWidth = 4; c.strokeStyle = 'rgba(0,0,0,.6)'; c.beginPath(); c.arc(x, yy, 9, 0, 7); c.stroke(); c.strokeStyle = sf < 0.25 ? '#ff5a4f' : '#f2e15a'; c.beginPath(); c.arc(x, yy, 9, -Math.PI / 2, -Math.PI / 2 + sf * Math.PI * 2); c.stroke(); c.globalAlpha = 1; } }

@@ -9,32 +9,34 @@
     "walkB": "a_opium_walkB.dzm",
     "attack": "a_opium_attack.dzm"
    },
-   "height": 1.816,
+   "height": 1.807,
    "tris": 12004,
    "grip_r": {
     "idle": [
-     0.06,
-     0.808,
-     0.272
+     0.076,
+     0.825,
+     0.269
     ],
     "walkA": [
-     0.288,
-     0.903,
-     0.237
+     0.296,
+     0.909,
+     0.231
     ],
     "walkB": [
-     -0.212,
-     0.821,
-     0.233
+     -0.185,
+     0.832,
+     0.234
     ],
     "attack": [
-     0.563,
-     1.482,
-     -0.028
+     0.556,
+     1.466,
+     -0.024
     ]
    },
    "source": "sheet A row 1 col 1",
-   "grade": 0.7
+   "grade": 0.7,
+   "skin": "a_opium_skin.dzm",
+   "anim": "a_opium.dza"
   },
   {
    "id": "a_trader",

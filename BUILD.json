@@ -1,10 +1,10 @@
 {
  "name": "DEADLINE: ATLANTA",
- "built": "2026-12-14 07:03 UTC",
- "id": "9154494830",
- "files": 525,
- "bytes": 22426767,
- "models": 156,
+ "built": "2026-12-14 07:08 UTC",
+ "id": "e42a71921a",
+ "files": 526,
+ "bytes": 23076972,
+ "models": 157,
  "pages": [
   "game/index.html",
   "game/tools/propview.html",
@@ -35,6 +35,7 @@
   "game/assets/cosmetics/studded_collar.dzm",
   "game/assets/models/chars/a_opium_attack.dzm",
   "game/assets/models/chars/a_opium_idle.dzm",
+  "game/assets/models/chars/a_opium_skin.dzm",
   "game/assets/models/chars/a_opium_walkA.dzm",
   "game/assets/models/chars/a_opium_walkB.dzm",
   "game/assets/models/chars/a_trader_attack.dzm",
@@ -187,7 +188,7 @@
   "game/assets/models/zombie_walkA.dzm",
   "game/assets/models/zombie_walkB.dzm"
  ],
- "manifestAssets": 299,
+ "manifestAssets": 300,
  "folderLinksFixed": 8,
  "broken": [],
  "unlinked": [],
@@ -199,8 +200,8 @@
    "bytes": 14058
   },
   "game": {
-   "files": 297,
-   "bytes": 7973064
+   "files": 298,
+   "bytes": 8622846
   },
   "site": {
    "files": 43,
@@ -229,8 +230,8 @@
    "bytes": 802102
   },
   {
-   "file": "studio/arsenal/shots/03_cards_a.png",
-   "bytes": 596143
+   "file": "game/assets/models/chars/a_opium_skin.dzm",
+   "bytes": 648844
   }
  ],
  "baseUrl": "https://cfg-jabba.github.io/deadline-atlanta/"

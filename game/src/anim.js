@@ -93,7 +93,8 @@ export class Animator {
     this.t += dt; this.stateT += dt; this.fadeT += dt;
     // ground velocity from the positions the game moved us to
     let vx = 0, vz = 0;
-    if (this.px !== undefined && dt > 0) { vx = (s.x - this.px) / dt; vz = (s.z - this.pz) / dt; if (Math.hypot(vx, vz) > 25) vx = vz = 0; }
+    if (this.px !== undefined && dt > 0) { vx = (s.x - this.px) / dt; vz = (s.z - this.pz) / dt; if (Math.hypot(vx, vz) > 45) vx = vz = 0; }   // dashes run 30 m/s; more is a teleport
+    this.dist = Math.hypot(vx, vz) * dt;          // the ground actually covered this frame: it drives the cycle phase
     this.px = s.x; this.pz = s.z;
     const k = 1 - Math.exp(-dt * 14); this.vx = (this.vx || 0) + (vx - (this.vx || 0)) * k; this.vz = (this.vz || 0) + (vz - (this.vz || 0)) * k;
     const speed = Math.hypot(this.vx, this.vz);
@@ -111,7 +112,8 @@ export class Animator {
       this.dir = back ? -1 : 1;
       const want = back ? mv + Math.PI : mv;
       this.bodyYaw += angDiff(this.bodyYaw, want) * Math.min(1, dt * 12);
-    } else if (this.state !== 'death') { this.dir = 1; this.bodyYaw += angDiff(this.bodyYaw, aim) * Math.min(1, dt * 6); }
+    } else if (this.state === 'dash' && speed > 0.4) { this.dir = 1; this.bodyYaw += angDiff(this.bodyYaw, Math.atan2(this.vz, this.vx)) * Math.min(1, dt * 30); }
+    else if (this.state !== 'death') { this.dir = 1; this.bodyYaw += angDiff(this.bodyYaw, aim) * Math.min(1, dt * 6); }
     // ---- base pose
     if (this.state === 'death') sample(C.death, this.stateT, this.q, this.o);
     else if (this.state === 'dash') sample(C.dash, this.stateT * (C.dash.dur / Math.max(0.05, this.dashDur)), this.q, this.o);
@@ -166,14 +168,15 @@ export class Animator {
   }
 
   _loco(speed, dt) {
-    const C = this.rig.clips, cyc = [C.walk, C.run, C.sprint].filter(Boolean);
-    // pick the two keyed cycles around the speed; stride blends with them so the phase rate matches the ground
+    const C = this.rig.clips, cyc = [C.walk, C.jog, C.run, C.sprint].filter(Boolean);
+    // pick the two keyed cycles around the speed. The phase advances by the distance really covered over the blended
+    // stride, so a planted foot keeps pace with the ground whatever the frame time does.
     let a = cyc[0], b = cyc[0], w = 0;
     for (let i = 0; i < cyc.length; i++) {
       if (speed >= cyc[i].speed) { a = cyc[i]; b = cyc[Math.min(i + 1, cyc.length - 1)]; w = b === a ? 0 : clamp((speed - a.speed) / (b.speed - a.speed), 0, 1); }
     }
     const stride = a.stride + (b.stride - a.stride) * w;
-    this.phase = (this.phase + this.dir * speed / Math.max(0.1, stride) * dt + 1) % 1;
+    this.phase = (this.phase + this.dir * this.dist / Math.max(0.1, stride) + 1) % 1;
     const idleW = 1 - smooth((speed - 0.15) / 0.9);
     sample(a, this.phase * a.dur, this.q, this.o);
     if (w > 0.001) { sample(b, this.phase * b.dur, this.tq, this.to); this._mix(this.tq, this.to, w); }
