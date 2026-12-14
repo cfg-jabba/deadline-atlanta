@@ -179,9 +179,9 @@ function makeNormals(d, ground) {
 // ---------------------------------------------------------------- render tiers
 // h: internal height cap, dyn: dynamic resolution range. maxl: lights per grid cell.
 export const TIERS = {
-  potato: { id: 'potato', label: 'POTATO', desc: 'lowest cost: no shadows, no post', h: 720, dyn: [0.8, 1], linear: false, shadow: 0, taps: 0, maxl: 4, spec: false, detail: false, ao: 0, vol: 0, bloom: 0, haze: false, fxaa: false, soft: false, spot: 0, post: 'simple', pixel: false, flatn: false },
+  potato: { id: 'potato', label: 'POTATO', desc: 'lowest cost: no shadows, no post', h: 900, dyn: [0.8, 1], linear: false, shadow: 0, taps: 0, maxl: 4, spec: false, detail: false, ao: 0, vol: 0, bloom: 0, haze: false, fxaa: false, soft: false, spot: 0, post: 'simple', pixel: false, flatn: false },
   retro: { id: 'retro', label: 'RETRO', desc: 'the original 270p pixel look', h: 0, dyn: null, linear: false, shadow: 1024, taps: 1, maxl: 8, spec: false, detail: false, ao: 0, vol: 0, bloom: 0, haze: false, fxaa: false, soft: false, spot: 0, post: 'retro', pixel: true, flatn: true },
-  ps3: { id: 'ps3', label: 'PS3', desc: '1080p HDR, bloom, shadows, AO, haze', h: 1080, dyn: [0.85, 1], linear: true, shadow: 1024, taps: 4, maxl: 16, spec: true, detail: true, ao: 8, vol: 6, bloom: 5, haze: true, fxaa: true, soft: true, spot: 0, post: 'cine', pixel: false, flatn: false },
+  ps3: { id: 'ps3', label: 'PS3', desc: '1080p HDR, bloom, shadows, AO, haze', h: 2160, dyn: [0.85, 1], linear: true, shadow: 1024, taps: 4, maxl: 16, spec: true, detail: true, ao: 8, vol: 6, bloom: 5, haze: true, fxaa: true, soft: true, spot: 0, post: 'cine', pixel: false, flatn: false },
   high: { id: 'high', label: 'HIGH', desc: 'native res, 2K shadows, shadowed flashlight', h: 2160, dyn: [0.9, 1], linear: true, shadow: 2048, taps: 8, maxl: 16, spec: true, detail: true, ao: 12, vol: 10, bloom: 6, haze: true, fxaa: true, soft: true, spot: 1024, post: 'cine', pixel: false, flatn: false },
 };
 const LADDER = ['potato', 'ps3', 'high'];        // auto steps along this; RETRO is a style, never picked by auto
@@ -784,6 +784,9 @@ void main(){
     c = (B.a < lMin || B.a > lMax) ? A.rgb * 0.5 : B.rgb;
   }
 #endif
+  // sharpen (4-tap unsharp mask): crisp edges after FXAA and any dynamic-res upscale
+  vec3 nb = texture(uSrc, p + vec2(uRcp.x, 0.0)).rgb + texture(uSrc, p - vec2(uRcp.x, 0.0)).rgb + texture(uSrc, p + vec2(0.0, uRcp.y)).rgb + texture(uSrc, p - vec2(0.0, uRcp.y)).rgb;
+  c = max(c + (c - nb * 0.25) * 0.5, 0.0);
   float n = fract(sin(dot(gl_FragCoord.xy + vec2(fract(uTime * 7.13) * 97.0, fract(uTime * 3.71) * 89.0), vec2(12.9898, 78.233))) * 43758.5453) - 0.5;
   float l = dot(c, vec3(0.299, 0.587, 0.114));
   c += n * uGrain * (0.35 + 0.65 * (1.0 - abs(l - 0.35) * 1.6));
@@ -865,7 +868,7 @@ export class Renderer {
     this.meshes = []; this.lowH = 270; this.lights = []; this.post = { tint: [0, 0, 0, 0], flash: 0, scan: 1 };
     this.stats = { draws: 0, tris: 0, pts: 0, lights: 0, shadowTris: 0 };
     // look knobs (live-tunable: __deadline.eng.R.look)
-    this.look = { exposure: 1.9, bloom: 0.11, bloomTh: 0.9, ao: 0.85, aoR: 0.85, vol: 1.0, volLights: 0.4, moonVol: 0.003, ca: 0.55, grain: 0.035, vign: 1.05, haze: 0.0022, emis: 3.0, boost: 3.2, blob: 0.55, lightK: 1.25 };
+    this.look = { exposure: 1.9, bloom: 0.04, bloomTh: 0.9, ao: 0.85, aoR: 0.85, vol: 0.35, volLights: 0.15, moonVol: 0.003, ca: 0, grain: 0, vign: 0.45, haze: 0.0022, emis: 3.0, boost: 3.2, blob: 0.55, lightK: 1.25 };
     this.ptCap = 12000; this.ptData = new Float32Array(this.ptCap * 8); this.ptN = 0; this.ptAddN = 0; this.ptAdd = new Float32Array(this.ptCap * 8);
     this.L = new Float32Array(256 * 4 * 3); this.cellsU8 = null;
     this.gpuMs = 0; this.cpuMs = 0; this.fps = 60; this.prof = false; this.profMs = {};

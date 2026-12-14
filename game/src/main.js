@@ -130,6 +130,7 @@ function frame(now) {
     if (cardsOpen) {
       for (let i = 0; i < cardsOpen.length; i++) if (I.hit(String(i + 1))) ui.choose(i, 'key');
       if (I.hit('r') || I.hit('x')) ui.requestRedraw('key');
+      if (game && I.hit('z')) { settings.zoom = (settings.zoom || 0) < -0.12 ? 0 : -0.32; eng.persist(); }   // Z: over the shoulder <-> top-down
     }
   }
   const running = game && !paused && !cardsOpen;
@@ -182,8 +183,10 @@ canvas.addEventListener('wheel', (e) => {
   clearTimeout(zoomSave); zoomSave = setTimeout(() => eng.persist(), 400);
 }, { passive: false });
 let otsK = 0, camYaw = null;
-canvas.addEventListener('mousedown', () => { if (game && otsK >= 0.5 && document.pointerLockElement !== canvas) canvas.requestPointerLock?.(); });
-addEventListener('mousemove', (e) => { if (game && otsK >= 0.5 && camYaw !== null && ui.screen !== 'pause') camYaw += e.movementX * (document.pointerLockElement === canvas ? 0.0024 : 0.006); });
+// the shoulder cam owns the mouse only while you are actually playing: any menu, perk cards or end screen gets it back
+const otsLive = () => game && otsK >= 0.5 && ui.screen === 'none' && !ui.cards && (game.phase !== 'lost' && game.phase !== 'won');
+canvas.addEventListener('mousedown', () => { if (otsLive() && document.pointerLockElement !== canvas) canvas.requestPointerLock?.(); });
+addEventListener('mousemove', (e) => { if (otsLive() && camYaw !== null) camYaw += e.movementX * (document.pointerLockElement === canvas ? 0.0024 : 0.006); });
 function draw(g, dt, time) {
   const p = g.p, s = g.s, wd = g.world, roof = g.onRoof();
   // camera: high top-down, leaning toward the aim like the old GTA cams
@@ -195,11 +198,12 @@ function draw(g, dt, time) {
     const zm = clamp(settings.zoom || 0, 0, 1);
     otsK = I.isTouch ? 0 : clamp(-(settings.zoom || 0) / 0.24, 0, 1);   // 0 top-down .. 1 over the shoulder (desktop only)
     H = 6.2 + 4.3 * zm; D = 5.4 + 3.1 * zm;   // CLOSE 8.2 m, FAR capped at 13.5 m: never zoom out past the owner's rule
-    const leanMax = 2.2 + 3.8 * zm;   // close in, a smaller lean keeps him in frame
+    const leanMax = 0.9 + 4.1 * zm;   // a small lean: he stays centred, never pushed up into the HUD   // close in, a smaller lean keeps him in frame
     let lx = 0, lz = 0;
     if (I.usingPad) { const lean = (I.padAimActive || I.padFire ? 4.5 : 2) * leanMax / 6; lx = Math.cos(p.aim) * lean; lz = Math.sin(p.aim) * lean; }
-    else { const aim = R.unproject(I.mx, I.my, fy + 1.2); lx = (aim[0] - p.x) * 0.22; lz = (aim[1] - p.z) * 0.22; const ll = Math.hypot(lx, lz); if (ll > leanMax) { lx *= leanMax / ll; lz *= leanMax / ll; } }
+    else { const aim = R.unproject(I.mx, I.my, fy + 1.2); lx = (aim[0] - p.x) * 0.12; lz = (aim[1] - p.z) * 0.12; const ll = Math.hypot(lx, lz); if (ll > leanMax) { lx *= leanMax / ll; lz *= leanMax / ll; } }
     if (!I.isTouch && otsK < 0.5) { fx += lx * (1 - otsK); fz += lz * (1 - otsK); }
+    fy += 0.9;   // look at his chest, not his feet, so he sits in the middle of the screen
     if (roof) { H = 24; D = 19; otsK = 0; }
   } else if (['title', 'how', 'settings', 'boosters'].includes(ui.screen)) {
     // the menu: a low three-quarter shot, the rider holding a fire-lit corner on the right of the frame
@@ -222,12 +226,13 @@ function draw(g, dt, time) {
   } else camYaw = null;
   R.setCamera(eye, look, fov);
   g.camYaw = game && otsK >= 0.5 && camYaw !== null ? camYaw : null;
-  if (g.camYaw !== null) {   // aim straight down the view: feed the projected aim point back as the mouse
+  if (!otsLive() && document.pointerLockElement === canvas) document.exitPointerLock?.();
+  if (g.camYaw !== null && otsLive()) {   // aim straight down the view: feed the projected aim point back as the mouse
     const fwx = Math.cos(camYaw), fwz = Math.sin(camYaw), ap = R.project(p.x + fwx * 14, (p.y || 0) + 1.2, p.z + fwz * 14); if (ap) { I.mx = ap[0]; I.my = ap[1]; }
   }
 
   if (!game) {   // the title hero shot: a warm key from the camera side and a cool rim behind, so he reads against the dark street
-    const py = p.y || 0; R.light(p.x - 0.9, py + 2.0, p.z + 2.4, 6.5, 1, 0.9, 0.78, 1.6); R.light(p.x + 0.9, py + 2.3, p.z - 1.4, 5, 0.45, 0.6, 1, 1.5);
+    const py = p.y || 0; R.light(p.x - 0.9, py + 2.0, p.z + 2.4, 6.5, 1, 0.88, 0.74, 0.85); R.light(p.x + 0.9, py + 2.3, p.z - 1.4, 5, 0.45, 0.6, 1, 0.9);
   }
   // ---- lights: the city is dead, the fires are not
   const flick = (i) => 0.75 + 0.25 * Math.sin(time * 13 + i * 7.1) * Math.sin(time * 7.3 + i * 3.3);
@@ -246,13 +251,13 @@ function draw(g, dt, time) {
   for (let i = 0; i < wd.smokers.length; i++) { const sm = wd.smokers[i]; R.light(sm.x, sm.y + 2, sm.z, 22, 1, 0.42, 0.1, 2.2 * flick(i + 90)); for (let q = 0; q < 3; q++) pt(sm.x + (Math.random() - .5) * 4, sm.y + Math.random() * 4, sm.z + (Math.random() - .5) * 4, 0.9 + Math.random() * 1.2, 1, 0.3 + Math.random() * 0.4, 0.04, 0.9, true); if (Math.random() < 0.3) g.part(sm.x, sm.y + 2, sm.z, (Math.random() - .5) * 3, 3 + Math.random() * 4, (Math.random() - .5) * 3, 2.5, 0.12, 1, 0.55, 0.15, 1, true, -0.3); }
   for (const sm of wd.smokers) if (Math.random() < 0.25) g.part(sm.x + (Math.random() - .5) * 2, sm.y, sm.z + (Math.random() - .5) * 2, 0.8, 2.5 + Math.random(), 0.4, 6, 2.5, 0.09, 0.06, 0.06, 0.5, false, -0.15, 0.1);
   for (const f of g.fires) R.light(f.x, (roof ? g.roof.y : 0) + 1.5, f.z, f.r * 4, 1, 0.45, 0.1, 1.4);
-  if (g.flashes) for (const f of g.flashes) R.light(f.x, f.y, f.z, f.r, 1, 0.7, 0.3, 4 * f.t / 0.25);
+  if (g.flashes) for (const f of g.flashes) R.light(f.x, f.y, f.z, f.r * 0.6, 1, 0.7, 0.3, Math.min(1.2, f.r > 4 ? 2.2 : 0.7) * Math.min(1, f.t / 0.25));   // hits glow softly; only explosions (big r) flare
   for (const n of g.novas) R.light(n.x, n.y + 1, n.z, n.r * 2, 1, 0.05, 0.1, 3);
   if (g.muzzle > 0) {
     g.muzzle -= dt; const ma = g.muzzleA ?? p.aim, mr = Math.random();
-    R.light(p.x + Math.cos(ma), (p.y || 0) + 1.5, p.z + Math.sin(ma), 8, 1, 0.78, 0.4, 1.7);
-    R.inst(M.flash, p.x + Math.cos(ma) * 0.78, (p.y || 0) + 1.25, p.z + Math.sin(ma) * 0.78, ma + (mr - 0.5) * 0.35, 0.75 + mr * 0.6, 1, 0.7 + Math.random() * 0.6, 0.9, 1, 0.8, 0.4, 0.5);
-    pt(p.x + Math.cos(ma) * 0.85, (p.y || 0) + 1.25, p.z + Math.sin(ma) * 0.85, 0.26 + mr * 0.14, 1, 0.85, 0.5, 0.7, true);
+    R.light(p.x + Math.cos(ma), (p.y || 0) + 1.5, p.z + Math.sin(ma), 3, 1, 0.78, 0.4, 0.35);   // a small glow at the gun only: the old 8 m x1.7 light strobed the whole screen every shot
+    R.inst(M.flash, p.x + Math.cos(ma) * 0.78, (p.y || 0) + 1.25, p.z + Math.sin(ma) * 0.78, ma + (mr - 0.5) * 0.35, 0.42 + mr * 0.22, 0.6, 0.45 + Math.random() * 0.25, 0.9, 1, 0.8, 0.4, 0.5);
+    pt(p.x + Math.cos(ma) * 0.85, (p.y || 0) + 1.25, p.z + Math.sin(ma) * 0.85, 0.14 + mr * 0.06, 1, 0.85, 0.5, 0.45, true);
   }
   R.light(p.x, (p.y || 0) + 2.2, p.z, 6, 0.9, 0.75, 0.6, 0.55);   // a little lantern so you always read
 
@@ -274,17 +279,17 @@ function draw(g, dt, time) {
       // the title screen is the attract fight: he grooves between bursts and fights like in a run when the dead come
       const pal = an.update({ x: p.x, z: p.z, aim: p.face, dt, aiming, shot, scale: HS,
         reloadDur: edge(p, '_rlA', p.reloadT) || edge(p, '_bdA', p.bandT), dashDur: edge(p, '_dsA', p.dashT), hit, dead: down,
-        select: !game && !aiming && p.reloadT <= 0 });
+        select: !game && !aiming && p.reloadT <= 0 && g.t < 2.8 });   // the select emote once as the menu opens, then idle (owner: "the constant emote lol")
       R.instSkin(set.skin, R.pose(pal), p.x, (p.y || 0), p.z, an.bodyYaw, HS, HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
       { const gun = GUNS[p.weapon], hp = gun && !down && handGrip(an);   // the gun in his right hand, pointing down the aim
         if (hp) { const c = Math.cos(an.bodyYaw), sn = Math.sin(an.bodyYaw), mx = hp[0] * HS, my = hp[1] * HS, mz = hp[2] * HS;
-          const GS = HS * 1.15; R.inst(gun, p.x + mx * c - mz * sn, (p.y || 0) + my, p.z + mx * sn + mz * c, p.face, GS, GS, GS); } }   // near real size: the owner called 1.8x "massive"
-      R.rim(set.skin, game ? 1.6 : 1.5);          // hero back-light (engine.js): an all-black fit still cuts a silhouette
+          const GS = HS * 1.4; R.rim(gun, 2.5); R.inst(gun, p.x + mx * c - mz * sn, (p.y || 0) + my, p.z + mx * sn + mz * c, p.face, GS, GS, GS); } }   // near real size: the owner called 1.8x "massive"
+      R.rim(set.skin, game ? 1.1 : 0.55);          // hero back-light (engine.js): an all-black fit still cuts a silhouette
       R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 6.5, 0.9, 0.92, 1, 1.35);   // the lead's hero key light
     } else if (hm) {
       const lord = p.lordT > 0, down = p.downT > 0 || (g.phase === 'lost');
       R.inst(hm, p.x, (p.y || 0), p.z, p.face, HS, down ? 0.35 * HS : HS, HS, p.flash * 0.6 + (p.iframe > 0 && p.dashT > 0 ? 0.3 : 0), lord ? 0.35 : 0, 0, lord ? 0.05 : 0, lord ? 0.55 : 0, skinMode);
-      R.rim(hm, game ? 1.6 : 1.5);
+      R.rim(hm, game ? 1.1 : 0.55);
       // hero key light: a soft cool-white fill just above and in front, so the main character reads at night from the play camera
       R.light(p.x + Math.cos(p.face) * 0.4, (p.y || 0) + 3.4, p.z + Math.sin(p.face) * 0.4, 6.5, 0.9, 0.92, 1, 1.35);
     }
@@ -386,7 +391,7 @@ function draw(g, dt, time) {
   const env = {
     amb: [0.36 + nuke * 0.1 + m666 * 0.06, 0.29, 0.28], sunDir: norm([0.45, -1, 0.25]), sunCol: [0.46 + m666 * 0.2, 0.3, 0.27],
     fog: [0.17 + m666 * 0.12 + nuke * 0.15, 0.07, 0.065], cut: wd.cutawayFor && game ? wd.cutawayFor(p.x, p.z, camS.x, camS.z + D) : null, focus: [p.x, p.y || 0, p.z], fogR: roof ? 120 : 64, time,
-    spot: [p.x + Math.cos(p.aim) * 0.6, (p.y || 0) + 1.4, p.z + Math.sin(p.aim) * 0.6, 0.86], spotDir: [Math.cos(p.aim), Math.sin(p.aim), 24, game ? 1.3 : 0.9],
+    spot: [p.x + Math.cos(p.aim) * 0.6, (p.y || 0) + 1.4, p.z + Math.sin(p.aim) * 0.6, 0.86], spotDir: [Math.cos(p.aim), Math.sin(p.aim), 24, game ? 0.8 : 0.9],
   };
   R.post.tint = p.flash > 0 ? [0.7, 0, 0, p.flash * 0.35] : (p.hp < (s.hpMax * 0.25) && game ? [0.5, 0, 0, 0.12 + 0.08 * Math.sin(time * 6)] : (p.lordT > 0 ? [0.4, 0, 0.05, 0.15] : [0, 0, 0, 0]));
   R.post.flash = Math.max(0, R.post.flash - dt * 0.7);
