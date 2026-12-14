@@ -1,0 +1,1338 @@
+{
+  "wing": {
+    "id": "au",
+    "name": "APOCALYPSE UTILITY",
+    "subtitle": "Scavenged survival gear, worn like it was couture",
+    "note": "When the stores burned, the city's real wardrobe turned out to be in its utility closets: riot lockers, trauma wards, rail yards, line trucks, the aquarium's dive locker. This wing is salvage worn with intent: work pants cut into flares, gas masks hung with gold, a shark diver's chainmail cut down into a bomber. Survival was never the flex; surviving like this was.",
+    "palette": [
+      [
+        0.3,
+        0.33,
+        0.2
+      ],
+      [
+        0.62,
+        0.56,
+        0.4
+      ],
+      [
+        0.55,
+        0.25,
+        0.12
+      ],
+      [
+        0.92,
+        0.42,
+        0.08
+      ],
+      [
+        0.45,
+        0.45,
+        0.43
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "au_lemon_pepper_run",
+      "name": "Lemon Pepper Run",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 0,
+      "price": 200,
+      "story": "Every pocket filled at the last corner store on Bankhead. The deepest one is lemon-pepper wings, still warm.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.3,
+        0.33,
+        0.2
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.66,
+        0.52,
+        0.3
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.92,
+        0.42,
+        0.08
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "bandana",
+        "chain",
+        "fingerless_gloves",
+        "backpack"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "vest",
+        "bottom": "stacked",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "washed-black waffle thermal, thumbholes chewed through",
+        "outer": "olive nylon utility vest, zipped to the throat",
+        "bottom": "black stacked denim, cuffs taped tight at the boot",
+        "shoes": "wheat work boots, safety-orange laces",
+        "accessories": "orange paisley bandana, ball chain, half-finger gloves, daypack"
+      }
+    },
+    {
+      "id": "au_tape_job",
+      "name": "Tape Job",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 0,
+      "price": 250,
+      "story": "The hardware stores in Hapeville ran out of everything but duct tape. He took it as a sign, and a dress code.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.5,
+        0.4,
+        0.27
+      ],
+      "bottom": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "shoes": [
+        0.58,
+        0.58,
+        0.56
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.66,
+        0.67,
+        0.68
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "hood_up",
+        "respirator",
+        "safety_pins",
+        "sling_bag"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "puffer",
+        "bottom": "parachute",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "patchwork",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black fleece hoodie, hood up under the collar",
+        "outer": "coyote-brown puffer, patched in squares of silver duct tape",
+        "bottom": "black parachute pants, toggles cinched at the shin",
+        "shoes": "concrete-grey trail runners, worn down to the foam",
+        "accessories": "half-face respirator, safety pins, cross-body sling"
+      }
+    },
+    {
+      "id": "au_weekend_warrior",
+      "name": "Weekend Warrior",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 0,
+      "price": 150,
+      "story": "Spent every Saturday at the airsoft field in Tucker rehearsing for this exact night. He was ready. His gear wasn't.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.36,
+        0.38,
+        0.24
+      ],
+      "bottom": [
+        0.62,
+        0.54,
+        0.38
+      ],
+      "shoes": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.22,
+        0.16,
+        0.1
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "cap",
+        "goggles",
+        "knee_pads",
+        "gloves",
+        "holster"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "flight",
+        "bottom": "cargo",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "canvas"
+      },
+      "pattern": "camo",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black hoodie, hood down",
+        "outer": "woodland-camo flight jacket, sleeve pocket zipped",
+        "bottom": "coyote cargo pants, every pocket empty",
+        "shoes": "black tactical runners, never muddy",
+        "accessories": "brown operator cap, airsoft goggles, plastic knee pads, gloves, airsoft holster"
+      }
+    },
+    {
+      "id": "au_firebreak",
+      "name": "Firebreak",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 0,
+      "price": 300,
+      "story": "Digs a firebreak around Mozley Park every dusk. The fire respects the line. The horde never learned to.",
+      "top": [
+        0.88,
+        0.68,
+        0.14
+      ],
+      "outer": null,
+      "bottom": [
+        0.26,
+        0.33,
+        0.22
+      ],
+      "shoes": [
+        0.3,
+        0.19,
+        0.11
+      ],
+      "accent": [
+        0.72,
+        0.56,
+        0.28
+      ],
+      "trim": [
+        0.15,
+        0.16,
+        0.12
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "goggles",
+        "gloves",
+        "backpack",
+        "belt"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "none",
+        "bottom": "flare",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "canvas"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "yellow fire-line shirt, buttoned to the collar",
+        "outer": null,
+        "bottom": "fire-line green canvas, cut into a flare",
+        "shoes": "brown logger boots, heels worn down",
+        "accessories": "goggles up top, brown leather gloves, fire-shelter pack, belt"
+      }
+    },
+    {
+      "id": "au_cold_rail",
+      "name": "Cold Rail",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 0,
+      "price": 200,
+      "story": "Walks the dead MARTA tunnels under Downtown. The third rail went cold in May; he steps over it like a sleeping dog.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.55,
+        0.25,
+        0.12
+      ],
+      "bottom": [
+        0.24,
+        0.24,
+        0.26
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.6,
+        0.08,
+        0.08
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "hood_up",
+        "bandana",
+        "gloves",
+        "leg_straps"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "zip_hoodie",
+        "bottom": "drop_crotch",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "cotton",
+        "bottom": "cotton"
+      },
+      "pattern": "bleached",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black ribbed tank, stretched out at the arms",
+        "outer": "heavy rust zip hoodie, bleached in streaks by tunnel drip",
+        "bottom": "washed-charcoal drop-crotch pants, strapped at the thigh",
+        "shoes": "black creepers on gum crepe soles an inch deep",
+        "accessories": "rust hood up, red bandana, black rubber gloves, thigh straps"
+      }
+    },
+    {
+      "id": "au_heatwave_rig",
+      "name": "Heatwave Rig",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 0,
+      "price": 350,
+      "story": "August in the blackout, no fans and no ice. The rig carries water, road flares and one good bottle of cologne.",
+      "top": [
+        0.84,
+        0.82,
+        0.76
+      ],
+      "outer": null,
+      "bottom": [
+        0.34,
+        0.36,
+        0.22
+      ],
+      "shoes": [
+        0.11,
+        0.1,
+        0.1
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "mesh",
+      "accessories": [
+        "shades",
+        "harness",
+        "backpack",
+        "studded_belt",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "none",
+        "bottom": "shorts",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": null,
+        "bottom": "canvas"
+      },
+      "pattern": "camo",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "bone mesh tank, salt lines at the collar",
+        "outer": null,
+        "bottom": "olive camo cargo shorts over black leggings",
+        "shoes": "black moto boots, side buckles rusted open",
+        "accessories": "wrap shades, black chest rig, hydration pack, studded belt, cuffs"
+      }
+    },
+    {
+      "id": "au_self_quarantine",
+      "name": "Self Quarantine",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 0,
+      "price": 300,
+      "story": "Stencilled QUARANTINE across his own chest. The checkpoints waved him through. So did the horde.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": null,
+      "bottom": [
+        0.86,
+        0.72,
+        0.14
+      ],
+      "shoes": [
+        0.09,
+        0.08,
+        0.08
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.9,
+        0.78,
+        0.12
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "respirator",
+        "gloves",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "none",
+        "bottom": "flare",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "canvas"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "layers": {
+        "top": "black longsleeve, yellow QUARANTINE stencil and skull",
+        "outer": null,
+        "bottom": "hazard-yellow canvas flares, kick hem over the boots",
+        "shoes": "black square-toe boots, salt-stained",
+        "accessories": "half-face respirator, yellow filters, black gloves, gunmetal wallet chain"
+      },
+      "print": "QUARANTINE",
+      "print2": "BY ORDER OF THE CITY",
+      "motif": "skull"
+    },
+    {
+      "id": "au_boxcar_wax",
+      "name": "Boxcar Wax",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 0,
+      "price": 250,
+      "story": "Waxed the jacket in Inman Yard axle grease. Waterproof, fireproof, and nothing has bitten it twice.",
+      "top": [
+        0.5,
+        0.13,
+        0.11
+      ],
+      "outer": [
+        0.13,
+        0.17,
+        0.27
+      ],
+      "bottom": [
+        0.5,
+        0.48,
+        0.4
+      ],
+      "shoes": [
+        0.24,
+        0.16,
+        0.1
+      ],
+      "accent": [
+        0.78,
+        0.8,
+        0.84
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "denim",
+      "accessories": [
+        "bucket_hat",
+        "holster",
+        "gloves",
+        "lock_pendant"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "trucker",
+        "bottom": "kilt",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "waxed_denim",
+        "bottom": "canvas"
+      },
+      "pattern": "plaid",
+      "patternOn": "top",
+      "layers": {
+        "top": "red buffalo-check flannel, cuffs unbuttoned",
+        "outer": "indigo trucker waxed in axle grease, slick as a puddle",
+        "bottom": "grey duck-canvas carpenter apron over black work pants",
+        "shoes": "dark brown steel-toe work boots",
+        "accessories": "bucket hat, hammer holster, work gloves, steel padlock pendant"
+      }
+    },
+    {
+      "id": "au_four_blocks_lit",
+      "name": "Four Blocks Lit",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 1,
+      "price": 500,
+      "story": "Splices the dead grid back in Adair Park, one pole a night. Four blocks lit so far. The horde won't cross into them.",
+      "top": [
+        0.48,
+        0.6,
+        0.72
+      ],
+      "outer": [
+        0.42,
+        0.43,
+        0.43
+      ],
+      "bottom": [
+        0.44,
+        0.31,
+        0.17
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.95,
+        0.62,
+        0.2
+      ],
+      "trim": [
+        0.95,
+        0.62,
+        0.2
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "beanie",
+        "harness",
+        "leg_straps",
+        "gloves"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "bomber",
+        "bottom": "bootcut",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "canvas"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "chambray work shirt, buttoned to the throat",
+        "outer": "concrete-grey flame-resistant lineman bomber",
+        "bottom": "brown duck-canvas bootcut work pants",
+        "shoes": "black heeled climbing boots",
+        "accessories": "grey watch beanie, climbing harness, thigh straps, black gloves"
+      }
+    },
+    {
+      "id": "au_skip_trace",
+      "name": "Skip Trace",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 1,
+      "price": 700,
+      "story": "Serves warrants out of a bail office in Summerhill. Most of his skips are dead now. He brings them in anyway.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.56,
+        0.47,
+        0.33
+      ],
+      "bottom": [
+        0.28,
+        0.28,
+        0.3
+      ],
+      "shoes": [
+        0.4,
+        0.1,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "shades",
+        "holster",
+        "gloves",
+        "wrist_cuffs",
+        "rings"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "vest",
+        "bottom": "stacked",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "print": "BAIL ENFORCEMENT",
+      "print2": "WE NEVER CLOSE",
+      "motif": "star",
+      "layers": {
+        "top": "black longsleeve thermal",
+        "outer": "coyote plate vest, BAIL ENFORCEMENT and a star in black",
+        "bottom": "grey-black stacked denim, holster at the thigh",
+        "shoes": "oxblood pointed boots, steel heel plates",
+        "accessories": "shades, thigh holster, oxblood gloves, handcuffs as cuffs, rings"
+      }
+    },
+    {
+      "id": "au_spaghetti_junction_prince",
+      "name": "Spaghetti Junction Prince",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 1,
+      "price": 600,
+      "story": "Nine years patching Spaghetti Junction on night shift. The city died, the hi-vis didn't. He cropped it, found flares.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.78,
+        0.86,
+        0.16
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.82,
+        0.8,
+        0.74
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.78,
+        0.8,
+        0.82
+      ],
+      "finish": "leather",
+      "accessories": [
+        "headphones",
+        "goggles",
+        "gloves",
+        "cross_pendant",
+        "belt"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "cropped",
+        "bottom": "flare",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "mohair",
+        "outer": "nylon",
+        "bottom": "leather"
+      },
+      "pattern": "reflective",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black mohair crewneck, sleeves shoved up",
+        "outer": "boxy cropped hi-vis work jacket, silver reflective bands",
+        "bottom": "black leather flares, split at the hem",
+        "shoes": "bone high-tops, rubber toes scuffed",
+        "accessories": "ear defenders, clear safety goggles, black work gloves, silver cross"
+      }
+    },
+    {
+      "id": "au_crossing_guard",
+      "name": "Crossing Guard",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 1,
+      "price": 450,
+      "story": "Works the crosswalk by the old elementary in Sylvan Hills at dawn. Nobody, living or dead, argues with a crossing guard.",
+      "top": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "outer": [
+        0.94,
+        0.36,
+        0.6
+      ],
+      "bottom": [
+        0.12,
+        0.15,
+        0.27
+      ],
+      "shoes": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.12,
+        0.15,
+        0.28
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "cap",
+        "shades",
+        "lanyard",
+        "gloves"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "track",
+        "bottom": "bootcut",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "wool"
+      },
+      "pattern": "reflective",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white uniform shirt",
+        "outer": "hi-vis pink zip jacket, reflective bands, navy piping",
+        "bottom": "navy uniform trousers, pressed",
+        "shoes": "white high-tops, laced to the top",
+        "accessories": "navy uniform cap, shades, badge on a navy lanyard, black gloves"
+      }
+    },
+    {
+      "id": "au_granite_lookout",
+      "name": "Granite Lookout",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 1,
+      "price": 550,
+      "story": "Lives up on the bald top of Stone Mountain. Sees the horde three exits out, and sees the dawn first.",
+      "top": [
+        0.82,
+        0.78,
+        0.66
+      ],
+      "outer": [
+        0.36,
+        0.22,
+        0.13
+      ],
+      "bottom": [
+        0.11,
+        0.11,
+        0.13
+      ],
+      "shoes": [
+        0.58,
+        0.44,
+        0.28
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.86,
+        0.8,
+        0.66
+      ],
+      "finish": "fur",
+      "accessories": [
+        "wide_hat",
+        "shades",
+        "lanyard",
+        "sling_bag",
+        "rings"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "shearling",
+        "bottom": "bootcut",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "suede",
+        "bottom": "denim"
+      },
+      "pattern": "distressed",
+      "patternOn": "outer",
+      "layers": {
+        "top": "cream cable fisherman knit, collar rolled",
+        "outer": "tobacco suede shearling, scorched patches, cream collar",
+        "bottom": "washed-black bootcut denim",
+        "shoes": "tan roughout square-toe boots, heels worn to a slope",
+        "accessories": "cream felt hat, aviator shades, ranger badge on a lanyard, binocular sling"
+      }
+    },
+    {
+      "id": "au_night_triage",
+      "name": "Night Triage",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 1,
+      "price": 800,
+      "story": "Nine nights of triage in the downtown trauma ward. On the tenth she took the coat, the scalpels and the stairs.",
+      "top": [
+        0.18,
+        0.4,
+        0.42
+      ],
+      "outer": [
+        0.84,
+        0.81,
+        0.73
+      ],
+      "bottom": [
+        0.16,
+        0.36,
+        0.38
+      ],
+      "shoes": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.7,
+        0.08,
+        0.08
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "respirator",
+        "gloves",
+        "lanyard",
+        "holster"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "coat",
+        "bottom": "baggy",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "canvas",
+        "bottom": "cotton"
+      },
+      "pattern": "crosses",
+      "patternOn": "outer",
+      "layers": {
+        "top": "teal scrub tee, name tag torn off",
+        "outer": "knee-length bone lab coat, red crosses, stained cuffs",
+        "bottom": "teal scrub pants cut baggy, drawstring knotted",
+        "shoes": "black ward runners, soles that squeak",
+        "accessories": "half-face respirator, red filters, black gloves, ID lanyard, scalpel holster"
+      }
+    },
+    {
+      "id": "au_landfill_prophet",
+      "name": "Landfill Prophet",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 2,
+      "price": 1300,
+      "story": "Keeps bees on a landfill the kudzu ate whole, and preaches the city will be rebuilt from what it threw away.",
+      "top": [
+        0.4,
+        0.4,
+        0.39
+      ],
+      "outer": [
+        0.16,
+        0.3,
+        0.55
+      ],
+      "bottom": [
+        0.5,
+        0.5,
+        0.48
+      ],
+      "shoes": [
+        0.12,
+        0.11,
+        0.1
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "veil",
+        "rosary",
+        "backpack",
+        "leg_straps"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "duster",
+        "bottom": "kilt",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "canvas"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "concrete-grey longsleeve, collar cut away",
+        "outer": "ankle duster of blue storm tarps, sewn with white twine",
+        "bottom": "sandbag-canvas wrap skirt over black cargos",
+        "shoes": "resoled combat boots, tire-tread soles",
+        "accessories": "white beekeeper veil, bone bottle-cap rosary, hive pack, straps"
+      }
+    },
+    {
+      "id": "au_containment_breach",
+      "name": "Containment Breach",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 2,
+      "price": 1500,
+      "story": "Walked out of the hot lab on Clifton Road the night the seals failed. Whatever's on the rubber, don't touch it.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.86,
+        0.74,
+        0.1
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "finish": "latex",
+      "accessories": [
+        "gas_mask",
+        "gloves",
+        "double_chain",
+        "harness"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "trench",
+        "bottom": "cargo",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "latex",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black merino turtleneck, pulled to the chin",
+        "outer": "hazmat-yellow rubber trench, double-breasted, belted",
+        "bottom": "black coated-denim cargos, taped at the boot",
+        "shoes": "white rubber platform boots, sealed seams",
+        "accessories": "full-face gas mask, black rubber gloves, two chains, harness"
+      }
+    },
+    {
+      "id": "au_feeding_time",
+      "name": "Feeding Time",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 2,
+      "price": 1100,
+      "story": "The aquarium divers fed the sharks in chainmail. When the city started feeding, she took the suit. Teeth are teeth.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.6,
+        0.62,
+        0.66
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.92,
+        0.76,
+        0.12
+      ],
+      "accent": [
+        0.25,
+        0.78,
+        0.8
+      ],
+      "trim": [
+        0.2,
+        0.6,
+        0.66
+      ],
+      "finish": "mesh",
+      "accessories": [
+        "goggles",
+        "harness",
+        "gloves",
+        "chain"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "bomber",
+        "bottom": "skinny",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "latex",
+        "outer": "mesh",
+        "bottom": "latex"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black neoprene turtleneck, zipped to the chin",
+        "outer": "steel chainmail shark suit, cut down into a bomber",
+        "bottom": "black neoprene wetsuit legs",
+        "shoes": "yellow zip dive boots",
+        "accessories": "dive mask pushed up, black dive harness, neoprene gloves, chain"
+      }
+    },
+    {
+      "id": "au_riot_salvage",
+      "name": "Riot Salvage",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 2,
+      "price": 1800,
+      "story": "Pried the armor off a riot cop on Memorial Drive and bolted it to his leathers. The cop had stopped needing it.",
+      "top": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.42,
+        0.43,
+        0.42
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.78,
+        0.6,
+        0.26
+      ],
+      "trim": [
+        0.42,
+        0.44,
+        0.47
+      ],
+      "finish": "leather",
+      "accessories": [
+        "visor_shades",
+        "knee_pads",
+        "bullet_belt",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "biker",
+        "bottom": "cargo",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "nylon"
+      },
+      "pattern": "studs_all",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white ribbed tank, grease at the hem",
+        "outer": "black biker bolted with riot-armor plates, brass studs",
+        "bottom": "concrete-grey riot cargos, padded at the shin",
+        "shoes": "black moto boots, steel shank",
+        "accessories": "riot visor shades, hard knee pads, brass bullet belt, cuffs"
+      }
+    },
+    {
+      "id": "au_mylar_saint",
+      "name": "Mylar Saint",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 3,
+      "price": 4500,
+      "story": "Emergency blankets, heat-fused into one coat. In the fire on the Jackson Street Bridge, the horde mistakes her for dawn.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.84,
+        0.66,
+        0.26
+      ],
+      "bottom": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "shoes": [
+        0.78,
+        0.79,
+        0.82
+      ],
+      "accent": [
+        0.86,
+        0.7,
+        0.32
+      ],
+      "trim": [
+        0.86,
+        0.87,
+        0.9
+      ],
+      "finish": "latex",
+      "accessories": [
+        "crown_thorns",
+        "gas_mask",
+        "rosary",
+        "gloves",
+        "rings"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "coat",
+        "bottom": "flare",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "latex",
+        "bottom": "patent"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "sheer black mesh longline, bare under the foil",
+        "outer": "knee-length coat of heat-fused emergency blankets, gold side out",
+        "bottom": "black patent flares, hems pooling",
+        "shoes": "pointed boots wrapped in silver foil",
+        "accessories": "gilt barbed-wire crown, silver-lens gas mask, rosary, black gloves"
+      }
+    },
+    {
+      "id": "au_penthouse_evac",
+      "name": "Penthouse Evac",
+      "collection": "APOCALYPSE UTILITY",
+      "rarity": 3,
+      "price": 5000,
+      "story": "The top floor of Peachtree Spire had a panic room, a mink parka and a dead tenant. Two of the three left with him.",
+      "top": [
+        0.1,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.26,
+        0.16,
+        0.1
+      ],
+      "bottom": [
+        0.9,
+        0.4,
+        0.08
+      ],
+      "shoes": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.09,
+        0.08,
+        0.09
+      ],
+      "finish": "fur",
+      "accessories": [
+        "ski_mask",
+        "shades",
+        "double_chain",
+        "lock_pendant",
+        "knee_pads"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "parka",
+        "bottom": "parachute",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "fur",
+        "bottom": "nylon"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black silk pajama shirt, monogram unpicked",
+        "outer": "knee-length chocolate mink field parka, black fox hood ruff",
+        "bottom": "safety-orange parachute pants, padded knees",
+        "shoes": "chunky white sneakers, the only clean thing for miles",
+        "accessories": "black ski mask, shades, two gold chains, gold panic-room padlock"
+      }
+    }
+  ]
+}

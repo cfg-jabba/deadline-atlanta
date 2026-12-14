@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arsenal &amp; Perks · DEADLINE: ATLANTA</title>
+<meta name="description" content="Every gun and every perk card in DEADLINE: ATLANTA: damage per second worked out from the game's own numbers, all perk cards by category and rarity, evolution recipes, draw odds and a build calculator.">
+<meta property="og:title" content="Arsenal &amp; Perks · DEADLINE: ATLANTA">
+<meta property="og:description" content="Every gun, every card, every evolution. Built from the game's own numbers.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cfg-jabba.github.io/deadline-atlanta/site/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120202">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="fonts/dz-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script type="module" src="js/pages/arsenal.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main"><!--nav--><div class="wrap"><a class="brand" href="../index.html" aria-label="DEADLINE: ATLANTA home"><b>DEADLINE</b><span>ATLANTA</span></a><ul id="navlist"><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html" aria-current="page">Arsenal</a></li><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul><div class="play"><a class="btn sm gold" href="../game/index.html">Play now</a></div></div><!--/nav--></nav>
+<div class="site">
+
+<header class="hero page-hero">
+  <div class="bg"><img src="media/bg_arsenal.jpg" alt="" width="1600" height="900"></div>
+  <div class="wrap">
+    <div class="kicker">Arsenal &amp; perks</div>
+    <h1>Load <em>out.</em></h1>
+    <p class="lede">Seven guns, a deck of perk cards and seven evolutions. Every level deals you three cards; by dawn you'll have built something no one else has.</p>
+    <nav class="toc" aria-label="On this page"><a href="#weapons">Guns</a><a href="#cards">Perk cards</a><a href="#evolutions">Evolutions</a><a href="#odds">Draw odds</a><a href="#lab">Build lab</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <svg class="torn" data-torn="#0b0404"></svg>
+  <section class="band dark" id="weapons">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Guns</div><h2>The guns</h2></div>
+        <p>Damage per second is worked out from each gun's own numbers: burst is with the trigger held, sustained counts the reloads. Before cards, crits, pierce and specials.</p></div>
+      <div class="viewer wstage" id="wstage"><canvas aria-label="The selected gun, rendered live"></canvas><span class="vlabel">LIVE · DZ ENGINE · DRAG TO TURN</span></div>
+      <div class="wgrid" id="wgrid"><noscript><p>Starter 9, Bodega SMG, Street Sweeper, Block Party HMG, Stake Driver, Bridge Burner and the DAWNBREAKER.</p></noscript></div>
+    </div>
+  </section>
+
+  <section class="band" id="cards">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Perk cards</div><h2 id="cardcount">The deck</h2></div>
+        <p>Every card the game can deal you, drawn the way the game draws them. Tap a card for what it does at every level.</p></div>
+      <div class="filters" id="filters" role="group" aria-label="Filter cards"></div>
+      <div class="cardgrid" id="cardgrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#2a0306" data-seed="evo"></svg>
+  <section class="band blood" id="evolutions">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Evolutions</div><h2>Two cards become one</h2></div>
+        <p>Hold the right cards at the right levels and an evolution can turn up in your next draw. When one is ready, it always takes one of the three slots.</p></div>
+      <div class="evos" id="evos"></div>
+    </div>
+  </section>
+  <svg class="torn down" data-torn="#2a0306" data-seed="evo2"></svg>
+
+  <section class="band" id="odds">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">Draw odds</div><h2>Feeling lucky?</h2>
+        <p class="lede" id="oddsnote"></p>
+      </div>
+      <div class="panel cut">
+        <label class="small muted" for="luck">Luck <b id="luckv">0</b></label>
+        <input id="luck" type="range" min="0" max="6" step="1" value="0" style="width:100%;accent-color:var(--gold)">
+        <div class="odds" id="oddrows" style="margin-top:14px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="lab">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Build lab</div><h2>Theorycraft it</h2></div>
+        <p>Pick a rider, stack cards and machines, swap guns. The numbers come out of the same code the game runs, in the same order.</p></div>
+      <div class="lab" id="labroot"></div>
+    </div>
+  </section>
+
+  <section class="band final">
+    <div class="wrap">
+      <h2>Go build <span class="red">something ugly.</span></h2>
+      <a class="btn big gold" href="../game/index.html">Play now <span class="tri" aria-hidden="true"></span></a>
+    </div>
+  </section>
+</main>
+</div>
+<dialog class="carddlg" id="carddlg" aria-labelledby="cd-title"></dialog>
+<footer class="foot" id="foot"><!--foot--><div class="wrap"><div class="cols"><div><a class="brand" href="../index.html" style="display:inline-flex"><b>DEADLINE</b><span>ATLANTA</span></a><p style="margin-top:16px;max-width:38ch">Eighteen minutes until the bombers hit Atlanta at dawn. Six gears. One elevator. Free, in your browser, on our own engine.</p><a class="btn sm" href="../game/index.html">Play now</a></div><div><h4>The game</h4><ul><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li></ul></div><div><h4>More</h4><ul><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h4>Studio</h4><ul><li><a href="../studio/index.html">The studio</a></li><li><a href="faq.html#credits">Credits</a></li></ul></div></div><div class="legal"><span>© 2026 Crystal Frog Games · DZ engine · DZ Gothic and Inter type, no plugins, nothing tracked.</span><span>Outerscope Records, the Count and every name in DEADLINE are made up. Any resemblance to a real label is a coincidence the vampires would deny.</span></div></div><!--/foot--></footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Crew · DEADLINE: ATLANTA</title>
+<meta name="description" content="The seven riders of DEADLINE: ATLANTA: Rico FLASH, Nadia SILK, Kenji GHOST, Dolores DEE, Marcus BRAKES, Priya PREE and Tommy TWO-TIMES. Their perks in numbers, their starting guns, live 3D models, and the survivors waiting in the city.">
+<meta property="og:title" content="The Crew · DEADLINE: ATLANTA">
+<meta property="og:description" content="Seven bike messengers who stayed when the city sealed.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cfg-jabba.github.io/deadline-atlanta/site/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120202">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="fonts/dz-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script type="module" src="js/pages/crew.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main"><!--nav--><div class="wrap"><a class="brand" href="../index.html" aria-label="DEADLINE: ATLANTA home"><b>DEADLINE</b><span>ATLANTA</span></a><ul id="navlist"><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html" aria-current="page">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul><div class="play"><a class="btn sm gold" href="../game/index.html">Play now</a></div></div><!--/nav--></nav>
+<div class="site">
+
+<header class="hero page-hero">
+  <div class="bg"><img src="media/bg_crew.jpg" alt="" width="1600" height="900"></div>
+  <div class="wrap">
+    <div class="kicker">The crew</div>
+    <h1>Seven <em>riders.</em></h1>
+    <p class="lede">Bike messengers who know every alley inside the Perimeter. When the city sealed, they stayed. Pick one to ride the night; the others are out there, waiting to be found.</p>
+    <nav class="toc" aria-label="On this page"><a href="#riders">The riders</a><a href="#compare">Side by side</a><a href="#survivors">Survivors</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <svg class="torn" data-torn="#0b0404"></svg>
+  <section class="band dark" id="riders">
+    <div class="wrap">
+      <div class="ridertabs" role="tablist" aria-label="Riders" id="tabs"></div>
+      <div class="rider" id="rider" role="tabpanel">
+        <div class="viewer" id="stage"><canvas aria-label="The selected rider, rendered live by the game's engine"></canvas><span class="vlabel">LIVE · DZ ENGINE · DRAG TO TURN</span></div>
+        <div id="info"><noscript><p>Rico Delgado "FLASH", Nadia Okafor "SILK", Kenji Watanabe "GHOST", Dolores Kowalski "DEE", Marcus Bell "BRAKES", Priya Sharma "PREE" and Tommy Russo "TWO-TIMES".</p></noscript></div>
+      </div>
+      <div class="propsel" id="modes" role="group" aria-label="Render mode" style="margin-top:12px"></div>
+    </div>
+  </section>
+
+  <section class="band" id="compare">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Side by side</div><h2>What each perk does</h2></div>
+        <p>Every rider's perk, run through the game's own stat code. Gold is better than the base messenger, red is worse.</p></div>
+      <div class="tablewrap"><table class="data" id="cmp"></table></div>
+      <div class="crewgrid" id="cards" style="margin-top:34px"></div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#2a0306" data-seed="surv"></svg>
+  <section class="band blood" id="survivors">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Survivors</div><h2>Nobody rides alone</h2></div>
+        <p id="survnote">The riders you don't pick are holed up around the city. Find them and they follow you, shoot for you, and ride up to the roof with you.</p></div>
+      <div id="survgame"></div>
+      <div class="subhead"><h3>Also out there tonight</h3><span class="lorebadge">From the story bible</span></div>
+      <p class="note" id="lorenote"></p>
+      <div class="who-grid" id="lorepeople"></div>
+    </div>
+  </section>
+  <svg class="torn down" data-torn="#2a0306" data-seed="surv2"></svg>
+
+  <section class="band final">
+    <div class="wrap">
+      <h2>Pick one. <span class="red">Ride.</span></h2>
+      <p class="lede">Your pick is remembered on this browser, and this page will show it.</p>
+      <a class="btn big gold" href="../game/index.html">Play now <span class="tri" aria-hidden="true"></span></a>
+    </div>
+  </section>
+</main>
+</div>
+<footer class="foot" id="foot"><!--foot--><div class="wrap"><div class="cols"><div><a class="brand" href="../index.html" style="display:inline-flex"><b>DEADLINE</b><span>ATLANTA</span></a><p style="margin-top:16px;max-width:38ch">Eighteen minutes until the bombers hit Atlanta at dawn. Six gears. One elevator. Free, in your browser, on our own engine.</p><a class="btn sm" href="../game/index.html">Play now</a></div><div><h4>The game</h4><ul><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li></ul></div><div><h4>More</h4><ul><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h4>Studio</h4><ul><li><a href="../studio/index.html">The studio</a></li><li><a href="faq.html#credits">Credits</a></li></ul></div></div><div class="legal"><span>© 2026 Crystal Frog Games · DZ engine · DZ Gothic and Inter type, no plugins, nothing tracked.</span><span>Outerscope Records, the Count and every name in DEADLINE are made up. Any resemblance to a real label is a coincidence the vampires would deny.</span></div></div><!--/foot--></footer>
+</body>
+</html>

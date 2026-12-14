@@ -1,0 +1,1342 @@
+{
+  "wing": {
+    "id": "tm",
+    "name": "TOUR MERCH",
+    "subtitle": "Bootlegs, crew satins and laminates from the last tour",
+    "note": "Every band in this room rode Outerscope Records' last tour down I-20 and up I-85, played the last night and lost. What survived is the merch: interstate bootlegs, crew satins, patched denim and one laminate that still opens doors nobody guards. Messengers who never saw a show wear it as proof the city once had an encore.",
+    "palette": [
+      [
+        0.13,
+        0.12,
+        0.13
+      ],
+      [
+        0.44,
+        0.44,
+        0.46
+      ],
+      [
+        0.86,
+        0.82,
+        0.72
+      ],
+      [
+        0.92,
+        0.5,
+        0.12
+      ],
+      [
+        0.24,
+        0.32,
+        0.54
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "tm_bootleg_saint",
+      "name": "Bootleg Saint",
+      "collection": "TOUR MERCH",
+      "rarity": 0,
+      "price": 200,
+      "story": "A flea-market table off I-20 bootlegged a band that never existed. RED CLAY SAINTS outsold every band that did.",
+      "top": [
+        0.6,
+        0.3,
+        0.22
+      ],
+      "outer": null,
+      "bottom": [
+        0.42,
+        0.43,
+        0.46
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.88,
+        0.84,
+        0.74
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "cap",
+        "shades",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "none",
+        "bottom": "stacked",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "RED CLAY SAINTS",
+      "print2": "LIVE AT EVERY EXIT ON I-20",
+      "motif": "cross",
+      "layers": {
+        "top": "red-clay-dyed boxy bootleg tee, cracked bone print",
+        "outer": null,
+        "bottom": "grey-wash denim stacked in folds over the tongue",
+        "shoes": "black canvas high-tops, toe caps scuffed grey",
+        "accessories": "bone cap, oval shades, wallet chain, silver rings"
+      }
+    },
+    {
+      "id": "tm_rotlanta_local",
+      "name": "Rotlanta Local",
+      "collection": "TOUR MERCH",
+      "rarity": 0,
+      "price": 250,
+      "story": "ROTLANTA played every basement in East Atlanta for ten years. Then the basements started biting back.",
+      "top": [
+        0.5,
+        0.5,
+        0.52
+      ],
+      "outer": null,
+      "bottom": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "shoes": [
+        0.82,
+        0.79,
+        0.72
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.66,
+        0.09,
+        0.1
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "hood_up",
+        "safety_pins",
+        "wrist_cuffs",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "none",
+        "bottom": "baggy",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "ROTLANTA",
+      "print2": "EVERY BASEMENT IN EAST ATL",
+      "motif": "skull",
+      "layers": {
+        "top": "heather-grey pullover hoodie, blood-red puff-print skull",
+        "outer": null,
+        "bottom": "baggy black denim, hems chewed to threads",
+        "shoes": "bone suede skate shoes, fat rope laces",
+        "accessories": "hood up, safety pins, leather cuffs, wallet chain"
+      }
+    },
+    {
+      "id": "tm_gold_line_gospel",
+      "name": "Gold Line Gospel",
+      "collection": "TOUR MERCH",
+      "rarity": 0,
+      "price": 300,
+      "story": "GOLD LINE GOSPEL sang a hymn at every stop from Doraville to downtown. The train stopped. The choir didn't.",
+      "top": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "outer": [
+        0.26,
+        0.34,
+        0.56
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.58,
+        0.58,
+        0.6
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.86,
+        0.7,
+        0.34
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "headphones",
+        "chain",
+        "fingerless_gloves",
+        "rings"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "track",
+        "bottom": "parachute",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "graphic",
+      "patternOn": "bottom",
+      "print": "GOLD LINE GOSPEL",
+      "motif": "none",
+      "layers": {
+        "top": "bone waffle thermal, thumbholes worn through",
+        "outer": "sun-faded cobalt track jacket, gold piping down the arms",
+        "bottom": "black parachute pants, GOLD LINE GOSPEL down one leg",
+        "shoes": "grey mesh runners, soles worn smooth on station stairs",
+        "accessories": "over-ear headphones, silver chain, fingerless gloves, rings"
+      }
+    },
+    {
+      "id": "tm_patch_job",
+      "name": "Patch Job",
+      "collection": "TOUR MERCH",
+      "rarity": 0,
+      "price": 350,
+      "story": "Every patch is a band that played Moreland Ave the week it fell. The safety pins are holding the scene together.",
+      "top": [
+        0.38,
+        0.38,
+        0.4
+      ],
+      "outer": [
+        0.5,
+        0.57,
+        0.68
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.36,
+        0.1,
+        0.11
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.8,
+        0.66,
+        0.46
+      ],
+      "finish": "denim",
+      "accessories": [
+        "beanie",
+        "safety_pins",
+        "patches",
+        "studded_belt"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "trucker",
+        "bottom": "skinny",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "patchwork",
+      "patternOn": "outer",
+      "layers": {
+        "top": "washed-grey hoodie, hood out over the collar",
+        "outer": "sun-faded light-wash trucker shingled in sew-on band patches",
+        "bottom": "black skinny denim, both knees blown out",
+        "shoes": "oxblood combat boots, steel toes scuffed bare",
+        "accessories": "tan beanie, safety pins, sew-on patches, studded belt"
+      }
+    },
+    {
+      "id": "tm_opening_act",
+      "name": "Opening Act",
+      "collection": "TOUR MERCH",
+      "rarity": 0,
+      "price": 150,
+      "story": "SODIUM MOON opened for the end of the world. Everyone left before their set except the horde. Front row.",
+      "top": [
+        0.84,
+        0.52,
+        0.24
+      ],
+      "outer": null,
+      "bottom": [
+        0.52,
+        0.52,
+        0.54
+      ],
+      "shoes": [
+        0.09,
+        0.08,
+        0.08
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.12,
+        0.1,
+        0.1
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "bucket_hat",
+        "choker",
+        "belt",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "none",
+        "bottom": "flare",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "SODIUM MOON",
+      "print2": "OPENING FOR THE END",
+      "motif": "star",
+      "layers": {
+        "top": "sun-bleached sodium-orange longsleeve, cracked black print",
+        "outer": null,
+        "bottom": "grey-wash flares, hems split to break over the boot",
+        "shoes": "black square-toe boots, stacked heel",
+        "accessories": "black bucket hat, velvet choker, plain belt, leather cuffs"
+      }
+    },
+    {
+      "id": "tm_stagehand",
+      "name": "Stagehand",
+      "collection": "TOUR MERCH",
+      "rarity": 0,
+      "price": 250,
+      "story": "When the crowd turned during the encore, the LOCAL CREW loaded the band out in road cases. Airtight ones.",
+      "top": [
+        0.5,
+        0.5,
+        0.52
+      ],
+      "outer": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "bottom": [
+        0.48,
+        0.44,
+        0.34
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.92,
+        0.46,
+        0.1
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "beanie",
+        "gloves",
+        "holster"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "vest",
+        "bottom": "cargo",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "canvas",
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "print": "LOCAL CREW",
+      "print2": "LOAD IN 2PM · OUT AT DAWN",
+      "motif": "none",
+      "layers": {
+        "top": "washed-grey crew tee under the vest",
+        "outer": "black canvas crew vest, hazard-orange LOCAL CREW stencil",
+        "bottom": "faded khaki work cargos, knees worn pale",
+        "shoes": "black moto boots, laces wrapped twice",
+        "accessories": "hazard-orange beanie, work gloves, gaffer-tape holster"
+      }
+    },
+    {
+      "id": "tm_merch_table",
+      "name": "Merch Table",
+      "collection": "TOUR MERCH",
+      "rarity": 0,
+      "price": 300,
+      "story": "Sold VELVET HORDE shirts through the whole first night. Took scrip, took blood, gave no refunds.",
+      "top": [
+        0.36,
+        0.22,
+        0.42
+      ],
+      "outer": null,
+      "bottom": [
+        0.38,
+        0.38,
+        0.4
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.9,
+        0.86,
+        0.78
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "visor_shades",
+        "choker",
+        "studded_belt",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "none",
+        "bottom": "shorts",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "VELVET HORDE",
+      "print2": "NO REFUNDS · NO EXCHANGES",
+      "motif": "heart",
+      "layers": {
+        "top": "sun-faded plum tee off her own table, bone print",
+        "outer": null,
+        "bottom": "grey denim long shorts over bone leggings",
+        "shoes": "black platform boots, zip heel, triple sole",
+        "accessories": "wrap visor shades, velvet choker, studded belt, rings"
+      }
+    },
+    {
+      "id": "tm_bus_call",
+      "name": "Bus Call",
+      "collection": "TOUR MERCH",
+      "rarity": 0,
+      "price": 200,
+      "story": "FANGS FOR NOTHING tour puffer. Bus call was 4AM; the driver turned at 4:01. Walk fast, the next bus is dawn.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.66,
+        0.58,
+        0.44
+      ],
+      "bottom": [
+        0.14,
+        0.14,
+        0.15
+      ],
+      "shoes": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.2,
+        0.15,
+        0.11
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "ski_mask",
+        "fingerless_gloves",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "puffer",
+        "bottom": "shorts",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "cotton"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "print": "FANGS FOR NOTHING",
+      "print2": "BUS CALL 4AM · BE ON IT",
+      "motif": "skull",
+      "layers": {
+        "top": "black hoodie, hood flat under the puffer",
+        "outer": "sand tour puffer, espresso FANGS FOR NOTHING print",
+        "bottom": "black long shorts over espresso leggings",
+        "shoes": "white leather sneakers, creased toe box",
+        "accessories": "espresso ski mask, fingerless gloves, wallet chain"
+      }
+    },
+    {
+      "id": "tm_crew_satin",
+      "name": "Crew Satin",
+      "collection": "TOUR MERCH",
+      "rarity": 1,
+      "price": 550,
+      "story": "The headliners ran at the first scream. The crew stayed to strike the stage, then struck whatever climbed onto it.",
+      "top": [
+        0.84,
+        0.8,
+        0.72
+      ],
+      "outer": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "bottom": [
+        0.46,
+        0.53,
+        0.62
+      ],
+      "shoes": [
+        0.36,
+        0.1,
+        0.1
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.86,
+        0.7,
+        0.34
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "cap",
+        "lanyard",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "bomber",
+        "bottom": "bootcut",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "satin",
+        "bottom": "denim"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "bone longsleeve, cuffs frayed",
+        "outer": "black satin crew bomber, gold chain-stitch piping",
+        "bottom": "sun-faded bootcut denim, frayed over the boot",
+        "shoes": "oxblood pointed elastic-side boots, heels walked down",
+        "accessories": "crew cap, crew laminate on a lanyard, gold chain, rings"
+      }
+    },
+    {
+      "id": "tm_street_team",
+      "name": "Street Team",
+      "collection": "TOUR MERCH",
+      "rarity": 1,
+      "price": 650,
+      "story": "Outerscope's street team wheat-pasted the last tour onto every pole on Ponce. The posters outlasted the city.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.13,
+        0.12,
+        0.13
+      ],
+      "bottom": [
+        0.34,
+        0.36,
+        0.26
+      ],
+      "shoes": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.9,
+        0.88,
+        0.82
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "hood_up",
+        "fingerless_gloves",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "zip_hoodie",
+        "bottom": "cargo",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "cotton",
+        "bottom": "canvas"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "print": "OUTER    SCOPE",
+      "print2": "STREET         TEAM",
+      "motif": "star",
+      "layers": {
+        "top": "black tee, collar stretched",
+        "outer": "washed-black label zip hoodie, the print split by the zip",
+        "bottom": "olive canvas cargos, thigh pockets packed",
+        "shoes": "white leather high-tops, laces tucked",
+        "accessories": "hood up, fingerless gloves, wallet chain, rings"
+      }
+    },
+    {
+      "id": "tm_out_now",
+      "name": "Out Now",
+      "collection": "TOUR MERCH",
+      "rarity": 1,
+      "price": 450,
+      "story": "Sold his mixtape out of a trunk on Cascade while the headliner burned. Still five scrip. Still out now.",
+      "top": [
+        0.18,
+        0.42,
+        0.44
+      ],
+      "outer": null,
+      "bottom": [
+        0.56,
+        0.6,
+        0.68
+      ],
+      "shoes": [
+        0.62,
+        0.12,
+        0.12
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.92,
+        0.9,
+        0.84
+      ],
+      "finish": "mesh",
+      "accessories": [
+        "durag",
+        "shades",
+        "rings",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "jersey",
+        "outer": "none",
+        "bottom": "baggy",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "YOUNG REVENANT",
+      "motif": "none",
+      "layers": {
+        "top": "sun-faded teal mesh jersey, YOUNG REVENANT over the number",
+        "outer": null,
+        "bottom": "light-wash baggy denim, puddled over the shoe",
+        "shoes": "red leather high-tops, laces out",
+        "accessories": "white satin durag, smoked shades, gold rings, leather cuffs"
+      }
+    },
+    {
+      "id": "tm_tour_rat",
+      "name": "Tour Rat",
+      "collection": "TOUR MERCH",
+      "rarity": 1,
+      "price": 750,
+      "story": "Followed STAKEDRIVER down I-20 and up I-85, every date. The tour never ended. She still holds her spot on the rail.",
+      "top": [
+        0.24,
+        0.22,
+        0.22
+      ],
+      "outer": null,
+      "bottom": [
+        0.4,
+        0.12,
+        0.13
+      ],
+      "shoes": [
+        0.1,
+        0.09,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "bandana",
+        "spiked_collar",
+        "studded_belt",
+        "rings"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "none",
+        "bottom": "kilt",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "canvas"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "STAKEDRIVER",
+      "print2": "BHAM ATL AUGUSTA CHARLOTTE",
+      "motif": "cross",
+      "layers": {
+        "top": "road-faded black thermal, tour stops printed across the chest",
+        "outer": null,
+        "bottom": "oxblood canvas kilt wrapped over black work pants",
+        "shoes": "black suede creepers, crepe worn thin",
+        "accessories": "bone bandana, spiked collar, studded belt, rings"
+      }
+    },
+    {
+      "id": "tm_settlement_night",
+      "name": "Settlement Night",
+      "collection": "TOUR MERCH",
+      "rarity": 1,
+      "price": 800,
+      "story": "Settled the last night in scrip, counted by headset light. Band got seventy percent. The horde got the band.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.42,
+        0.1,
+        0.12
+      ],
+      "bottom": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "shoes": [
+        0.84,
+        0.8,
+        0.72
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.12,
+        0.1,
+        0.1
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "headphones",
+        "lanyard",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "cropped",
+        "bottom": "drop_crotch",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "satin",
+        "bottom": "wool"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black satin button shirt, buttoned to the throat",
+        "outer": "oxblood satin coach jacket, the tour manager's own",
+        "bottom": "black wool drop-crotch trousers, tapered tight",
+        "shoes": "bone leather creepers, double crepe soles",
+        "accessories": "comms headset, tour laminate, wallet chain, pinky rings"
+      }
+    },
+    {
+      "id": "tm_carrion_queen",
+      "name": "Carrion Queen",
+      "collection": "TOUR MERCH",
+      "rarity": 1,
+      "price": 600,
+      "story": "CABBAGETOWN CARRION's singer stage-dove into the horde in Piedmont Park, surfed back to the stage, finished the set.",
+      "top": [
+        0.8,
+        0.52,
+        0.56
+      ],
+      "outer": null,
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.4,
+        0.1,
+        0.12
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.1,
+        0.09,
+        0.1
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "spiked_collar",
+        "safety_pins",
+        "studs",
+        "rings"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "none",
+        "bottom": "kilt",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "wool"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "CARRION",
+      "print2": "CABBAGETOWN",
+      "motif": "heart",
+      "layers": {
+        "top": "sun-faded pink band tank, armholes cut to the ribs",
+        "outer": null,
+        "bottom": "black wool kilt over black leggings, pinned at the hip",
+        "shoes": "oxblood suede creepers, triple crepe sole",
+        "accessories": "spiked collar, safety pins, pyramid studs, stacked rings"
+      }
+    },
+    {
+      "id": "tm_pyro_crew",
+      "name": "Pyro Crew",
+      "collection": "TOUR MERCH",
+      "rarity": 2,
+      "price": 1400,
+      "story": "STAKEDRIVER's pyro tech lit the finale under the dome. The dome is still burning. So is the jacket.",
+      "top": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.7,
+        0.66,
+        0.58
+      ],
+      "shoes": [
+        0.1,
+        0.09,
+        0.09
+      ],
+      "accent": [
+        0.72,
+        0.56,
+        0.3
+      ],
+      "trim": [
+        0.92,
+        0.5,
+        0.12
+      ],
+      "finish": "leather",
+      "accessories": [
+        "bandana",
+        "gloves",
+        "bullet_belt",
+        "patches"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "biker",
+        "bottom": "flare",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "flames",
+      "patternOn": "outer",
+      "layers": {
+        "top": "bone ribbed tank, scorch marks at the hem",
+        "outer": "black leather biker, hand-painted flames, crew patches",
+        "bottom": "soot-streaked bone waxed flares, spark-burnt",
+        "shoes": "black moto boots, buckles fused by heat",
+        "accessories": "bandana over the mouth, welding gloves, squib belt, crew patches"
+      }
+    },
+    {
+      "id": "tm_zone_seven",
+      "name": "Zone Seven",
+      "collection": "TOUR MERCH",
+      "rarity": 2,
+      "price": 1250,
+      "story": "ZONE SEVEN repped a hood no one could ever find. The horde can't find it either. That's where the band lives now.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.32,
+        0.24,
+        0.38
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.52,
+        0.52,
+        0.56
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.8,
+        0.72,
+        0.84
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "balaclava",
+        "goggles",
+        "gloves"
+      ],
+      "cut": {
+        "top": "jersey",
+        "outer": "puffer_long",
+        "bottom": "parachute",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "print": "ZONE SEVEN",
+      "print2": "THE ZONE THAT ISN'T THERE",
+      "motif": "star",
+      "layers": {
+        "top": "black mesh tour jersey",
+        "outer": "plum tour long puffer, lilac ZONE SEVEN print",
+        "bottom": "black parachute pants, bungee-cord hems",
+        "shoes": "gunmetal treaded platform boots, lugs packed with ash",
+        "accessories": "lilac balaclava, smoked goggles, puffer mitts"
+      }
+    },
+    {
+      "id": "tm_i_survived",
+      "name": "I Survived",
+      "collection": "TOUR MERCH",
+      "rarity": 2,
+      "price": 1100,
+      "story": "Bootleggers had I SURVIVED shirts on the table before the dome stopped burning. Almost nobody was left to buy one.",
+      "top": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "outer": null,
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.62,
+        0.08,
+        0.1
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "shades",
+        "choker",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "none",
+        "bottom": "skinny",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "leather"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "I SURVIVED",
+      "print2": "THE LAST NIGHT AT THE DOME",
+      "motif": "skull",
+      "layers": {
+        "top": "white bootleg tee, blood-red print still tacky",
+        "outer": null,
+        "bottom": "black leather skinnies, creased at the knee",
+        "shoes": "blood-red leather high-tops",
+        "accessories": "slim shades, leather choker, wallet chain, rings"
+      }
+    },
+    {
+      "id": "tm_barricade",
+      "name": "Barricade",
+      "collection": "TOUR MERCH",
+      "rarity": 2,
+      "price": 1650,
+      "story": "Pulled crowd-surfers over the barricade in Lakewood for twenty summers. Now he pulls messengers out of the horde.",
+      "top": [
+        0.5,
+        0.5,
+        0.52
+      ],
+      "outer": [
+        0.14,
+        0.17,
+        0.26
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.56,
+        0.46,
+        0.32
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.9,
+        0.9,
+        0.86
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "headphones",
+        "gloves",
+        "holster"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "parka",
+        "bottom": "cargo",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "canvas"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "print": "SECURITY",
+      "print2": "NO ONE PAST THE RAIL",
+      "motif": "none",
+      "layers": {
+        "top": "grey hoodie under the parka",
+        "outer": "navy security parka, white SECURITY across the chest, fleece ruff",
+        "bottom": "black canvas cargos, knees worn shiny",
+        "shoes": "sand suede combat boots, toes scuffed to the leather",
+        "accessories": "radio headset, leather gloves, flashlight holster"
+      }
+    },
+    {
+      "id": "tm_all_access_forever",
+      "name": "All Access Forever",
+      "collection": "TOUR MERCH",
+      "rarity": 3,
+      "price": 4500,
+      "story": "Outerscope cut one jacket for the label boss: blood-red satin, A for All Access. Every door in the city still opens.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.52,
+        0.08,
+        0.1
+      ],
+      "bottom": [
+        0.62,
+        0.64,
+        0.68
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "lanyard",
+        "double_chain",
+        "cross_pendant",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "varsity",
+        "bottom": "stacked",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "satin",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "faded black tee, collar cut out",
+        "outer": "blood-red satin varsity, black leather sleeves, gold-edged A",
+        "bottom": "snow-wash stacked denim, puddled over the tongue",
+        "shoes": "black patent high-tops, gold aglets",
+        "accessories": "wraparound shades, the one AAA laminate, doubled gold chains, cross, rings"
+      }
+    },
+    {
+      "id": "tm_final_encore",
+      "name": "Final Encore",
+      "collection": "TOUR MERCH",
+      "rarity": 3,
+      "price": 5000,
+      "story": "THE BLOOD DASH closed the Fox as it burned. One shirt got printed during the encore. The band still plays, slower.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": null,
+      "bottom": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.7,
+        0.08,
+        0.1
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "crown_thorns",
+        "shades",
+        "belt_chain",
+        "wrist_cuffs",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "none",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "leather"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "THE BLOOD DASH",
+      "print2": "FINAL ENCORE · THE FOX",
+      "motif": "heart",
+      "layers": {
+        "top": "black tee pulled off the press mid-song, blood-red ink",
+        "outer": null,
+        "bottom": "bone leather flares, kick-pleated, hems dragged grey",
+        "shoes": "black patent platform boots, five-inch soles",
+        "accessories": "crown of thorns, slit shades, wallet chain, cuffs, rings"
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bestiary · DEADLINE: ATLANTA</title>
+<meta name="description" content="Every kind of dead in DEADLINE: ATLANTA with real stats: walkers, runners, bloaters, brutes, Nosferatu and the Count. The hit list, the gear carriers, and the 48 faces of the story bible.">
+<meta property="og:title" content="Bestiary · DEADLINE: ATLANTA">
+<meta property="og:description" content="What's out there tonight, and how hard it bites.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cfg-jabba.github.io/deadline-atlanta/site/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120202">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="fonts/dz-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script type="module" src="js/pages/bestiary.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main"><!--nav--><div class="wrap"><a class="brand" href="../index.html" aria-label="DEADLINE: ATLANTA home"><b>DEADLINE</b><span>ATLANTA</span></a><ul id="navlist"><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html" aria-current="page">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul><div class="play"><a class="btn sm gold" href="../game/index.html">Play now</a></div></div><!--/nav--></nav>
+<div class="site">
+
+<header class="hero page-hero">
+  <div class="bg"><img src="media/bg_bestiary.jpg" alt="" width="1600" height="900"></div>
+  <div class="wrap">
+    <div class="kicker">Bestiary</div>
+    <h1>Know what <em>bites.</em></h1>
+    <p class="lede">Ten thousand people drank SUPERFAN at the Outerscope release party on Peachtree. By midnight they were the city. By one, the label's own people had stopped pretending to be human.</p>
+    <nav class="toc" aria-label="On this page"><a href="#dead">The dead</a><a href="#bosses">Bosses</a><a href="#hitlist">The hit list</a><a href="#the48">The 48</a><a href="#coming">Coming</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <svg class="torn" data-torn="#0b0404"></svg>
+  <section class="band dark" id="dead">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">In the game</div><h2>The dead</h2></div>
+        <p>Stats straight from the game. Everything gets tougher as the night goes on: the dead gain health every minute, and after the mutation they move faster too.</p></div>
+      <div class="deadstage">
+        <div class="viewer" id="stage"><canvas aria-label="The selected kind of dead, rendered live"></canvas><span class="vlabel">LIVE · DZ ENGINE · DRAG TO TURN</span></div>
+        <div id="sel"></div>
+      </div>
+      <div class="deadgrid" id="deadgrid"><noscript><p>Walkers, runners, bloaters, brutes, Nosferatu and The Count.</p></noscript></div>
+    </div>
+  </section>
+
+  <section class="band" id="bosses">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Bosses</div><h2>Names you'll learn</h2></div>
+        <p>Three things in the city are worth a radio call of their own.</p></div>
+      <div class="bosses" id="bosslist"></div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#2a0306" data-seed="hit"></svg>
+  <section class="band blood" id="hitlist">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The hit list</div><h2>Bounties</h2></div>
+        <p id="hitnote">Dispatch posts a name, you collect.</p></div>
+      <div class="hitlist" id="wanted"></div>
+      <div class="subhead" id="hitmorehead"><h3>On Dispatch's desk</h3><span class="lorebadge">From the story bible</span></div>
+      <div class="hitlist" id="wantedmore"></div>
+    </div>
+  </section>
+  <svg class="torn down" data-torn="#2a0306" data-seed="hit2"></svg>
+
+  <section class="band" id="the48">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The 48</div><h2>Every face of the night</h2></div>
+        <p id="the48note">Forty-eight characters from DEADLINE's story bible, by faction.</p></div>
+      <div id="factions"></div>
+    </div>
+  </section>
+
+  <section class="band dark" id="coming">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">In development</div><h2>Coming up from below</h2></div>
+        <p>New kinds of dead being designed now. Numbers are the designers' first pass and will change before they reach the streets.</p></div>
+      <div class="deadgrid" id="extra"></div>
+    </div>
+  </section>
+
+  <section class="band final">
+    <div class="wrap">
+      <h2>They're <span class="red">waiting.</span></h2>
+      <a class="btn big gold" href="../game/index.html">Play now <span class="tri" aria-hidden="true"></span></a>
+    </div>
+  </section>
+</main>
+</div>
+<footer class="foot" id="foot"><!--foot--><div class="wrap"><div class="cols"><div><a class="brand" href="../index.html" style="display:inline-flex"><b>DEADLINE</b><span>ATLANTA</span></a><p style="margin-top:16px;max-width:38ch">Eighteen minutes until the bombers hit Atlanta at dawn. Six gears. One elevator. Free, in your browser, on our own engine.</p><a class="btn sm" href="../game/index.html">Play now</a></div><div><h4>The game</h4><ul><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li></ul></div><div><h4>More</h4><ul><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h4>Studio</h4><ul><li><a href="../studio/index.html">The studio</a></li><li><a href="faq.html#credits">Credits</a></li></ul></div></div><div class="legal"><span>© 2026 Crystal Frog Games · DZ engine · DZ Gothic and Inter type, no plugins, nothing tracked.</span><span>Outerscope Records, the Count and every name in DEADLINE are made up. Any resemblance to a real label is a coincidence the vampires would deny.</span></div></div><!--/foot--></footer>
+</body>
+</html>

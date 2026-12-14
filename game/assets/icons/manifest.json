@@ -1,0 +1,1422 @@
+{
+ "version": 1,
+ "generated": "2026-12-13",
+ "notes": {
+  "icons": "48x48 pixel art on one shared palette (tools/arsenal/icons/palette.txt). Show at integer scales, image-rendering: pixelated.",
+  "frames": "Card frames are 98x138, shown at 2x = 196x276 (the in-game .card). Text is HTML laid over the boxes in frames.layout (native px; multiply by frames.layout.scale). card frame = frames/<cat>_<rar>.png, rar 0-3 used now (COMMON..LEGENDARY), 4 = MYTHIC for later.",
+  "models": ".dzm, flat shaded: load with loadDZM(url) then set smooth = false. Alpha 150 = emissive. Held weapons (<id>.dzm): real size in metres, grip at the origin, barrel +X, so draw at the hand (about x1.25 reads better at the game camera). <id>_display.dzm: the pickup / catalogue version, centred. Throwables and deployables are at game scale like the procedural meshes they replace. objects/: built standing on the floor at the origin, machine fronts face +X (rot 0), same footprint as the procedural mach_* / box / gear / relay meshes.",
+  "console_sockets": "Spire elevator console: engine-space (x, y, z) of each gear socket floor, in model space. Draw M.gear at scale 0.2 there to show a placed gear."
+ },
+ "frames": {
+  "layout": {
+   "size": [
+    98,
+    138
+   ],
+   "scale": 2,
+   "band": [
+    6,
+    5,
+    86,
+    11
+   ],
+   "window": [
+    17,
+    19,
+    64,
+    54
+   ],
+   "icon": [
+    25,
+    22,
+    48,
+    48
+   ],
+   "name": [
+    10,
+    78,
+    78,
+    10
+   ],
+   "rar": [
+    6,
+    90,
+    86,
+    8
+   ],
+   "desc": [
+    10,
+    100,
+    78,
+    29
+   ],
+   "pips_y": 134,
+   "evo": {
+    "sockA": [
+     10,
+     92,
+     14,
+     14
+    ],
+    "labelA": [
+     25,
+     92,
+     16,
+     14
+    ],
+    "plus": [
+     44,
+     95,
+     9,
+     9
+    ],
+    "sockB": [
+     57,
+     92,
+     14,
+     14
+    ],
+    "labelB": [
+     72,
+     92,
+     16,
+     14
+    ],
+    "desc": [
+     10,
+     112,
+     78,
+     17
+    ]
+   }
+  },
+  "card": "assets/icons/frames/{cat}_{rar}.png",
+  "evo": "assets/icons/frames/evo.png",
+  "spell": "assets/icons/frames/spell.png",
+  "machine": "assets/icons/frames/machine_{id}.png",
+  "back": "assets/icons/frames/back.png"
+ },
+ "cards": {
+  "hollow": {
+   "icon": "assets/icons/cards/hollow.png",
+   "frame": "assets/icons/frames/combat_0.png",
+   "cat": "combat",
+   "rar": 0
+  },
+  "trigger": {
+   "icon": "assets/icons/cards/trigger.png",
+   "frame": "assets/icons/frames/combat_0.png",
+   "cat": "combat",
+   "rar": 0
+  },
+  "deadeye": {
+   "icon": "assets/icons/cards/deadeye.png",
+   "frame": "assets/icons/frames/combat_0.png",
+   "cat": "combat",
+   "rar": 0
+  },
+  "bonebreak": {
+   "icon": "assets/icons/cards/bonebreak.png",
+   "frame": "assets/icons/frames/combat_1.png",
+   "cat": "combat",
+   "rar": 1
+  },
+  "overpen": {
+   "icon": "assets/icons/cards/overpen.png",
+   "frame": "assets/icons/frames/combat_1.png",
+   "cat": "combat",
+   "rar": 1
+  },
+  "bank": {
+   "icon": "assets/icons/cards/bank.png",
+   "frame": "assets/icons/frames/combat_1.png",
+   "cat": "combat",
+   "rar": 1
+  },
+  "split": {
+   "icon": "assets/icons/cards/split.png",
+   "frame": "assets/icons/frames/combat_2.png",
+   "cat": "combat",
+   "rar": 2
+  },
+  "dragon": {
+   "icon": "assets/icons/cards/dragon.png",
+   "frame": "assets/icons/frames/combat_1.png",
+   "cat": "combat",
+   "rar": 1
+  },
+  "he": {
+   "icon": "assets/icons/cards/he.png",
+   "frame": "assets/icons/frames/combat_2.png",
+   "cat": "combat",
+   "rar": 2
+  },
+  "rail": {
+   "icon": "assets/icons/cards/rail.png",
+   "frame": "assets/icons/frames/combat_2.png",
+   "cat": "combat",
+   "rar": 2
+  },
+  "exec": {
+   "icon": "assets/icons/cards/exec.png",
+   "frame": "assets/icons/frames/combat_1.png",
+   "cat": "combat",
+   "rar": 1
+  },
+  "redmist": {
+   "icon": "assets/icons/cards/redmist.png",
+   "frame": "assets/icons/frames/combat_1.png",
+   "cat": "combat",
+   "rar": 1
+  },
+  "stop": {
+   "icon": "assets/icons/cards/stop.png",
+   "frame": "assets/icons/frames/combat_0.png",
+   "cat": "combat",
+   "rar": 0
+  },
+  "nitro": {
+   "icon": "assets/icons/cards/nitro.png",
+   "frame": "assets/icons/frames/combat_0.png",
+   "cat": "combat",
+   "rar": 0
+  },
+  "headhunt": {
+   "icon": "assets/icons/cards/headhunt.png",
+   "frame": "assets/icons/frames/combat_1.png",
+   "cat": "combat",
+   "rar": 1
+  },
+  "smart": {
+   "icon": "assets/icons/cards/smart.png",
+   "frame": "assets/icons/frames/combat_2.png",
+   "cat": "combat",
+   "rar": 2
+  },
+  "storm": {
+   "icon": "assets/icons/cards/storm.png",
+   "frame": "assets/icons/frames/combat_3.png",
+   "cat": "combat",
+   "rar": 3
+  },
+  "kicks": {
+   "icon": "assets/icons/cards/kicks.png",
+   "frame": "assets/icons/frames/mobility_0.png",
+   "cat": "mobility",
+   "rar": 0
+  },
+  "lungs": {
+   "icon": "assets/icons/cards/lungs.png",
+   "frame": "assets/icons/frames/mobility_0.png",
+   "cat": "mobility",
+   "rar": 0
+  },
+  "wind": {
+   "icon": "assets/icons/cards/wind.png",
+   "frame": "assets/icons/frames/mobility_0.png",
+   "cat": "mobility",
+   "rar": 0
+  },
+  "slip": {
+   "icon": "assets/icons/cards/slip.png",
+   "frame": "assets/icons/frames/mobility_1.png",
+   "cat": "mobility",
+   "rar": 1
+  },
+  "rungun": {
+   "icon": "assets/icons/cards/rungun.png",
+   "frame": "assets/icons/frames/mobility_1.png",
+   "cat": "mobility",
+   "rar": 1
+  },
+  "adren": {
+   "icon": "assets/icons/cards/adren.png",
+   "frame": "assets/icons/frames/mobility_1.png",
+   "cat": "mobility",
+   "rar": 1
+  },
+  "arms": {
+   "icon": "assets/icons/cards/arms.png",
+   "frame": "assets/icons/frames/mobility_0.png",
+   "cat": "mobility",
+   "rar": 0
+  },
+  "ghost": {
+   "icon": "assets/icons/cards/ghost.png",
+   "frame": "assets/icons/frames/mobility_1.png",
+   "cat": "mobility",
+   "rar": 1
+  },
+  "decoy": {
+   "icon": "assets/icons/cards/decoy.png",
+   "frame": "assets/icons/frames/mobility_1.png",
+   "cat": "mobility",
+   "rar": 1
+  },
+  "tail": {
+   "icon": "assets/icons/cards/tail.png",
+   "frame": "assets/icons/frames/mobility_1.png",
+   "cat": "mobility",
+   "rar": 1
+  },
+  "blaze": {
+   "icon": "assets/icons/cards/blaze.png",
+   "frame": "assets/icons/frames/mobility_2.png",
+   "cat": "mobility",
+   "rar": 2
+  },
+  "w_smg": {
+   "icon": "assets/icons/cards/w_smg.png",
+   "frame": "assets/icons/frames/loadout_1.png",
+   "cat": "loadout",
+   "rar": 1
+  },
+  "w_shotgun": {
+   "icon": "assets/icons/cards/w_shotgun.png",
+   "frame": "assets/icons/frames/loadout_1.png",
+   "cat": "loadout",
+   "rar": 1
+  },
+  "w_hmg": {
+   "icon": "assets/icons/cards/w_hmg.png",
+   "frame": "assets/icons/frames/loadout_2.png",
+   "cat": "loadout",
+   "rar": 2
+  },
+  "w_stake": {
+   "icon": "assets/icons/cards/w_stake.png",
+   "frame": "assets/icons/frames/loadout_2.png",
+   "cat": "loadout",
+   "rar": 2
+  },
+  "w_launcher": {
+   "icon": "assets/icons/cards/w_launcher.png",
+   "frame": "assets/icons/frames/loadout_2.png",
+   "cat": "loadout",
+   "rar": 2
+  },
+  "mags": {
+   "icon": "assets/icons/cards/mags.png",
+   "frame": "assets/icons/frames/loadout_0.png",
+   "cat": "loadout",
+   "rar": 0
+  },
+  "sleight": {
+   "icon": "assets/icons/cards/sleight.png",
+   "frame": "assets/icons/frames/loadout_0.png",
+   "cat": "loadout",
+   "rar": 0
+  },
+  "frags": {
+   "icon": "assets/icons/cards/frags.png",
+   "frame": "assets/icons/frames/loadout_1.png",
+   "cat": "loadout",
+   "rar": 1
+  },
+  "mines": {
+   "icon": "assets/icons/cards/mines.png",
+   "frame": "assets/icons/frames/loadout_1.png",
+   "cat": "loadout",
+   "rar": 1
+  },
+  "pigeon": {
+   "icon": "assets/icons/cards/pigeon.png",
+   "frame": "assets/icons/frames/loadout_2.png",
+   "cat": "loadout",
+   "rar": 2
+  },
+  "molly": {
+   "icon": "assets/icons/cards/molly.png",
+   "frame": "assets/icons/frames/loadout_1.png",
+   "cat": "loadout",
+   "rar": 1
+  },
+  "akimbo": {
+   "icon": "assets/icons/cards/akimbo.png",
+   "frame": "assets/icons/frames/loadout_2.png",
+   "cat": "loadout",
+   "rar": 2
+  },
+  "kevlar": {
+   "icon": "assets/icons/cards/kevlar.png",
+   "frame": "assets/icons/frames/loadout_0.png",
+   "cat": "loadout",
+   "rar": 0
+  },
+  "trauma": {
+   "icon": "assets/icons/cards/trauma.png",
+   "frame": "assets/icons/frames/loadout_0.png",
+   "cat": "loadout",
+   "rar": 0
+  },
+  "coffee": {
+   "icon": "assets/icons/cards/coffee.png",
+   "frame": "assets/icons/frames/loadout_0.png",
+   "cat": "loadout",
+   "rar": 0
+  },
+  "hemo": {
+   "icon": "assets/icons/cards/hemo.png",
+   "frame": "assets/icons/frames/duality_0.png",
+   "cat": "duality",
+   "rar": 0
+  },
+  "lust": {
+   "icon": "assets/icons/cards/lust.png",
+   "frame": "assets/icons/frames/duality_0.png",
+   "cat": "duality",
+   "rar": 0
+  },
+  "colony": {
+   "icon": "assets/icons/cards/colony.png",
+   "frame": "assets/icons/frames/duality_1.png",
+   "cat": "duality",
+   "rar": 1
+  },
+  "tide": {
+   "icon": "assets/icons/cards/tide.png",
+   "frame": "assets/icons/frames/duality_1.png",
+   "cat": "duality",
+   "rar": 1
+  },
+  "deep": {
+   "icon": "assets/icons/cards/deep.png",
+   "frame": "assets/icons/frames/duality_1.png",
+   "cat": "duality",
+   "rar": 1
+  },
+  "night": {
+   "icon": "assets/icons/cards/night.png",
+   "frame": "assets/icons/frames/duality_1.png",
+   "cat": "duality",
+   "rar": 1
+  },
+  "sangcrit": {
+   "icon": "assets/icons/cards/sangcrit.png",
+   "frame": "assets/icons/frames/duality_0.png",
+   "cat": "duality",
+   "rar": 0
+  },
+  "thirst": {
+   "icon": "assets/icons/cards/thirst.png",
+   "frame": "assets/icons/frames/duality_1.png",
+   "cat": "duality",
+   "rar": 1
+  },
+  "undying": {
+   "icon": "assets/icons/cards/undying.png",
+   "frame": "assets/icons/frames/duality_2.png",
+   "cat": "duality",
+   "rar": 2
+  },
+  "mist": {
+   "icon": "assets/icons/cards/mist.png",
+   "frame": "assets/icons/frames/duality_2.png",
+   "cat": "duality",
+   "rar": 2
+  },
+  "thrall": {
+   "icon": "assets/icons/cards/thrall.png",
+   "frame": "assets/icons/frames/duality_2.png",
+   "cat": "duality",
+   "rar": 2
+  },
+  "silver": {
+   "icon": "assets/icons/cards/silver.png",
+   "frame": "assets/icons/frames/duality_1.png",
+   "cat": "duality",
+   "rar": 1
+  },
+  "bloodmoon": {
+   "icon": "assets/icons/cards/bloodmoon.png",
+   "frame": "assets/icons/frames/duality_3.png",
+   "cat": "duality",
+   "rar": 3
+  },
+  "pact": {
+   "icon": "assets/icons/cards/pact.png",
+   "frame": "assets/icons/frames/duality_3.png",
+   "cat": "duality",
+   "rar": 3
+  },
+  "cred": {
+   "icon": "assets/icons/cards/cred.png",
+   "frame": "assets/icons/frames/style_0.png",
+   "cat": "style",
+   "rar": 0
+  },
+  "counterk": {
+   "icon": "assets/icons/cards/counterk.png",
+   "frame": "assets/icons/frames/style_1.png",
+   "cat": "style",
+   "rar": 1
+  },
+  "trash": {
+   "icon": "assets/icons/cards/trash.png",
+   "frame": "assets/icons/frames/style_1.png",
+   "cat": "style",
+   "rar": 1
+  },
+  "cashout": {
+   "icon": "assets/icons/cards/cashout.png",
+   "frame": "assets/icons/frames/style_0.png",
+   "cat": "style",
+   "rar": 0
+  },
+  "bounty": {
+   "icon": "assets/icons/cards/bounty.png",
+   "frame": "assets/icons/frames/style_1.png",
+   "cat": "style",
+   "rar": 1
+  },
+  "intercept": {
+   "icon": "assets/icons/cards/intercept.png",
+   "frame": "assets/icons/frames/gear_1.png",
+   "cat": "gear",
+   "rar": 1
+  },
+  "penny": {
+   "icon": "assets/icons/cards/penny.png",
+   "frame": "assets/icons/frames/gear_0.png",
+   "cat": "gear",
+   "rar": 0
+  },
+  "redraw": {
+   "icon": "assets/icons/cards/redraw.png",
+   "frame": "assets/icons/frames/gear_0.png",
+   "cat": "gear",
+   "rar": 0
+  },
+  "e_impaler": {
+   "icon": "assets/icons/cards/e_impaler.png",
+   "frame": "assets/icons/frames/evo.png",
+   "cat": "evo",
+   "rar": 3
+  },
+  "e_blackout": {
+   "icon": "assets/icons/cards/e_blackout.png",
+   "frame": "assets/icons/frames/evo.png",
+   "cat": "evo",
+   "rar": 3
+  },
+  "e_swarm": {
+   "icon": "assets/icons/cards/e_swarm.png",
+   "frame": "assets/icons/frames/evo.png",
+   "cat": "evo",
+   "rar": 3
+  },
+  "e_wedding": {
+   "icon": "assets/icons/cards/e_wedding.png",
+   "frame": "assets/icons/frames/evo.png",
+   "cat": "evo",
+   "rar": 3
+  },
+  "e_sweeper": {
+   "icon": "assets/icons/cards/e_sweeper.png",
+   "frame": "assets/icons/frames/evo.png",
+   "cat": "evo",
+   "rar": 3
+  },
+  "e_mafia": {
+   "icon": "assets/icons/cards/e_mafia.png",
+   "frame": "assets/icons/frames/evo.png",
+   "cat": "evo",
+   "rar": 3
+  },
+  "e_untouch": {
+   "icon": "assets/icons/cards/e_untouch.png",
+   "frame": "assets/icons/frames/evo.png",
+   "cat": "evo",
+   "rar": 3
+  }
+ },
+ "spells": {
+  "dash": {
+   "icon": "assets/icons/spells/dash.png",
+   "frame": "assets/icons/frames/spell.png"
+  },
+  "nova": {
+   "icon": "assets/icons/spells/nova.png",
+   "frame": "assets/icons/frames/spell.png"
+  },
+  "feed": {
+   "icon": "assets/icons/spells/feed.png",
+   "frame": "assets/icons/frames/spell.png"
+  },
+  "lord": {
+   "icon": "assets/icons/spells/lord.png",
+   "frame": "assets/icons/frames/spell.png"
+  }
+ },
+ "machines": {
+  "quickhand": {
+   "icon": "assets/icons/machines/quickhand.png",
+   "frame": "assets/icons/frames/machine_quickhand.png",
+   "model": "assets/models/objects/mach_quickhand.dzm"
+  },
+  "twinfire": {
+   "icon": "assets/icons/machines/twinfire.png",
+   "frame": "assets/icons/frames/machine_twinfire.png",
+   "model": "assets/models/objects/mach_twinfire.dzm"
+  },
+  "packmule": {
+   "icon": "assets/icons/machines/packmule.png",
+   "frame": "assets/icons/frames/machine_packmule.png",
+   "model": "assets/models/objects/mach_packmule.dzm"
+  },
+  "reviveme": {
+   "icon": "assets/icons/machines/reviveme.png",
+   "frame": "assets/icons/frames/machine_reviveme.png",
+   "model": "assets/models/objects/mach_reviveme.dzm"
+  },
+  "thickskin": {
+   "icon": "assets/icons/machines/thickskin.png",
+   "frame": "assets/icons/frames/machine_thickskin.png",
+   "model": "assets/models/objects/mach_thickskin.dzm"
+  },
+  "nosferade": {
+   "icon": "assets/icons/machines/nosferade.png",
+   "frame": "assets/icons/frames/machine_nosferade.png",
+   "model": "assets/models/objects/mach_nosferade.dzm"
+  }
+ },
+ "models": {
+  "bat": {
+   "file": "assets/models/weapons/bat.dzm",
+   "tris": 180,
+   "size_m": [
+    0.315,
+    0.907,
+    0.183
+   ],
+   "bbox": [
+    [
+     -0.157,
+     -0.091,
+     -0.453
+    ],
+    [
+     0.157,
+     0.091,
+     0.453
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "bat_display": {
+   "file": "assets/models/weapons/bat_display.dzm",
+   "tris": 284,
+   "size_m": [
+    0.315,
+    0.907,
+    0.197
+   ],
+   "bbox": [
+    [
+     -0.157,
+     0.0,
+     -0.453
+    ],
+    [
+     0.157,
+     0.197,
+     0.453
+    ]
+   ],
+   "origin": "floor",
+   "kind": "weapons"
+  },
+  "box": {
+   "file": "assets/models/objects/box.dzm",
+   "tris": 614,
+   "size_m": [
+    1.85,
+    1.603,
+    1.446
+   ],
+   "bbox": [
+    [
+     -0.925,
+     0.011,
+     -0.971
+    ],
+    [
+     0.925,
+     1.456,
+     0.632
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "console": {
+   "file": "assets/models/objects/console.dzm",
+   "tris": 700,
+   "size_m": [
+    0.95,
+    2.01,
+    1.95
+   ],
+   "bbox": [
+    [
+     -0.46,
+     0.0,
+     -1.05
+    ],
+    [
+     0.49,
+     1.95,
+     0.96
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "drone": {
+   "file": "assets/models/weapons/drone.dzm",
+   "tris": 356,
+   "size_m": [
+    0.819,
+    0.8,
+    0.465
+   ],
+   "bbox": [
+    [
+     -0.409,
+     -0.232,
+     -0.4
+    ],
+    [
+     0.409,
+     0.232,
+     0.4
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "drone_display": {
+   "file": "assets/models/weapons/drone_display.dzm",
+   "tris": 584,
+   "size_m": [
+    0.826,
+    0.78,
+    0.531
+   ],
+   "bbox": [
+    [
+     -0.413,
+     0.0,
+     -0.39
+    ],
+    [
+     0.413,
+     0.531,
+     0.39
+    ]
+   ],
+   "origin": "floor",
+   "kind": "weapons"
+  },
+  "frag": {
+   "file": "assets/models/weapons/frag.dzm",
+   "tris": 182,
+   "size_m": [
+    0.225,
+    0.207,
+    0.25
+   ],
+   "bbox": [
+    [
+     -0.113,
+     -0.125,
+     -0.103
+    ],
+    [
+     0.113,
+     0.125,
+     0.103
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "frag_display": {
+   "file": "assets/models/weapons/frag_display.dzm",
+   "tris": 342,
+   "size_m": [
+    0.23,
+    0.216,
+    0.25
+   ],
+   "bbox": [
+    [
+     -0.115,
+     0.0,
+     -0.108
+    ],
+    [
+     0.115,
+     0.25,
+     0.108
+    ]
+   ],
+   "origin": "floor",
+   "kind": "weapons"
+  },
+  "gear": {
+   "file": "assets/models/objects/gear.dzm",
+   "tris": 324,
+   "size_m": [
+    1.273,
+    1.273,
+    0.306
+   ],
+   "bbox": [
+    [
+     -0.636,
+     -0.0,
+     -0.636
+    ],
+    [
+     0.636,
+     0.306,
+     0.636
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "hmg": {
+   "file": "assets/models/weapons/hmg.dzm",
+   "tris": 240,
+   "size_m": [
+    1.3,
+    0.238,
+    0.33
+   ],
+   "bbox": [
+    [
+     -0.392,
+     -0.085,
+     -0.04
+    ],
+    [
+     0.908,
+     0.245,
+     0.198
+    ]
+   ],
+   "origin": "keep",
+   "kind": "weapons"
+  },
+  "hmg_display": {
+   "file": "assets/models/weapons/hmg_display.dzm",
+   "tris": 580,
+   "size_m": [
+    1.32,
+    0.24,
+    0.33
+   ],
+   "bbox": [
+    [
+     -0.66,
+     -0.165,
+     -0.12
+    ],
+    [
+     0.66,
+     0.165,
+     0.12
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "launcher": {
+   "file": "assets/models/weapons/launcher.dzm",
+   "tris": 228,
+   "size_m": [
+    0.84,
+    0.151,
+    0.261
+   ],
+   "bbox": [
+    [
+     -0.28,
+     -0.05,
+     -0.075
+    ],
+    [
+     0.56,
+     0.211,
+     0.075
+    ]
+   ],
+   "origin": "keep",
+   "kind": "weapons"
+  },
+  "launcher_display": {
+   "file": "assets/models/weapons/launcher_display.dzm",
+   "tris": 588,
+   "size_m": [
+    0.84,
+    0.157,
+    0.3
+   ],
+   "bbox": [
+    [
+     -0.42,
+     -0.15,
+     -0.078
+    ],
+    [
+     0.42,
+     0.15,
+     0.078
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "mach_nosferade": {
+   "file": "assets/models/objects/mach_nosferade.dzm",
+   "tris": 548,
+   "size_m": [
+    1.075,
+    2.087,
+    2.558
+   ],
+   "bbox": [
+    [
+     -0.519,
+     0.0,
+     -1.044
+    ],
+    [
+     0.556,
+     2.558,
+     1.044
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "mach_packmule": {
+   "file": "assets/models/objects/mach_packmule.dzm",
+   "tris": 444,
+   "size_m": [
+    1.006,
+    1.29,
+    1.868
+   ],
+   "bbox": [
+    [
+     -0.48,
+     0.0,
+     -0.645
+    ],
+    [
+     0.526,
+     1.868,
+     0.645
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "mach_quickhand": {
+   "file": "assets/models/objects/mach_quickhand.dzm",
+   "tris": 656,
+   "size_m": [
+    0.93,
+    1.14,
+    2.652
+   ],
+   "bbox": [
+    [
+     -0.44,
+     0.0,
+     -0.57
+    ],
+    [
+     0.49,
+     2.652,
+     0.57
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "mach_reviveme": {
+   "file": "assets/models/objects/mach_reviveme.dzm",
+   "tris": 680,
+   "size_m": [
+    0.922,
+    1.161,
+    2.22
+   ],
+   "bbox": [
+    [
+     -0.44,
+     0.0,
+     -0.621
+    ],
+    [
+     0.482,
+     2.22,
+     0.54
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "mach_thickskin": {
+   "file": "assets/models/objects/mach_thickskin.dzm",
+   "tris": 472,
+   "size_m": [
+    1.054,
+    1.248,
+    2.106
+   ],
+   "bbox": [
+    [
+     -0.47,
+     0.0,
+     -0.624
+    ],
+    [
+     0.584,
+     2.106,
+     0.624
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "mach_twinfire": {
+   "file": "assets/models/objects/mach_twinfire.dzm",
+   "tris": 520,
+   "size_m": [
+    0.975,
+    1.16,
+    3.16
+   ],
+   "bbox": [
+    [
+     -0.47,
+     0.0,
+     -0.58
+    ],
+    [
+     0.505,
+     3.16,
+     0.58
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "mine": {
+   "file": "assets/models/weapons/mine.dzm",
+   "tris": 178,
+   "size_m": [
+    0.147,
+    0.6,
+    0.395
+   ],
+   "bbox": [
+    [
+     -0.074,
+     0.0,
+     -0.3
+    ],
+    [
+     0.074,
+     0.395,
+     0.3
+    ]
+   ],
+   "origin": "floor",
+   "kind": "weapons"
+  },
+  "mine_display": {
+   "file": "assets/models/weapons/mine_display.dzm",
+   "tris": 318,
+   "size_m": [
+    0.234,
+    0.701,
+    0.395
+   ],
+   "bbox": [
+    [
+     -0.117,
+     0.0,
+     -0.351
+    ],
+    [
+     0.117,
+     0.395,
+     0.351
+    ]
+   ],
+   "origin": "floor",
+   "kind": "weapons"
+  },
+  "molotov": {
+   "file": "assets/models/weapons/molotov.dzm",
+   "tris": 148,
+   "size_m": [
+    0.156,
+    0.156,
+    0.8
+   ],
+   "bbox": [
+    [
+     -0.078,
+     -0.4,
+     -0.078
+    ],
+    [
+     0.078,
+     0.4,
+     0.078
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "molotov_display": {
+   "file": "assets/models/weapons/molotov_display.dzm",
+   "tris": 264,
+   "size_m": [
+    0.196,
+    0.156,
+    0.8
+   ],
+   "bbox": [
+    [
+     -0.098,
+     0.0,
+     -0.078
+    ],
+    [
+     0.098,
+     0.8,
+     0.078
+    ]
+   ],
+   "origin": "floor",
+   "kind": "weapons"
+  },
+  "pistol": {
+   "file": "assets/models/weapons/pistol.dzm",
+   "tris": 200,
+   "size_m": [
+    0.227,
+    0.034,
+    0.182
+   ],
+   "bbox": [
+    [
+     -0.035,
+     -0.053,
+     -0.017
+    ],
+    [
+     0.192,
+     0.129,
+     0.017
+    ]
+   ],
+   "origin": "keep",
+   "kind": "weapons"
+  },
+  "pistol_display": {
+   "file": "assets/models/weapons/pistol_display.dzm",
+   "tris": 552,
+   "size_m": [
+    0.24,
+    0.045,
+    0.192
+   ],
+   "bbox": [
+    [
+     -0.12,
+     -0.096,
+     -0.022
+    ],
+    [
+     0.12,
+     0.096,
+     0.022
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "relay": {
+   "file": "assets/models/objects/relay.dzm",
+   "tris": 486,
+   "size_m": [
+    1.161,
+    1.1,
+    5.0
+   ],
+   "bbox": [
+    [
+     -0.55,
+     0.0,
+     -0.55
+    ],
+    [
+     0.611,
+     5.0,
+     0.55
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "safe": {
+   "file": "assets/models/objects/safe.dzm",
+   "tris": 334,
+   "size_m": [
+    1.48,
+    1.14,
+    1.206
+   ],
+   "bbox": [
+    [
+     -0.52,
+     0.0,
+     -0.57
+    ],
+    [
+     0.96,
+     1.206,
+     0.57
+    ]
+   ],
+   "origin": "keep",
+   "kind": "objects"
+  },
+  "shotgun": {
+   "file": "assets/models/weapons/shotgun.dzm",
+   "tris": 240,
+   "size_m": [
+    0.504,
+    0.064,
+    0.17
+   ],
+   "bbox": [
+    [
+     -0.036,
+     -0.052,
+     -0.04
+    ],
+    [
+     0.468,
+     0.118,
+     0.024
+    ]
+   ],
+   "origin": "keep",
+   "kind": "weapons"
+  },
+  "shotgun_display": {
+   "file": "assets/models/weapons/shotgun_display.dzm",
+   "tris": 560,
+   "size_m": [
+    0.504,
+    0.07,
+    0.174
+   ],
+   "bbox": [
+    [
+     -0.252,
+     -0.087,
+     -0.035
+    ],
+    [
+     0.252,
+     0.087,
+     0.035
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "smg": {
+   "file": "assets/models/weapons/smg.dzm",
+   "tris": 240,
+   "size_m": [
+    0.348,
+    0.056,
+    0.306
+   ],
+   "bbox": [
+    [
+     -0.148,
+     -0.174,
+     -0.028
+    ],
+    [
+     0.2,
+     0.132,
+     0.028
+    ]
+   ],
+   "origin": "keep",
+   "kind": "weapons"
+  },
+  "smg_display": {
+   "file": "assets/models/weapons/smg_display.dzm",
+   "tris": 434,
+   "size_m": [
+    0.348,
+    0.058,
+    0.306
+   ],
+   "bbox": [
+    [
+     -0.174,
+     -0.153,
+     -0.029
+    ],
+    [
+     0.174,
+     0.153,
+     0.029
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "stake": {
+   "file": "assets/models/weapons/stake.dzm",
+   "tris": 230,
+   "size_m": [
+    0.579,
+    0.104,
+    0.258
+   ],
+   "bbox": [
+    [
+     -0.09,
+     -0.101,
+     -0.052
+    ],
+    [
+     0.489,
+     0.157,
+     0.052
+    ]
+   ],
+   "origin": "keep",
+   "kind": "weapons"
+  },
+  "stake_display": {
+   "file": "assets/models/weapons/stake_display.dzm",
+   "tris": 550,
+   "size_m": [
+    0.645,
+    0.105,
+    0.283
+   ],
+   "bbox": [
+    [
+     -0.323,
+     -0.141,
+     -0.052
+    ],
+    [
+     0.323,
+     0.141,
+     0.052
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  },
+  "sungun": {
+   "file": "assets/models/weapons/sungun.dzm",
+   "tris": 250,
+   "size_m": [
+    0.779,
+    0.355,
+    0.463
+   ],
+   "bbox": [
+    [
+     -0.264,
+     -0.09,
+     -0.177
+    ],
+    [
+     0.515,
+     0.373,
+     0.177
+    ]
+   ],
+   "origin": "keep",
+   "kind": "weapons"
+  },
+  "sungun_display": {
+   "file": "assets/models/weapons/sungun_display.dzm",
+   "tris": 592,
+   "size_m": [
+    0.779,
+    0.355,
+    0.463
+   ],
+   "bbox": [
+    [
+     -0.39,
+     -0.232,
+     -0.177
+    ],
+    [
+     0.39,
+     0.232,
+     0.177
+    ]
+   ],
+   "origin": "center",
+   "kind": "weapons"
+  }
+ },
+ "console_sockets": [
+  [
+   0.24,
+   1.04,
+   0.56
+  ],
+  [
+   0.24,
+   1.04,
+   0.0
+  ],
+  [
+   0.24,
+   1.04,
+   -0.56
+  ],
+  [
+   -0.1,
+   1.04,
+   0.56
+  ],
+  [
+   -0.1,
+   1.04,
+   0.0
+  ],
+  [
+   -0.1,
+   1.04,
+   -0.56
+  ]
+ ]
+}

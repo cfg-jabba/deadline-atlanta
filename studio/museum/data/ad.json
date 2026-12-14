@@ -1,0 +1,1338 @@
+{
+  "wing": {
+    "id": "ad",
+    "name": "ARCHIVE DENIM",
+    "subtitle": "Indigo, bleach and wax: every silhouette re-cut in denim",
+    "note": "Denim was woven for railmen and mill hands, in a city that was born as the end of the line. Raw, acid, bleached, waxed, overdyed and painted, every piece in this room was worn hard between midnight and dawn, and the cloth kept the record. Indigo fades. It doesn't die.",
+    "palette": [
+      [
+        0.11,
+        0.15,
+        0.3
+      ],
+      [
+        0.34,
+        0.45,
+        0.6
+      ],
+      [
+        0.72,
+        0.78,
+        0.85
+      ],
+      [
+        0.72,
+        0.45,
+        0.22
+      ],
+      [
+        0.82,
+        0.78,
+        0.67
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "ad_raw_deal",
+      "name": "Raw Deal",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 0,
+      "price": 200,
+      "story": "Raw indigo, never washed. The purists said wait six months to fade it. The city gave him six hours.",
+      "top": [
+        0.86,
+        0.83,
+        0.76
+      ],
+      "outer": [
+        0.11,
+        0.15,
+        0.3
+      ],
+      "bottom": [
+        0.34,
+        0.45,
+        0.6
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.72,
+        0.45,
+        0.22
+      ],
+      "trim": [
+        0.86,
+        0.83,
+        0.76
+      ],
+      "finish": "denim",
+      "accessories": [
+        "beanie",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "trucker",
+        "bottom": "stacked",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "heavyweight bone pocket tee",
+        "outer": "raw indigo trucker, copper rivets, selvedge cuffs",
+        "bottom": "faded mid-wash jeans stacked over the tongue",
+        "shoes": "black canvas high-tops, cream rubber toe caps",
+        "accessories": "bone rib beanie, copper curb chain, two bands"
+      }
+    },
+    {
+      "id": "ad_acid_forecast",
+      "name": "Acid Forecast",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 0,
+      "price": 250,
+      "story": "It hasn't rained water since October. The jacket caught the other kind and kept the pattern.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.55,
+        0.61,
+        0.69
+      ],
+      "bottom": [
+        0.13,
+        0.17,
+        0.32
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "finish": "denim",
+      "accessories": [
+        "ski_mask",
+        "visor_shades",
+        "cross_pendant",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "cropped",
+        "bottom": "flare",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "bleached",
+      "patternOn": "outer",
+      "layers": {
+        "top": "washed-black pullover hoodie",
+        "outer": "boxy cropped acid-wash jacket, cloudy bleach bloom",
+        "bottom": "rinse-indigo flares, raw hem dragging the curb",
+        "shoes": "double-sole black creepers",
+        "accessories": "bleached ski mask, wrap visor shades, steel cross, cut gloves"
+      }
+    },
+    {
+      "id": "ad_sals_shift",
+      "name": "Sal's Shift",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 0,
+      "price": 150,
+      "story": "Sal didn't make the first night. His work shirt still clocks in at midnight. Nobody has the heart to fire it.",
+      "top": [
+        0.52,
+        0.62,
+        0.74
+      ],
+      "outer": null,
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.24,
+        0.16,
+        0.1
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.88,
+        0.86,
+        0.8
+      ],
+      "finish": "denim",
+      "accessories": [
+        "headphones",
+        "bandana",
+        "patches",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "none",
+        "bottom": "drop_crotch",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "denim",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "faded denim work shirt, a dead man's name tape",
+        "outer": null,
+        "bottom": "black drop-crotch denim, cuffed at the calf",
+        "shoes": "scuffed brown steel-toe work boots",
+        "accessories": "dead headphones, bone bandana, name tape, wallet chain"
+      }
+    },
+    {
+      "id": "ad_white_core",
+      "name": "White Core",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 0,
+      "price": 300,
+      "story": "Indigo never dyes the heart of the thread, so denim wears through to white. Bitten twice, he's still white at the core.",
+      "top": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "outer": [
+        0.44,
+        0.54,
+        0.7
+      ],
+      "bottom": [
+        0.12,
+        0.15,
+        0.28
+      ],
+      "shoes": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "finish": "denim",
+      "accessories": [
+        "beanie",
+        "chain",
+        "fingerless_gloves",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "trucker",
+        "bottom": "skinny",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "distressed",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white tee",
+        "outer": "faded trucker worn through to the white weft",
+        "bottom": "dark rinse skinny jeans",
+        "shoes": "white canvas high-tops",
+        "accessories": "bone beanie, steel chain, fingerless gloves over the bites, wallet chain"
+      }
+    },
+    {
+      "id": "ad_rubs_off",
+      "name": "Rubs Off",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 0,
+      "price": 250,
+      "story": "Raw indigo rubs off on whatever grabs it. Half the horde in Poncey-Highland has blue hands now. He knows which half.",
+      "top": [
+        0.8,
+        0.84,
+        0.9
+      ],
+      "outer": [
+        0.1,
+        0.13,
+        0.3
+      ],
+      "bottom": [
+        0.68,
+        0.73,
+        0.8
+      ],
+      "shoes": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.12,
+        0.16,
+        0.34
+      ],
+      "finish": "denim",
+      "accessories": [
+        "bucket_hat",
+        "shades",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "cropped",
+        "bottom": "baggy",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "white tee, dyed sky blue by the jacket",
+        "outer": "boxy raw-indigo jacket, never washed, still bleeding dye",
+        "bottom": "ecru baggy jeans, tinted blue all over",
+        "shoes": "white sneakers, indigo creeping up the heel",
+        "accessories": "raw denim bucket hat, shades, steel chain, rings"
+      }
+    },
+    {
+      "id": "ad_vanilla_wax",
+      "name": "Vanilla Wax",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 0,
+      "price": 350,
+      "story": "Rubbed every candle in an Inman Park candle shop into the denim. Waterproof now. The horde smells him coming: vanilla.",
+      "top": [
+        0.3,
+        0.3,
+        0.32
+      ],
+      "outer": [
+        0.16,
+        0.22,
+        0.4
+      ],
+      "bottom": [
+        0.8,
+        0.74,
+        0.58
+      ],
+      "shoes": [
+        0.22,
+        0.14,
+        0.09
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.92,
+        0.88,
+        0.72
+      ],
+      "finish": "denim",
+      "accessories": [
+        "beanie",
+        "chain",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "biker",
+        "bottom": "flare",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "waxed_denim",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "painted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "charcoal waffle thermal",
+        "outer": "indigo denim biker, candle-waxed to a shine, cream drips",
+        "bottom": "vanilla-waxed ecru flares",
+        "shoes": "chocolate suede creepers",
+        "accessories": "cream watch beanie, gold chain, rings, belt"
+      }
+    },
+    {
+      "id": "ad_overdyed",
+      "name": "Overdyed",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 0,
+      "price": 200,
+      "story": "Dyed twice in a Capitol View bathtub, died twice on the walk home. The dye took better.",
+      "top": [
+        0.42,
+        0.42,
+        0.44
+      ],
+      "outer": [
+        0.2,
+        0.34,
+        0.27
+      ],
+      "bottom": [
+        0.12,
+        0.2,
+        0.16
+      ],
+      "shoes": [
+        0.84,
+        0.8,
+        0.7
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "finish": "denim",
+      "accessories": [
+        "hood_up",
+        "chain",
+        "rings",
+        "gloves"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "trucker",
+        "bottom": "parachute",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "grey pullover hoodie, hood up",
+        "outer": "trucker box-dyed bottle green, patchy at the seams",
+        "bottom": "parachute jeans, dyed darker in the same tub",
+        "shoes": "bone low-top sneakers, green splash on the toe",
+        "accessories": "hood up, steel chain, rings, dye-stained rubber gloves"
+      }
+    },
+    {
+      "id": "ad_not_a_phase",
+      "name": "Not a Phase",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 0,
+      "price": 300,
+      "story": "Bleach-pen crosses from his ninth-grade goth phase in Decatur. His mom said he'd grow out of it. The world grew into it.",
+      "top": [
+        0.3,
+        0.3,
+        0.32
+      ],
+      "outer": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "bottom": [
+        0.48,
+        0.34,
+        0.28
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.8,
+        0.54,
+        0.36
+      ],
+      "finish": "denim",
+      "accessories": [
+        "hood_up",
+        "rosary",
+        "studded_belt",
+        "safety_pins"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "zip_hoodie",
+        "bottom": "kilt",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "crosses",
+      "patternOn": "outer",
+      "layers": {
+        "top": "charcoal longsleeve, thumbholes chewed through",
+        "outer": "black denim zip hoodie, bleach-pen crosses gone rust",
+        "bottom": "black denim apron kilt bleach-dipped to rust, jeans to match",
+        "shoes": "black lace-up combat boots",
+        "accessories": "hood up, plastic rosary, pyramid belt, safety pins"
+      }
+    },
+    {
+      "id": "ad_resurgens",
+      "name": "Resurgens",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 1,
+      "price": 450,
+      "story": "Atlanta's motto, on every souvenir cart downtown: RESURGENS. Rising again. The dead were the only ones who read it.",
+      "top": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "outer": [
+        0.18,
+        0.24,
+        0.42
+      ],
+      "bottom": [
+        0.58,
+        0.68,
+        0.8
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.9,
+        0.7,
+        0.28
+      ],
+      "finish": "denim",
+      "accessories": [
+        "cap",
+        "shades",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "track",
+        "bottom": "stacked",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white tee, tucked",
+        "outer": "souvenir denim track jacket, RESURGENS in gold, gold piping",
+        "bottom": "light-wash jeans stacked on the boot",
+        "shoes": "square-toe black boots",
+        "accessories": "souvenir cap, shades, gold rings, belt"
+      },
+      "print": "RESURGENS",
+      "print2": "CITY OF ATLANTA",
+      "motif": "star"
+    },
+    {
+      "id": "ad_terminus",
+      "name": "Terminus",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 1,
+      "price": 600,
+      "story": "Atlanta's first name was Terminus, the end of the line. It took the city two hundred years to live up to it.",
+      "top": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "outer": [
+        0.22,
+        0.28,
+        0.46
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.32,
+        0.21,
+        0.12
+      ],
+      "accent": [
+        0.8,
+        0.62,
+        0.28
+      ],
+      "trim": [
+        0.86,
+        0.84,
+        0.76
+      ],
+      "finish": "denim",
+      "accessories": [
+        "cap",
+        "bandana",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "vest",
+        "bottom": "skinny",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "stripes",
+      "patternOn": "outer",
+      "layers": {
+        "top": "bone work shirt, sleeves gartered",
+        "outer": "railroad-stripe denim conductor's vest, brass buttons",
+        "bottom": "black denim work pants",
+        "shoes": "oiled brown work boots",
+        "accessories": "bone engineer cap and bandana, pocket-watch chain, rings"
+      },
+      "stripe": "chalk"
+    },
+    {
+      "id": "ad_last_coat_on_krog",
+      "name": "Last Coat on Krog",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 1,
+      "price": 750,
+      "story": "Painted the Krog Street Tunnel before the fall. Ran out of paint in week one. The new red on the coat isn't paint.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.8,
+        0.76,
+        0.65
+      ],
+      "bottom": [
+        0.18,
+        0.24,
+        0.42
+      ],
+      "shoes": [
+        0.78,
+        0.76,
+        0.7
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.62,
+        0.08,
+        0.08
+      ],
+      "finish": "denim",
+      "accessories": [
+        "beanie",
+        "scarf",
+        "rings",
+        "holster"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "coat",
+        "bottom": "baggy",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "painted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black merino turtleneck",
+        "outer": "knee-length ecru denim coat, splattered red",
+        "bottom": "baggy indigo carpenter jeans, hammer loop",
+        "shoes": "paint-crusted off-white sneakers",
+        "accessories": "slouch beanie, long knit scarf, rings, holster of brushes"
+      }
+    },
+    {
+      "id": "ad_georgia_tuxedo",
+      "name": "Georgia Tuxedo",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 1,
+      "price": 550,
+      "story": "Triple denim used to be a fashion crime. The cops and the critics both turned the first night. Now it's just a look.",
+      "top": [
+        0.13,
+        0.17,
+        0.34
+      ],
+      "outer": [
+        0.72,
+        0.78,
+        0.86
+      ],
+      "bottom": [
+        0.38,
+        0.48,
+        0.64
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "finish": "denim",
+      "accessories": [
+        "shades",
+        "cross_pendant",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "blazer",
+        "bottom": "bootcut",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "denim",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "dark rinse denim shirt, buttoned to the collar",
+        "outer": "ice-wash denim blazer, peak-sharp shoulders",
+        "bottom": "mid-wash bootcut, pressed crease",
+        "shoes": "black patent square-toe boots",
+        "accessories": "tiny shades, silver cross, rings, belt"
+      }
+    },
+    {
+      "id": "ad_snow_jam_cowboy",
+      "name": "Snow Jam Cowboy",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 1,
+      "price": 700,
+      "story": "The snow jam froze I-75 solid in January. He walked home past a thousand dead cars, and the collar never got wet.",
+      "top": [
+        0.42,
+        0.28,
+        0.16
+      ],
+      "outer": [
+        0.32,
+        0.44,
+        0.62
+      ],
+      "bottom": [
+        0.1,
+        0.13,
+        0.26
+      ],
+      "shoes": [
+        0.45,
+        0.24,
+        0.12
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "finish": "denim",
+      "accessories": [
+        "bandana",
+        "belt",
+        "rings",
+        "chain"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "shearling",
+        "bottom": "bootcut",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "tobacco-brown ribbed sweater",
+        "outer": "mid-wash rancher jacket, cream sherpa collar and cuffs",
+        "bottom": "rinse-indigo bootcut, stacked on the heel",
+        "shoes": "cognac pointed western boots",
+        "accessories": "faded paisley bandana, brass-buckle belt, gold rings, chain"
+      }
+    },
+    {
+      "id": "ad_orange_side_out",
+      "name": "Orange Side Out",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 1,
+      "price": 500,
+      "story": "Orange side out, the horde follows. Indigo side out, it loses him in the dark. He works Vine City like a bullfighter.",
+      "top": [
+        0.84,
+        0.8,
+        0.7
+      ],
+      "outer": [
+        0.12,
+        0.16,
+        0.32
+      ],
+      "bottom": [
+        0.44,
+        0.45,
+        0.48
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.92,
+        0.45,
+        0.1
+      ],
+      "finish": "denim",
+      "accessories": [
+        "headphones",
+        "goggles",
+        "lanyard",
+        "backpack"
+      ],
+      "cut": {
+        "top": "jersey",
+        "outer": "flight",
+        "bottom": "cargo",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "bone cotton football jersey",
+        "outer": "raw indigo denim flight jacket, safety-orange lining",
+        "bottom": "grey-wash denim cargos, strapped thigh pocket",
+        "shoes": "black buckled moto boots",
+        "accessories": "dead headset, goggles, orange dispatch lanyard, roll-top pack"
+      }
+    },
+    {
+      "id": "ad_flames_to_the_knee",
+      "name": "Flames to the Knee",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 2,
+      "price": 1100,
+      "story": "Painted the flames as high as the fire came on DeKalb Avenue the night he waded through it. Knee-deep. Lucky night.",
+      "top": [
+        0.5,
+        0.6,
+        0.74
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.26,
+        0.34,
+        0.52
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.92,
+        0.48,
+        0.12
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "cross_pendant",
+        "belt_chain",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "biker",
+        "bottom": "bootcut",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "denim",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "flames",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "faded denim shirt, sleeves shoved to the elbow",
+        "outer": "black horsehide biker, belted waist, silver snaps",
+        "bottom": "mid-indigo bootcut, hand-painted flames to the knee",
+        "shoes": "black harness moto boots",
+        "accessories": "flat-top shades, cross pendant, wallet chain, studded cuffs"
+      }
+    },
+    {
+      "id": "ad_oil_slick",
+      "name": "Oil Slick",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 2,
+      "price": 1400,
+      "story": "Waxed so heavy the rain beads off and the blood slides. Dry-clean only, which in this city means never.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.1
+      ],
+      "bottom": [
+        0.2,
+        0.2,
+        0.22
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.36,
+        0.62,
+        0.64
+      ],
+      "trim": [
+        0.34,
+        0.6,
+        0.62
+      ],
+      "finish": "latex",
+      "accessories": [
+        "gas_mask",
+        "gloves",
+        "belt",
+        "rings"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "trench",
+        "bottom": "kilt",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "waxed_denim",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "snakeskin",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black ribbed turtleneck",
+        "outer": "belted trench in mirror-waxed black denim",
+        "bottom": "python-embossed waxed apron kilt, petrol sheen",
+        "shoes": "black platform boots, petrol-teal buckles",
+        "accessories": "rubber gas mask, gauntlet gloves, petrol buckle belt, rings"
+      }
+    },
+    {
+      "id": "ad_dyed_in_cabbagetown",
+      "name": "Dyed in Cabbagetown",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 2,
+      "price": 1700,
+      "story": "Dipped in the Cabbagetown mill's last indigo vat till it matched midnight. Bleeds blue in the rain. Lately, so does he.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.08,
+        0.1,
+        0.24
+      ],
+      "bottom": [
+        0.82,
+        0.78,
+        0.67
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.3,
+        0.38,
+        0.62
+      ],
+      "finish": "denim",
+      "accessories": [
+        "shades",
+        "lock_pendant",
+        "rings",
+        "gloves"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "duster",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black fishnet mesh top",
+        "outer": "ankle duster, vat-dipped to a midnight indigo",
+        "bottom": "undyed ecru flares: the vat ran dry first",
+        "shoes": "black platform boots, three-inch soles",
+        "accessories": "black oval shades, silver padlock, rings, indigo-stained gloves"
+      }
+    },
+    {
+      "id": "ad_dawn_commencement",
+      "name": "Dawn Commencement",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 2,
+      "price": 950,
+      "story": "Lettered in the only sport left: not dying. Graduation's at dawn, if anybody shows.",
+      "top": [
+        0.42,
+        0.42,
+        0.44
+      ],
+      "outer": [
+        0.12,
+        0.16,
+        0.32
+      ],
+      "bottom": [
+        0.6,
+        0.66,
+        0.74
+      ],
+      "shoes": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "finish": "denim",
+      "accessories": [
+        "cap",
+        "double_chain",
+        "patches",
+        "knee_pads"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "varsity",
+        "bottom": "shorts",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "heather-grey hoodie, hood out over the collar",
+        "outer": "raw denim varsity, black leather sleeves, chenille patches",
+        "bottom": "acid-wash long jorts over black leggings",
+        "shoes": "white leather high-tops, laces loose",
+        "accessories": "black fitted cap, two silver chains, chenille patches, pads"
+      }
+    },
+    {
+      "id": "ad_hundred_hems",
+      "name": "Hundred Hems",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 3,
+      "price": 4500,
+      "story": "Hemmed jeans in the West End for forty years and kept every offcut. The coat is the whole neighborhood's inseam.",
+      "top": [
+        0.14,
+        0.14,
+        0.15
+      ],
+      "outer": [
+        0.22,
+        0.3,
+        0.5
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.11
+      ],
+      "shoes": [
+        0.3,
+        0.19,
+        0.11
+      ],
+      "accent": [
+        0.72,
+        0.45,
+        0.22
+      ],
+      "trim": [
+        0.62,
+        0.72,
+        0.86
+      ],
+      "finish": "denim",
+      "accessories": [
+        "wide_hat",
+        "shades",
+        "rings",
+        "wrist_cuffs",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "coat",
+        "bottom": "stacked",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "plaid",
+      "patternOn": "outer",
+      "layers": {
+        "top": "washed-black longsleeve, frayed cuffs",
+        "outer": "knee coat woven from hem strips, light wash across dark",
+        "bottom": "waxed black denim stacked over the boot",
+        "shoes": "worn brown square-toe boots",
+        "accessories": "faded wide-brim hat, shades, thimble rings, copper cuffs, chain"
+      }
+    },
+    {
+      "id": "ad_blue_blood",
+      "name": "Blue Blood",
+      "collection": "ARCHIVE DENIM",
+      "rarity": 3,
+      "price": 5000,
+      "story": "The Count's own raw selvedge, unwashed since Atlanta first burned, faded to the shape of a man who never breathes.",
+      "top": [
+        0.1,
+        0.13,
+        0.28
+      ],
+      "outer": [
+        0.26,
+        0.35,
+        0.56
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.36,
+        0.07,
+        0.09
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.55,
+        0.06,
+        0.08
+      ],
+      "finish": "denim",
+      "accessories": [
+        "shades",
+        "cape_clasp",
+        "chain",
+        "rings",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "cape",
+        "bottom": "flare",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "denim",
+        "outer": "denim",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "bleached",
+      "patternOn": "outer",
+      "layers": {
+        "top": "raw selvedge shirt, buttoned to the throat",
+        "outer": "high-collared raw selvedge cape, crimson satin lining, deep fades",
+        "bottom": "waxed black flares cut long",
+        "shoes": "oxblood pointed boots, Cuban heels",
+        "accessories": "round black shades, gold cape clasp, chain, signet rings, cuffs"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "models": [
+  {
+   "id": "a_trader",
+   "group": "npc",
+   "frames": {
+    "idle": "a_trader_idle.dzm",
+    "walkA": "a_trader_walkA.dzm",
+    "walkB": "a_trader_walkB.dzm",
+    "attack": "a_trader_attack.dzm"
+   },
+   "height": 1.825,
+   "tris": 4000,
+   "grip_r": {
+    "idle": [
+     -0.028,
+     0.817,
+     0.278
+    ],
+    "walkA": [
+     0.377,
+     0.983,
+     0.265
+    ],
+    "walkB": [
+     -0.239,
+     0.821,
+     0.255
+    ],
+    "attack": [
+     0.515,
+     1.495,
+     -0.014
+    ]
+   },
+   "source": "sheet A row 3 col 4",
+   "grade": 0.7
+  }
+ ],
+ "format": "frames are .dzm files in this folder: DZM1, +X forward, +Y up, feet at y=0, metres"
+}

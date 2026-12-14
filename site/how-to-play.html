@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to Play · DEADLINE: ATLANTA</title>
+<meta name="description" content="Controls for keyboard, gamepad and touch; the 18-minute run; the six gear signals; the Spire elevator and the roof; spells, heat, counter-kills, bleeding, machines, the box, relays, survivors and tips. Every number is read from the game.">
+<meta property="og:title" content="How to Play · DEADLINE: ATLANTA">
+<meta property="og:description" content="Six gears, one elevator, eighteen minutes. The whole run, explained from the game's own numbers.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cfg-jabba.github.io/deadline-atlanta/site/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120202">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="fonts/dz-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script type="module" src="js/pages/how.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main"><!--nav--><div class="wrap"><a class="brand" href="../index.html" aria-label="DEADLINE: ATLANTA home"><b>DEADLINE</b><span>ATLANTA</span></a><ul id="navlist"><li><a href="how-to-play.html" aria-current="page">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul><div class="play"><a class="btn sm gold" href="../game/index.html">Play now</a></div></div><!--/nav--></nav>
+<div class="site">
+
+<header class="hero page-hero">
+  <div class="bg"><img src="media/bg_how.jpg" alt="" width="1600" height="900"></div>
+  <div class="wrap">
+    <div class="kicker">How to play</div>
+    <h1>Eighteen <em>minutes.</em></h1>
+    <p class="lede">Atlanta falls at midnight and the bombers come at dawn. Find six Extraction Gears as their signals come in, repair the elevator in the Outerscope Spire, and hold the roof until the heli lands.</p>
+    <nav class="toc" aria-label="On this page">
+      <a href="#controls">Controls</a><a href="#loop">The run</a><a href="#timeline">The 18 minutes</a><a href="#gears">Gear signals</a><a href="#spire">The Spire</a>
+      <a href="#spells">Spells</a><a href="#heat">Heat &amp; counters</a><a href="#bleeding">Bleeding</a><a href="#street">Machines, box, relays</a><a href="#tips">Tips</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <svg class="torn" data-torn="#0b0404"></svg>
+  <section class="band dark" id="controls">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Controls</div><h2>Hands on the wheel</h2></div>
+        <p>Keyboard and mouse, any standard controller, or two thumbs on a touch screen. The game swaps its prompts to whatever you touched last.</p></div>
+      <div id="ctl"><noscript><p>Move WASD, aim with the mouse, shoot with left click, sprint SHIFT, Blood Dash SPACE, counter V, use E, feed F, taunt T, Night Lord Q, bandage C, reload R, pause ESC.</p></noscript></div>
+      <div id="touch"></div>
+    </div>
+  </section>
+
+  <section class="band" id="loop">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The run</div><h2>One night, start to dawn</h2></div>
+        <p>Every run is the same promise: you have until the bombers. Everything else (the city, the cards, the box) is different each time.</p></div>
+      <div class="loop" id="loopsteps"></div>
+      <div class="subhead"><h3>Levels and cards</h3><p id="lvlnote"></p></div>
+      <div class="figs" id="lvlfigs"></div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#2a0306" data-seed="tl"></svg>
+  <section class="band blood" id="timeline">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The 18 minutes</div><h2>Scrub the night</h2></div>
+        <p>This is the game's own director, drawn: when each gear signal fires, how fast the dead spawn, how many can be on screen, when the hordes and bounties land. Drag across it, or focus it and use the arrow keys.</p></div>
+      <div id="tl"></div>
+      <div class="tl-legend" id="tllegend"></div>
+    </div>
+  </section>
+  <svg class="torn down" data-torn="#2a0306" data-seed="tl2"></svg>
+
+  <section class="band" id="gears">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Gear signals</div><h2>Six gears, one at a time</h2></div>
+        <p>Dispatch picks the gears up on a schedule, nearest first. Each one is a different problem. Every gear you pick up is worth points on its own.</p></div>
+      <div class="gears" id="gearcards"></div>
+      <div class="subhead"><h3>See them in the engine</h3><p>The game's own models, on the game's own renderer. Drag to turn.</p></div>
+      <div class="viewer propstage" id="propview"><canvas aria-label="A game object, rendered live"></canvas><span class="vlabel">LIVE · DZ ENGINE</span></div>
+      <div class="propsel" id="propsel" role="group" aria-label="Pick an object"></div>
+    </div>
+  </section>
+
+  <section class="band dark" id="spire">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">The Spire</div><h2>Elevator, then the roof</h2>
+        <div id="spiretext"><p class="lede">Bring all six gears to the Outerscope Spire on Peachtree, hold the use key to repair the elevator while everything in the city comes for you, then ride up and hold the roof until the heli lands.</p></div>
+      </div>
+      <div class="figs" id="spirefigs"></div>
+    </div>
+  </section>
+
+  <section class="band" id="spells">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Blood magic</div><h2>Four spells</h2></div>
+        <p>You got bit on the way in. It didn't kill you; it gave you a taste. Blood fuels the big two, and you get it by feeding.</p></div>
+      <div id="bloodnote"></div>
+      <div class="spells" id="spellcards"></div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#0b0404" data-seed="heat"></svg>
+  <section class="band dark" id="heat">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Heat</div><h2>Style pays</h2></div>
+        <p>Keep killing and the heat climbs a tier at a time. Every tier pays more cash per kill. Get hit, or go quiet, and it slides back down.</p></div>
+      <div class="heat" id="heatbar"></div>
+      <p class="small muted" id="heatnote"></p>
+      <div class="grid g2" style="margin-top:34px">
+        <div class="panel cut" id="counterbox"><h3>Counter-kills</h3></div>
+        <div class="panel cut" id="tauntbox"><h3>Talk trash</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="bleeding">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">Bleeding</div><h2>Bites bleed</h2>
+        <div id="bleedtext"></div>
+      </div>
+      <div class="panel cut sim" id="bleedsim"></div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#2a0306" data-seed="street"></svg>
+  <section class="band blood" id="street">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">On the street</div><h2>Spend it before dawn</h2></div>
+        <p>Cash is worthless after six. Six perk machines sell permanent upgrades for the run, the Lost &amp; Found box rolls a random gun, and signal relays drag the next gear in early.</p></div>
+      <div class="machines" id="machines"></div>
+      <div class="grid g2" style="margin-top:28px">
+        <div class="panel cut" id="boxpanel"><h3>Lost &amp; Found</h3></div>
+        <div class="panel cut" id="relaypanel"><h3>Signal relays</h3></div>
+      </div>
+      <div class="grid g2" style="margin-top:18px">
+        <div class="panel cut" id="survpanel"><h3>Survivors</h3></div>
+        <div class="panel cut" id="hitpanel"><h3>The hit list</h3></div>
+      </div>
+    </div>
+  </section>
+  <svg class="torn down" data-torn="#2a0306" data-seed="street2"></svg>
+
+  <section class="band" id="tips">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Tips</div><h2>From people who made it to the roof</h2></div>
+        <p>Every one of these comes from how the game actually works. The numbers update when the game does.</p></div>
+      <div class="tips" id="tiplist"></div>
+    </div>
+  </section>
+
+  <section class="band dark" id="measured" hidden>
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Measured</div><h2>How runs really go</h2></div>
+        <p id="botnote">Our playtest bot plays full runs headless at hundreds of times real speed. These are its numbers on the current build, not guesses.</p></div>
+      <div class="measured" id="botfigs"></div>
+    </div>
+  </section>
+
+  <section class="band final">
+    <div class="wrap">
+      <h2>Clock's <span class="red">running.</span></h2>
+      <p class="lede">You know enough to die well. Go find out the rest.</p>
+      <a class="btn big gold" href="../game/index.html">Play now <span class="tri" aria-hidden="true"></span></a>
+    </div>
+  </section>
+</main>
+</div>
+<footer class="foot" id="foot"><!--foot--><div class="wrap"><div class="cols"><div><a class="brand" href="../index.html" style="display:inline-flex"><b>DEADLINE</b><span>ATLANTA</span></a><p style="margin-top:16px;max-width:38ch">Eighteen minutes until the bombers hit Atlanta at dawn. Six gears. One elevator. Free, in your browser, on our own engine.</p><a class="btn sm" href="../game/index.html">Play now</a></div><div><h4>The game</h4><ul><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li></ul></div><div><h4>More</h4><ul><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h4>Studio</h4><ul><li><a href="../studio/index.html">The studio</a></li><li><a href="faq.html#credits">Credits</a></li></ul></div></div><div class="legal"><span>© 2026 Crystal Frog Games · DZ engine · DZ Gothic and Inter type, no plugins, nothing tracked.</span><span>Outerscope Records, the Count and every name in DEADLINE are made up. Any resemblance to a real label is a coincidence the vampires would deny.</span></div></div><!--/foot--></footer>
+</body>
+</html>

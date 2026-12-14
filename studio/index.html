@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEADLINE: ATLANTA · Studio</title>
+<meta name="claude:search" content="The production studio for DEADLINE: ATLANTA, a top-down browser zombie survival game on a custom WebGL2 engine. It holds the design doc, admin panel guide, engine architecture, reference board, storyboard, playtest log, every spell, perk card and weapon, and a fun scorecard. Black and blood-red early-2000s game-portal look with beveled Impact buttons and fire-orange accents. Also called the game bible, dev hub or workspace.">
+<meta name="description" content="The DEADLINE: ATLANTA studio: design doc, admin panel, DZ engine, references, storyboard, prototyping, spells and the fun scorecard.">
+<style>
+:root { --red:#e0141e; --blood:#7a0008; --gold:#ffcc33; --fire:#ff7a1a; --cyan:#77ffff; --ink:#0b0505; --line:#4a1818; color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 104px; scroll-behavior: smooth; }
+body { margin: 0; background: #050202; color: #eee; font: 14px/1.6 Verdana, Tahoma, sans-serif; overflow-x: clip;
+  background-image: radial-gradient(ellipse 120% 60% at 50% -10%, rgba(200,20,10,.45), rgba(0,0,0,0) 60%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0 1px, transparent 1px 3px); background-attachment: fixed; }
+a { color: var(--gold); } a:hover { color: #fff; }
+h1, h2, h3, h4, .imp { font-family: Impact, "Arial Black", "Haettenschweiler", sans-serif; font-weight: normal; letter-spacing: 1px; margin: 0 0 8px; line-height: 1.05; }
+code, pre { font-family: "Courier New", monospace; font-size: 13px; }
+code { background: #1a0707; border: 1px solid #3a1010; padding: 0 4px; color: #ffd27a; overflow-wrap: anywhere; }
+pre { background: #000; border: 1px solid #3a1010; padding: 10px; color: #9f9; overflow-x: auto; margin: 8px 0; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+
+/* masthead */
+header { text-align: center; padding: 34px 16px 10px; }
+.logo { font-family: Impact, "Arial Black", sans-serif; font-size: clamp(54px, 11vw, 118px); line-height: .85; color: #ff1a25; letter-spacing: 4px; display: inline-block;
+  text-shadow: 0 0 2px #000, 4px 4px 0 #000, 0 0 30px rgba(255,40,20,.7), 0 0 80px rgba(255,90,0,.4); transform: skew(-6deg); }
+.logo small { display: block; font-size: .26em; color: #fff; letter-spacing: 12px; text-shadow: 2px 2px 0 #000; margin-top: 6px; }
+.sub { color: var(--gold); font: 18px Impact, sans-serif; letter-spacing: 3px; margin: 14px 0 4px; text-shadow: 2px 2px 0 #000; }
+.sub b { color: #fff; font-weight: normal; }
+#ticker { overflow: hidden; white-space: nowrap; border-block: 1px solid #3a1010; background: rgba(0,0,0,.6); margin-top: 16px; font: bold 13px "Courier New", monospace; color: #9f9; padding: 5px 0; }
+#ticker span { display: inline-block; padding-left: 100%; animation: tick 90s linear infinite; }
+#ticker span::before { content: "◉ RADIO  "; color: #f33; }
+@keyframes tick { to { transform: translateX(-100%); } }
+
+/* nav: beveled buttons like the game */
+nav { position: sticky; top: 0; z-index: 20; background: linear-gradient(#170606, #0a0202); border-bottom: 2px solid #000; box-shadow: 0 4px 16px #000; }
+nav .wrap { display: flex; flex-wrap: wrap; gap: 4px; padding-block: 7px; justify-content: center; }
+.btn, nav a { font: 15px Impact, "Arial Black", sans-serif; letter-spacing: 1px; color: #fff; text-decoration: none; cursor: pointer; display: inline-block;
+  background: linear-gradient(#b3121b, #5d0309); border: 2px solid #000; box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 3px 0 #000; padding: 6px 11px; text-shadow: 1px 1px 0 #000; }
+.btn:hover, nav a:hover { background: linear-gradient(#e01a25, #7a0610); color: #fff; }
+.btn:active, nav a:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 1px 0 #000; }
+.btn:focus-visible, nav a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+nav a.out, .btn.gold { background: linear-gradient(#ffcc33, #b37a00); color: #000; text-shadow: none; }
+nav a.out:hover, .btn.gold:hover { background: linear-gradient(#ffe066, #d49400); color: #000; }
+.btn.blue { background: linear-gradient(#2a3a7a, #101a40); }
+.btn.dim { filter: grayscale(.9) brightness(.55); }
+@media (max-width: 900px) { nav { position: static; } }
+
+/* stat strip */
+#stats { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; margin: 22px auto 8px; }
+@media (max-width: 900px) { #stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.stat { background: linear-gradient(#1e0909, #0b0303); border: 2px solid #000; outline: 1px solid var(--line); text-align: center; padding: 8px 4px 6px; }
+.stat b { display: block; font: 34px/1 Impact, sans-serif; color: #fff; text-shadow: 2px 2px 0 #000, 0 0 14px rgba(255,60,0,.5); }
+.stat span { font-size: 11px; color: #e9a; letter-spacing: 1px; }
+
+/* section panels */
+section { margin: 26px 0; background: rgba(14,6,6,.92); border: 2px solid #000; outline: 1px solid #5a1a1a; box-shadow: 0 0 0 4px rgba(0,0,0,.5), 0 10px 40px #000; }
+section > h2 { margin: 0; padding: 9px 14px 7px; font-size: clamp(26px, 4vw, 38px); color: #fff; text-shadow: 2px 2px 0 #000;
+  background: linear-gradient(#b3121b, #5d0309); border-bottom: 2px solid #000; box-shadow: inset 0 1px 0 rgba(255,255,255,.3); display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+section > h2 small { font: 12px Verdana, sans-serif; color: #ffd9a0; letter-spacing: 0; text-shadow: 1px 1px 0 #000; }
+.in { padding: 16px; }
+.lede { font-size: 16px; color: #fdd; max-width: 72ch; margin: 0 0 14px; }
+h3 { font-size: 24px; color: #ff3a40; text-shadow: 2px 2px 0 #000; margin-top: 18px; }
+h3:first-child { margin-top: 0; }
+h4 { font-size: 17px; color: var(--gold); text-shadow: 1px 1px 0 #000; }
+.muted { color: #c99; font-size: 12px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px; }
+.box { background: linear-gradient(rgba(25,8,8,.82), rgba(8,2,2,.82)); border: 2px solid #000; outline: 1px solid var(--line); padding: 10px 12px; }
+.tag { display: inline-block; font: 11px Impact, sans-serif; letter-spacing: 1px; padding: 1px 6px; border: 1px solid #000; color: #000; background: var(--gold); margin: 0 3px 3px 0; }
+
+/* the owner's notepad */
+.notepad { background: #1e1e1e; border: 1px solid #444; box-shadow: 0 6px 18px #000; font: 15px/1.7 Consolas, "Courier New", monospace; color: #ddd; }
+.notepad .tb { background: #2b2b2b; color: #aaa; font: 12px Verdana, sans-serif; padding: 5px 10px; border-bottom: 1px solid #444; }
+.notepad ol { list-style: none; margin: 0; padding: 12px 16px; }
+.notepad a { color: #ddd; text-decoration: none; display: block; padding: 0 4px; }
+.notepad a:hover { background: #333; color: var(--gold); }
+.notepad li.gap { margin-top: 1.4em; }
+
+/* run loop steps */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0; margin: 10px 0 4px; counter-reset: s; }
+.step { position: relative; padding: 10px 14px 10px 12px; background: linear-gradient(#250a0a, #0d0404); border: 2px solid #000; border-right-width: 0; }
+.step:last-child { border-right-width: 2px; }
+.step b { display: block; font: 22px Impact, sans-serif; color: #fff; text-shadow: 2px 2px 0 #000; }
+.step i { font-style: normal; font: 12px Impact, sans-serif; color: var(--fire); letter-spacing: 1px; }
+.step p { margin: 4px 0 0; font-size: 12px; color: #fcc; line-height: 1.45; }
+.step:not(:last-child)::after { content: "▶"; position: absolute; right: -9px; top: 40%; color: var(--gold); text-shadow: 1px 1px 0 #000; z-index: 1; }
+
+/* timeline */
+.tl { position: relative; height: 150px; margin: 34px 4px 30px; border-left: 2px solid #000; }
+.tl svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.tl .ev { position: absolute; bottom: 0; transform: translateX(-1px); border-left: 1px dashed rgba(255,204,51,.55); height: 100%; }
+.tl .ev span { position: absolute; left: 3px; white-space: nowrap; font: 11px Impact, sans-serif; letter-spacing: .5px; color: var(--gold); text-shadow: 1px 1px 0 #000; }
+.tl .ev.boss { border-left: 2px solid #f22; } .tl .ev.boss span { color: #f44; font-size: 13px; }
+.tl .ax { position: absolute; bottom: -20px; font: 11px Impact, sans-serif; color: #c99; transform: translateX(-50%); }
+.tl .lbl { position: absolute; top: -26px; left: 0; font: 12px Verdana; color: #e9a; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: #fcc; }
+.legend i { display: inline-block; width: 18px; height: 4px; vertical-align: middle; margin-right: 5px; }
+
+/* tables */
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { font: 14px Impact, sans-serif; letter-spacing: 1px; color: var(--gold); text-align: left; padding: 6px 8px; border-bottom: 2px solid #000; background: #1a0707; white-space: nowrap; }
+td { padding: 5px 8px; border-bottom: 1px solid #2a0d0d; vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr:hover td { background: rgba(255,60,0,.06); }
+.keys { display: grid; grid-template-columns: auto 1fr; gap: 5px 14px; font-size: 13px; }
+.keys b { color: var(--gold); font: 15px Impact, sans-serif; letter-spacing: 1px; font-weight: normal; white-space: nowrap; }
+
+/* crew */
+.crew { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.rider { background: linear-gradient(170deg, #2a1414, #0d0606 70%); border: 2px solid #000; outline: 1px solid #5a1a1a; padding: 10px 12px; text-decoration: none; color: #eee; display: block; }
+.rider:hover { outline-color: var(--gold); color: #eee; }
+.rider b { font: 30px/1 Impact, sans-serif; color: #ff2a33; text-shadow: 2px 2px 0 #000; display: block; }
+.rider .who { font-size: 12px; color: #ccc; }
+.rider .bl { font-style: italic; color: #fc9; font-size: 12px; margin: 6px 0 4px; }
+.rider .pk { color: #7f7; font-weight: bold; font-size: 12px; }
+.rider .wp { font-size: 11px; color: #c99; margin-top: 4px; }
+
+/* admin mock */
+.admin { background: rgba(5,5,10,.95); border: 1px solid #36f; padding: 10px; font-size: 12px; max-width: 380px; }
+.admin h4 { color: #6af; font-family: Impact, sans-serif; }
+.admin .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 6px 0; }
+.admin .b { font: 12px Impact, sans-serif; letter-spacing: 1px; text-align: center; padding: 5px 4px; color: #fff; background: linear-gradient(#2a3a7a, #101a40); border: 2px solid #000; box-shadow: inset 0 1px 0 rgba(255,255,255,.3); cursor: help; }
+.admin .b.danger { background: linear-gradient(#7a1010, #400); }
+.admin .b:hover, .admin .b.on { outline: 1px solid var(--gold); }
+.admin pre { margin: 6px 0; font-size: 11px; color: #6f6; padding: 5px; }
+#adexplain { min-height: 70px; }
+.flags { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 13px; }
+
+/* framework */
+.arch { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.mod { background: #0c0404; border: 2px solid #000; outline: 1px solid #5a1a1a; padding: 9px 11px; }
+.mod b { font: 19px Impact, sans-serif; color: #fff; letter-spacing: 1px; }
+.mod .sz { float: right; font: 12px Impact, sans-serif; color: var(--fire); }
+.mod p { margin: 4px 0 0; font-size: 12px; color: #fcc; line-height: 1.45; }
+.mod.core { outline-color: var(--gold); }
+.pipe { display: flex; flex-wrap: wrap; gap: 0; margin: 10px 0; }
+.pipe div { flex: 1 1 130px; background: linear-gradient(#2a0c06, #120403); border: 2px solid #000; border-right-width: 0; padding: 8px 10px; font-size: 12px; color: #fcc; position: relative; }
+.pipe div:last-child { border-right-width: 2px; }
+.pipe div b { display: block; font: 15px Impact, sans-serif; color: var(--gold); letter-spacing: 1px; }
+.bytes { display: flex; height: 54px; border: 2px solid #000; margin: 10px 0 4px; font: 12px Impact, sans-serif; letter-spacing: .5px; }
+.bytes div { display: flex; flex-direction: column; justify-content: center; padding: 0 8px; border-right: 2px solid #000; color: #000; overflow: hidden; white-space: nowrap; }
+.bytes div small { font: 10px Verdana; }
+.vs { display: grid; gap: 8px; margin: 10px 0; }
+.vsrow { display: grid; grid-template-columns: 150px 1fr; gap: 10px; align-items: center; font-size: 12px; }
+.vsrow .bar { height: 22px; background: linear-gradient(#f33, #7a0008); border: 1px solid #000; display: flex; align-items: center; padding-left: 6px; font: 12px Impact, sans-serif; letter-spacing: 1px; white-space: nowrap; color: #fff; text-shadow: 1px 1px 0 #000; }
+.vsrow .bar.them { background: linear-gradient(#777, #333); }
+ul.why { margin: 6px 0; padding-left: 18px; } ul.why li { margin: 6px 0; } ul.why b { color: #fff; }
+
+/* reference */
+.refs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.ref { background: #0c0404; border: 2px solid #000; outline: 1px solid #5a1a1a; display: flex; flex-direction: column; }
+.ref .pic { aspect-ratio: 4 / 3; background: repeating-linear-gradient(45deg, #1a0606 0 10px, #120404 10px 20px); display: grid; place-items: center; overflow: hidden; }
+.ref .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ref .pic span { font: 13px Impact, sans-serif; color: #844; letter-spacing: 1px; padding: 10px; text-align: center; }
+.ref .t { padding: 8px 10px; font-size: 12px; color: #fcc; }
+.ref .t b { display: block; font: 16px Impact, sans-serif; color: #fff; letter-spacing: 1px; }
+.ref .t em { color: var(--gold); font-style: normal; }
+.video { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.video .play { width: 96px; height: 64px; background: linear-gradient(#e01a25, #5d0309); border: 2px solid #000; display: grid; place-items: center; font-size: 30px; color: #fff; text-decoration: none; box-shadow: 0 3px 0 #000; }
+
+/* storyboard */
+.board { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 12px; }
+.panel { background: #000; border: 3px solid #000; outline: 2px solid #3a1212; position: relative; display: flex; flex-direction: column; }
+.panel .scene { height: 120px; position: relative; overflow: hidden; display: grid; place-items: center; }
+.panel .scene .clk { position: absolute; top: 6px; left: 8px; font: 22px Impact, sans-serif; color: #fff; text-shadow: 2px 2px 0 #000, 0 0 10px #f40; }
+.panel .scene .big { font: 30px/1 Impact, sans-serif; color: #fff; text-shadow: 3px 3px 0 #000; letter-spacing: 1px; text-align: center; padding: 0 10px; transform: skew(-4deg); }
+.panel .cap { padding: 8px 10px; font: bold 12px/1.45 "Courier New", monospace; color: #9f9; background: #050505; flex: 1; }
+.panel .cap i { font-style: normal; color: #f33; }
+.panel .act { padding: 5px 10px 8px; font-size: 12px; color: #fcc; background: #050505; border-top: 1px dashed #2a0d0d; }
+.wanted { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.poster { background: #d8c9a0; color: #2a1408; border: 2px solid #000; padding: 10px; text-align: center; box-shadow: 3px 3px 0 #000; transform: rotate(-1deg); }
+.poster:nth-child(even) { transform: rotate(1.2deg); }
+.poster b { display: block; font: 26px Impact, sans-serif; letter-spacing: 1px; }
+.poster .w { font: 14px Impact, sans-serif; letter-spacing: 4px; color: #8a0010; }
+.poster .r { font: 22px Impact, sans-serif; color: #8a0010; }
+
+/* city lab */
+.lab { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; align-items: start; }
+@media (max-width: 860px) { .lab { grid-template-columns: 1fr; } }
+#city { width: 100%; aspect-ratio: 1; image-rendering: pixelated; background: #1a0a09; border: 2px solid #000; outline: 1px solid #5a1a1a; cursor: crosshair; display: block; touch-action: manipulation; }
+.ctl { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 10px; }
+input[type=text], select, textarea { background: #100; border: 1px solid #533; color: #fff; padding: 8px; font: 16px Verdana, sans-serif; }
+input[type=text] { width: 150px; font-family: monospace; }
+.seg { display: inline-flex; border: 2px solid #000; }
+.seg button { font: 14px Impact, sans-serif; letter-spacing: 1px; color: #fff; background: linear-gradient(#3a0d0d, #180505); border: 0; border-right: 1px solid #000; padding: 8px 12px; cursor: pointer; min-height: 40px; }
+.seg button:last-child { border-right: 0; }
+.seg button.on { background: linear-gradient(#ffcc33, #b37a00); color: #000; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; font-size: 13px; }
+.kv b { font: 15px Impact, sans-serif; color: #fff; letter-spacing: 1px; text-align: right; font-weight: normal; }
+#scan { display: flex; align-items: flex-end; gap: 2px; height: 90px; margin-top: 8px; border-bottom: 1px solid #533; }
+#scan button { flex: 1; background: linear-gradient(#f33, #7a0008); border: 1px solid #000; padding: 0; cursor: pointer; min-width: 4px; }
+#scan button.on { background: linear-gradient(#ffcc33, #b37a00); }
+#scan button:hover { filter: brightness(1.3); }
+
+/* cards (the game's card, scaled) */
+.chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0 12px; }
+.chip { font: 13px Impact, sans-serif; letter-spacing: 1px; color: #000; background: var(--c, #ccc); border: 2px solid #000; padding: 6px 10px; cursor: pointer; opacity: .45; min-height: 36px; }
+.chip.on { opacity: 1; box-shadow: 0 0 10px var(--c); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.card { background: linear-gradient(170deg, #2a1414, #0d0606 60%); border: 3px solid #000; outline: 3px solid #666; position: relative; overflow: hidden;
+  display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 8px 10px; min-height: 210px; box-shadow: 0 6px 0 #000; }
+.card.r1 { outline-color: #3d8bff; } .card.r2 { outline-color: #b13dff; box-shadow: 0 6px 0 #000, 0 0 14px #b13dff; }
+.card.r3 { outline-color: var(--gold); box-shadow: 0 6px 0 #000, 0 0 20px #fc3; }
+.card.evo { background: linear-gradient(170deg, #4a0016, #0d0006 60%); }
+.card .band { width: calc(100% + 16px); background: var(--cat); color: #000; font: 12px Impact, sans-serif; letter-spacing: 3px; padding: 3px 0; }
+.card .glyph { font-size: 40px; color: var(--cat); text-shadow: 3px 3px 0 #000, 0 0 14px var(--cat); margin: 4px 0 0; line-height: 1.1; }
+.card .cname { font: 19px/1 Impact, sans-serif; letter-spacing: 1px; text-shadow: 2px 2px 0 #000; }
+.card .rar { font-size: 10px; color: #aaa; margin: 5px 0 6px; letter-spacing: 1px; }
+.card .desc { font-size: 12px; color: #fdd; line-height: 1.3; }
+.card .lock { position: absolute; top: 26px; right: 6px; font: 10px Impact, sans-serif; color: #000; background: var(--gold); padding: 1px 4px; letter-spacing: 1px; }
+.recipe { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 10px; background: #12050a; border: 2px solid #000; outline: 1px solid #5a1030; margin-bottom: 6px; }
+.recipe .ing { font: 14px Impact, sans-serif; letter-spacing: 1px; padding: 3px 8px; border: 1px solid #000; color: #000; background: var(--c); }
+.recipe .op { font: 18px Impact, sans-serif; color: #fff; }
+.recipe .out { font: 18px Impact, sans-serif; color: #ff2a6d; text-shadow: 0 0 10px #ff2a6d, 2px 2px 0 #000; letter-spacing: 1px; }
+.recipe .d { flex-basis: 100%; font-size: 12px; color: #fcc; }
+.odds { display: grid; gap: 4px; }
+.odds .row { display: grid; grid-template-columns: 110px 1fr; gap: 8px; align-items: center; font-size: 12px; }
+.odds .stack { display: flex; height: 20px; border: 1px solid #000; }
+.odds .stack div { font: 11px Impact, sans-serif; color: #000; display: flex; align-items: center; justify-content: center; overflow: hidden; white-space: nowrap; }
+.sw { display: inline-block; width: 14px; height: 14px; border: 1px solid #000; vertical-align: -2px; margin-right: 6px; }
+.dps { display: inline-block; height: 10px; background: linear-gradient(#fd4, #e40); border: 1px solid #000; vertical-align: middle; margin-right: 6px; }
+
+/* is it fun */
+.score { display: grid; gap: 8px; }
+.q { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 8px 10px; background: #0c0404; border: 2px solid #000; outline: 1px solid #3a1212; }
+.q b { font: 15px Impact, sans-serif; letter-spacing: 1px; color: #fff; display: block; }
+.q span { font-size: 12px; color: #fcc; }
+.pips { display: flex; gap: 3px; }
+.pips button { width: 40px; height: 40px; font: 18px Impact, sans-serif; color: #fff; background: #1a0707; border: 2px solid #000; cursor: pointer; }
+.pips button.on { background: linear-gradient(#ff5a1a, #a01000); box-shadow: 0 0 8px #f40; }
+.pips button:hover { outline: 1px solid var(--gold); }
+#verdict { text-align: center; padding: 16px; }
+#verdict .big { font: clamp(44px, 8vw, 80px)/1 Impact, sans-serif; color: #fff; text-shadow: 4px 4px 0 #000, 0 0 30px #f40; }
+#verdict .meter { height: 18px; background: #1a0505; border: 2px solid #000; margin: 10px 0; box-shadow: inset 0 2px 3px #000; }
+#verdict .meter div { height: 100%; background: linear-gradient(#fd4, #e40); transition: width .2s; }
+textarea { width: 100%; min-height: 90px; resize: vertical; font-size: 14px; }
+.bars { display: flex; align-items: flex-end; gap: 1px; height: 120px; border-bottom: 1px solid #533; border-left: 1px solid #533; }
+.bars div { flex: 1; background: linear-gradient(#5af, #1440a0); min-width: 1px; }
+.bars.red div { background: linear-gradient(#f33, #7a0008); }
+.axis { display: flex; justify-content: space-between; font: 11px Impact, sans-serif; color: #c99; margin-top: 3px; }
+
+/* playtest log */
+.slot td { color: #644; font-style: italic; }
+.ok { color: #7f7; } .bad { color: #f55; }
+
+footer { text-align: center; padding: 30px 16px 50px; font-size: 11px; color: #a77; letter-spacing: 2px; }
+footer a { color: #fc6; }
+@media (prefers-reduced-motion: reduce) { #ticker span { animation: none; padding-left: 0; } html { scroll-behavior: auto; } }
+@media (max-width: 600px) { table { font-size: 12px; } .step:not(:last-child)::after { display: none; } .step { border-right-width: 2px; } .pips button { width: 36px; } .vsrow { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">DEADLINE<small>ATLANTA · STUDIO</small></div>
+  <div class="sub">THE WORKSPACE · <b>FROM DESIGN TO PUBLISH</b></div>
+  <div class="wrap"><div id="stats"></div></div>
+  <div id="ticker"><span id="tickertext">Messenger, this is Dispatch. Atlanta is burning and the bombers come at dawn.</span></div>
+</header>
+
+<nav aria-label="Studio sections"><div class="wrap">
+  <a href="#workspace">WORKSPACE</a><a href="#admin">ADMIN PANEL</a><a href="#framework">THE FRAMEWORK</a><a href="#reference">REFERENCE</a>
+  <a href="#storyboard">STORY BOARD</a><a href="#prototyping">PROTOTYPING</a><a href="#spells">SPELLS</a><a href="#fun">IS IT FUN?</a><a href="#publish">PUBLISH</a>
+  <a class="out" href="models/index.html">MODELS</a><a class="out" id="nav-museum" href="museum/index.html">MUSEUM</a><a class="out" href="../game/index.html">PLAY ▶</a>
+</div></nav>
+
+<main class="wrap">
+
+<!-- ============================================================ WORKSPACE -->
+<section id="workspace">
+  <h2>WORKSPACE <small>the design doc, one page, read from the game's own data</small></h2>
+  <div class="in">
+    <div class="cols">
+      <div>
+        <p class="lede"><b>DEADLINE: ATLANTA</b> is a top-down survival run through a burning, quarantined Atlanta. You have <b class="gold" style="color:var(--gold)">18 minutes</b> before the dawn bombers level the city. Scavenge <b style="color:var(--cyan)">6 Extraction Gears</b>, fix the dead elevator in the <b>Outerscope Spire</b> on Peachtree, ride to the roof and hold it until the chopper lands.</p>
+        <p>Every kill is XP. Every level up to <b id="maxlvl">66</b> deals <b>3 perk cards</b> from seven decks. You are a bike messenger who drinks blood: four vampire spells sit next to your gun. Kill streaks build <b>heat</b> for cash and score, counter-kills and trash talk feed it, and a hit list puts bounties on named monsters. Outerscope Records (a made-up label) started the outbreak; its executives are vampires and its CEO is <b>THE COUNT</b>.</p>
+        <h4>Pillars</h4>
+        <ul class="why">
+          <li><b>One clock, no second chances.</b> The bombers are the only timer that matters. Everything else is a trade against it.</li>
+          <li><b>Build a monster in one run.</b> 66 levels, 3 cards each, redraws, evolutions, machines and the Lost &amp; Found box.</li>
+          <li><b>Half gun, half vampire.</b> The horde is the enemy and the fuel: blood from the dead powers the spells.</li>
+          <li><b>Style pays.</b> Heat, counter-kills, taunts and bounties reward playing loud.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="notepad" aria-label="The owner's workspace list">
+          <div class="tb">WORKSPACE — Notepad</div>
+          <ol>
+            <li><a href="#workspace">WORKSPACE</a></li><li><a href="#admin">ADMIN PANNEL</a></li><li><a href="#framework">BUILD THE FRAMEWORK</a></li>
+            <li><a href="#reference">REFFENCE</a></li><li><a href="#storyboard">STORY BOARD</a></li><li><a href="#prototyping">PROTOTYPING</a></li>
+            <li><a href="#spells">SPELLS</a></li><li class="gap"><a href="#fun">IS IT FUN ????????????????????</a></li>
+          </ol>
+        </div>
+        <p class="muted">The studio follows the owner's own list, word for word. Each line jumps to its section.</p>
+      </div>
+    </div>
+
+    <h3>The run</h3>
+    <div class="steps">
+      <div class="step"><i>18:00</i><b>DROP</b><p>A far corner of the quarantine wall. The radio wakes up. The dead are already walking.</p></div>
+      <div class="step"><i>SCAVENGE</i><b>6 GEARS</b><p>Spread across the city, 45 m apart. Signal bars, relays (45 s reveal) and Signal Intercept cards find them.</p></div>
+      <div class="step"><i>BUILD</i><b>LEVEL TO 66</b><p>3 cards a level, 3 redraws. Perk machines and the $950 Lost &amp; Found box take cash.</p></div>
+      <div class="step"><i>THE SPIRE</i><b>ELEVATOR</b><p>All six gears, then hold E for 14 s at the Outerscope Spire while spawns run at ×1.8.</p></div>
+      <div class="step"><i>THE ROOF</i><b>HOLD 60 s</b><p>The Count comes up with you. Survive until the chopper lands, then get in.</p></div>
+      <div class="step"><i>00:00</i><b>DAWN</b><p>Extracted, with every second left and every crew member saved as score. Or the bombs.</p></div>
+    </div>
+
+    <h3>Eighteen minutes, minute by minute</h3>
+    <p class="muted">Every marker is computed from the director in <code>game/src/game.js</code>: hordes, hit list bounties, new enemy types, mutation, the Count. The line is spawns per second.</p>
+    <div class="tl" id="timeline"><div class="lbl">spawns / s</div></div>
+    <div class="legend"><span><i style="background:var(--red)"></i>spawn rate (1.3 + 0.5 × minute)</span><span><i style="background:var(--gold)"></i>events</span><span><i style="background:#f22"></i>the Count</span></div>
+
+    <h3>Controls</h3>
+    <div class="cols">
+      <div class="keys">
+        <b>WASD · LEFT STICK</b><span>Move. <b>SHIFT</b> sprints on stamina (6 m/s, ×1.6 sprinting)</span>
+        <b>MOUSE · RIGHT STICK</b><span>Aim. <b>LEFT CLICK</b> or <b>RT</b> shoots, <b>R</b> reloads</span>
+        <b>SPACE · A</b><span>Blood Dash: burst through the horde, untouchable</span>
+        <b>E</b><span>Crimson Nova (30 blood). Also buy, use, repair</span>
+        <b>F</b><span>Feed: bite the nearest dead thing</span>
+        <b>Q</b><span>Night Lord (100 blood)</span>
+        <b>V · RIGHT CLICK</b><span>Counter-kill a lunging zombie (watch for the red V)</span>
+      </div>
+      <div class="keys">
+        <b>T</b><span>Talk trash: heat up, damage up, everything comes running</span>
+        <b>C</b><span>Bandage: stops bleeding</span>
+        <b>1 2 3 · R</b><span>Pick a card · redraw</span>
+        <b>ESC · P</b><span>Pause</span>
+        <b>` · F2</b><span>Admin panel</span>
+        <b>TOUCH</b><span>Left half moves, right half aims and fires</span>
+      </div>
+    </div>
+
+    <h3>The crew</h3>
+    <p class="muted">The NYC Messengers, re-homed to Atlanta. You pick one; the others wait in the city to be found, then fight beside you and pick you up when you drop. Click one to open it in the model viewer.</p>
+    <div class="crew" id="crew"></div>
+  </div>
+</section>
+
+<!-- ============================================================ ADMIN -->
+<section id="admin">
+  <h2>ADMIN PANEL <small>tune a live run without touching code</small></h2>
+  <div class="in">
+    <div class="cols">
+      <div>
+        <h4>Open it</h4>
+        <div class="flags">
+          <b class="imp" style="color:var(--gold)">` or F2</b><span>during a run toggles the panel (top right, blue border)</span>
+          <b class="imp" style="color:var(--gold)">?admin</b><span>in the URL opens it half a second after boot</span>
+          <b class="imp" style="color:var(--gold)">?mute=1</b><span>no audio context is ever created: total silence</span>
+          <b class="imp" style="color:var(--gold)">window.__deadline</b><span>in the console: <code>eng</code> (renderer, audio, input, save, settings), <code>game</code>, <code>menu</code></span>
+        </div>
+        <div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0">
+          <a class="btn blue" href="../game/index.html?admin">PLAY WITH ADMIN</a>
+          <a class="btn blue" href="../game/index.html?admin&amp;mute=1">ADMIN, MUTED</a>
+        </div>
+        <h4>What it does</h4>
+        <p class="muted">Hover or tap a control on the panel to see what it changes. The panel on the right is rebuilt from <code>game/src/ui.js</code> each time this page loads, so new controls show up here on their own.</p>
+        <div class="box" id="adexplain"><b class="imp" style="color:#6af">PICK A CONTROL</b><br><span class="muted">God mode, spawn control, time scale, instant gears, bosses, cards and weapons.</span></div>
+        <h4 style="margin-top:14px">Settings the player sees</h4>
+        <div class="flags">
+          <b class="imp">RESOLUTION</b><span>POTATO 180p · <b>CLASSIC 270p</b> · CRISP 400p internal height</span>
+          <b class="imp">MAX ZOMBIES</b><span>150 · <b>260</b> · 380 alive at once (×1.25 in 666 Mode)</span>
+          <b class="imp">SEED</b><span>any word or number on the crew screen: same seed, same city</span>
+          <b class="imp">SAVE</b><span><code>localStorage</code> keys <code>deadline_save</code> and <code>deadline_settings</code></span>
+        </div>
+      </div>
+      <div>
+        <div class="admin" id="admock"><h4>ADMIN PANEL <small>[` or F2]</small></h4><pre>fps 60  draws 41  tris 612k  pts 3120
+zombies 214  bullets 38  parts 1450
+seed 81723  t 6:41  phase streets  level 23</pre><div id="adcontrols" class="grid"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FRAMEWORK -->
+<section id="framework">
+  <h2>BUILD THE FRAMEWORK <small>the DZ engine: ours, top to bottom</small></h2>
+  <div class="in">
+    <p class="lede">No frameworks, no npm, no build step. Six ES modules a browser loads as they are. The folder you serve is the release.</p>
+    <div class="arch" id="arch"></div>
+
+    <h3>One frame</h3>
+    <div class="pipe">
+      <div><b>INPUT</b>keys, mouse, touch sticks and gamepad polled once</div>
+      <div><b>FIXED STEP</b>60 Hz accumulator, up to 5 catch-up steps, seeded RNG</div>
+      <div><b>SUBMIT</b>every thing is an instance: 16 floats, one array per mesh</div>
+      <div><b>DRAW</b>one instanced draw per mesh into a 270p framebuffer</div>
+      <div><b>PARTICLES</b>12,000 alpha + 12,000 additive point sprites</div>
+      <div><b>POST</b>nearest blit: punch, teal shadows, warm highs, vignette, scanlines</div>
+      <div><b>OVERLAY</b>2D canvas text and markers, DOM HUD</div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <h3>The .dzm format</h3>
+        <p>Our mesh file. Baked from Blender by <code>tools/bake_cast.py</code>, loaded with one <code>fetch</code> and two typed-array views. No parser, no glTF.</p>
+        <div class="bytes">
+          <div style="background:#ffcc33;flex:0 0 13%">DZM1<small>4 B magic</small></div>
+          <div style="background:#ff9a3d;flex:0 0 13%">n<small>u32 verts</small></div>
+          <div style="background:#ff7a1a;flex:0 0 13%">scale<small>f32</small></div>
+          <div style="background:#e0141e;color:#fff;flex:1 1 30%">pos<small>i16 × 3n, padded to 4</small></div>
+          <div style="background:#7a0008;color:#fff;flex:1 1 31%">rgba<small>u8 × 4n</small></div>
+        </div>
+        <p class="muted">Non-indexed triangles, flat-shaded from screen-space derivatives. The alpha byte is a material id: <b>255</b> plain, <b>200</b> facade (procedural lit windows, see-through over the player), <b>150</b> emissive, <b>100</b> skin-protect.</p>
+        <p id="dzmstats" class="muted"></p>
+      </div>
+      <div>
+        <h3>The horde brain</h3>
+        <ul class="why">
+          <li><b>Flow field.</b> A breadth-first fill over 128 × 128 cells of 2 m, rebuilt toward the player every 0.25 s. Every zombie reads one cell: hundreds of them path around buildings for the price of one search.</li>
+          <li><b>Line of sight.</b> Inside 14 m with a clear line, they stop following the field and come straight at you.</li>
+          <li><b>Spatial hash.</b> 2 m buckets as linked lists in two typed arrays, rebuilt every step. Bullets, blasts and crowd pushes only look at neighbours.</li>
+          <li><b>Director.</b> Spawn rate, hordes, bounties, mutation and bosses all key off the run clock.</li>
+        </ul>
+        <p><a class="btn" href="#prototyping">SEE THE FLOW FIELD LIVE ▶</a></p>
+      </div>
+    </div>
+
+    <h3>Why our own engine, not a Three.js scaffold</h3>
+    <div class="vs" id="vs"></div>
+    <ul class="why">
+      <li><b>The 270p look is the pipeline, not a filter.</b> We render the scene at 270 lines and blow it up with nearest sampling. A generic engine renders at full resolution first and then pays again to fake it.</li>
+      <li><b>Instancing is the default.</b> Riders, zombies, bats, drones and machines are all instances: a 380-zombie horde costs a handful of draw calls.</li>
+      <li><b>Shaders written for this game.</b> One zombie mesh is recoloured by height in the vertex shader (skin, torn shirt, trousers) for endless variety; windows light up procedurally; buildings dither away over the player.</li>
+      <li><b>Deterministic.</b> Fixed 60 Hz step and a seeded generator: the same seed builds the same city, so seeds can be shared and runs replayed.</li>
+      <li><b>Nothing to install.</b> This PC has no Node. No bundler, no package lock, no upgrade treadmill: push the folder to GitHub Pages and it plays.</li>
+    </ul>
+    <p class="muted">What we give up: a scene graph, glTF loaders, shadow maps, physically based materials. At 270p in a burning city at night, we need none of them.</p>
+  </div>
+</section>
+
+<!-- ============================================================ REFERENCE -->
+<section id="reference">
+  <h2>REFERENCE <small>the bar we are aiming at, and what we take from each</small></h2>
+  <div class="in">
+    <div class="video box">
+      <a class="play" href="https://www.youtube.com/watch?v=1mrvZyUBZHo" target="_blank" rel="noopener" aria-label="Open the reference video on YouTube">▶</a>
+      <div><b class="imp" style="font-size:20px">REFERENCE VIDEO</b><br>“How To 100% STREET TRASH 3 DEZOMBIFIER in GTA 6” · BeardGuysBen on YouTube<br><a href="https://www.youtube.com/watch?v=1mrvZyUBZHo" target="_blank" rel="noopener">youtube.com/watch?v=1mrvZyUBZHo</a></div>
+    </div>
+    <p id="refnote" class="muted" style="margin-top:12px"></p>
+    <div class="refs" id="refs"></div>
+    <h3>Inspirations, named</h3>
+    <ul class="why">
+      <li><b>50 Cent: Blood on the Sand.</b> Heat and combo multipliers, counter-kills, taunts, a hit list of named targets.</li>
+      <li><b>Survivor-style roguelites.</b> A level clock that deals three cards, evolutions from pairs, a run measured in minutes.</li>
+      <li><b>Perk machines and the mystery box</b> from wave-survival shooters: cash in the street turns into permanent power for the run.</li>
+      <li><b>Top-down crime games of the late 90s.</b> A high camera that leans toward your aim, a city grid you learn by heart.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================ STORYBOARD -->
+<section id="storyboard">
+  <h2>STORY BOARD <small>the run, panel by panel, in Dispatch's words</small></h2>
+  <div class="in">
+    <div class="box" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:14px">
+      <div style="flex:1 1 300px"><b class="imp" style="font-size:22px;color:#fff">THE STORY BIBLE</b><br><span class="muted" id="storynote">Lore, roster and Outerscope Records, written by the lore team.</span></div>
+      <a class="btn gold" id="storylink" href="story/index.html">OPEN THE STORY ▶</a>
+    </div>
+    <div class="board" id="board"></div>
+    <h3>The hit list</h3>
+    <p class="muted">A new bounty every 170 seconds (the first at 2:30). Each is a tougher version of a regular dead thing.</p>
+    <div class="wanted" id="wanted"></div>
+  </div>
+</section>
+
+<!-- ============================================================ PROTOTYPING -->
+<section id="prototyping">
+  <h2>PROTOTYPING <small>the city lab and the playtest log</small></h2>
+  <div class="in">
+    <h3>City lab</h3>
+    <p class="muted">This is the game's own world generator, running here. Type the seed a player typed and you get their exact city. Switch to the horde view and click anywhere: that is where every zombie in the city would walk.</p>
+    <div class="lab">
+      <div>
+        <div class="ctl">
+          <label for="seedin" class="imp" style="color:var(--gold)">SEED</label>
+          <input type="text" id="seedin" value="1337" autocomplete="off" spellcheck="false">
+          <button class="btn" id="seedgo">BUILD</button><button class="btn" id="seedrnd">RANDOM</button>
+          <span class="seg" role="group" aria-label="Map layer"><button id="ly-city" class="on">CITY</button><button id="ly-flow">HORDE</button></span>
+        </div>
+        <canvas id="city" width="768" height="768" aria-label="Generated city map"></canvas>
+        <p class="muted" id="cityhint">Gold: the Spire. Cyan: gears. White: the start. Blue: crew waiting. Red: relays. Gold squares: Lost &amp; Found.</p>
+      </div>
+      <div>
+        <div class="box"><h4>THIS CITY</h4><div class="kv" id="citykv"></div></div>
+        <div class="box" style="margin-top:10px"><h4>SEED SCAN</h4><p class="muted" style="margin:0">Walking route from the start through all six gears to the Spire, for 32 seeds. Short is a gentle city, long is a brutal one. Click a bar to load it.</p><div id="scan"></div><div class="axis"><span id="scanlo"></span><span id="scanhi"></span></div></div>
+      </div>
+    </div>
+
+    <h3>Playtest log</h3>
+    <p class="muted">Each run worth remembering goes in <code>studio/playtests.json</code>: date, build, who played, seed, rider, result, time, level, gears and one line of notes. Empty slots stay visible so the log never gets skipped.</p>
+    <div class="scroll"><table id="ptlog"><thead><tr><th>DATE</th><th>BUILD</th><th>TESTER</th><th>SEED</th><th>RIDER</th><th>RESULT</th><th class="n">TIME</th><th class="n">LV</th><th class="n">GEARS</th><th>NOTES</th><th class="n">FUN</th></tr></thead><tbody></tbody></table></div>
+    <h3>Test recipes</h3>
+    <div class="cols">
+      <div class="box"><h4>THE ENDGAME IN 2 MINUTES</h4>Open with <code>?admin&amp;mute=1</code>, start a run, press <b>All 6 gears</b>, walk to the Spire, hold E. Or press <b>Roof now</b>.</div>
+      <div class="box"><h4>BUILD CRAFTING</h4><b>+5 levels</b> a few times, then <b>Give card</b> to force an evolution recipe and watch the fifth card slot.</div>
+      <div class="box"><h4>STRESS</h4>Settings: 380 zombies. Admin: spawn rate 6, <b>Spawn horde</b> twice, read fps and tris in the panel.</div>
+      <div class="box"><h4>666 MODE</h4>Admin <b>Unlock 666</b>, then tick 666 Mode on the crew screen: ×2 HP, ×1.8 spawns, ×3 scrip.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ SPELLS -->
+<section id="spells">
+  <h2>SPELLS <small>every power in the game, straight from data.js</small></h2>
+  <div class="in">
+    <h3>Vampire spells</h3>
+    <div class="scroll"><table id="spelltab"><thead><tr><th>KEY</th><th>SPELL</th><th class="n">COOLDOWN</th><th class="n">BLOOD</th><th>WHAT IT DOES</th></tr></thead><tbody></tbody></table></div>
+
+    <h3>Perk cards</h3>
+    <p class="muted" id="cardsum"></p>
+    <div class="chips" id="chips"></div>
+    <div class="cards" id="cardgrid"></div>
+
+    <div class="cols" style="margin-top:20px">
+      <div>
+        <h3>Evolutions</h3>
+        <p class="muted">When you hold the recipe, an evolution is guaranteed a slot in your next hand.</p>
+        <div id="evos"></div>
+      </div>
+      <div>
+        <h3>Rarity odds</h3>
+        <p class="muted">Each slot rolls a rarity, then a card. Lucky Penny shifts the weights.</p>
+        <div class="odds" id="odds"></div>
+        <h3>Heat</h3>
+        <p class="muted">Kill streaks climb eight tiers. The tier multiplies cash and score.</p>
+        <div id="heat" style="display:flex;flex-wrap:wrap;gap:4px"></div>
+      </div>
+    </div>
+
+    <h3>Weapons</h3>
+    <div class="scroll"><table id="wtab"><thead><tr><th>WEAPON</th><th class="n">DMG</th><th class="n">RATE</th><th>DPS</th><th class="n">MAG</th><th class="n">RELOAD</th><th class="n">PIERCE</th><th>SPECIAL</th><th>WHERE</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="cols" style="margin-top:6px">
+      <div>
+        <h3>Perk machines</h3>
+        <div class="scroll"><table id="mtab"><thead><tr><th>MACHINE</th><th class="n">COST</th><th>EFFECT</th></tr></thead><tbody></tbody></table></div>
+      </div>
+      <div>
+        <h3>The dead</h3>
+        <div class="scroll"><table id="etab"><thead><tr><th>KIND</th><th class="n">HP</th><th class="n">SPEED</th><th class="n">DMG</th><th class="n">XP</th><th class="n">CASH</th><th>TRAITS</th></tr></thead><tbody></tbody></table></div>
+        <p class="muted">HP grows 12% a minute. After minute 6 regular dead move 12% faster. 666 Mode doubles HP.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ IS IT FUN -->
+<section id="fun">
+  <h2>IS IT FUN? <small>the only question that matters</small></h2>
+  <div class="in">
+    <div class="cols">
+      <div>
+        <h3>Scorecard</h3>
+        <p class="muted">Play one full run, then score it honestly. 1 is a no, 5 is a yes without thinking. It stays in this browser; copy it into the playtest log.</p>
+        <div class="score" id="score"></div>
+      </div>
+      <div>
+        <div class="box" id="verdict"><div class="imp" style="color:var(--gold);letter-spacing:3px">FUN SCORE</div><div class="big" id="vnum">--</div><div class="meter"><div id="vbar" style="width:0"></div></div><div id="vtext" class="imp" style="font-size:20px">SCORE A RUN</div></div>
+        <label for="funnotes" class="imp" style="display:block;margin:12px 0 4px;color:var(--gold)">THE ONE THING TO FIX</label>
+        <textarea id="funnotes" placeholder="What made you put the controller down?"></textarea>
+        <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="btn gold" id="funcopy">COPY SCORECARD</button><button class="btn" id="funreset">CLEAR</button><span id="funmsg" class="muted" style="align-self:center"></span></div>
+        <h3>Pacing, by the numbers</h3>
+        <p class="muted">XP needed for each level, 1 to 66 (<code>5 + 3.2 l + 0.085 l²</code>).</p>
+        <div class="bars" id="xpbars"></div><div class="axis"><span>LV 1</span><span id="xptotal"></span><span>LV 66</span></div>
+        <p class="muted" style="margin-top:14px">The checklist before anyone else plays it:</p>
+        <ul class="why" id="checklist"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ PUBLISH -->
+<section id="publish">
+  <h2>PUBLISH <small>from this folder to a link anyone can play</small></h2>
+  <div class="in">
+    <div class="steps">
+      <div class="step"><i>1 · BUILD</i><b>PACKAGE</b><p><code>python tools/package.py</code> copies only what ships into <code>dist/</code> and checks every link and import.</p></div>
+      <div class="step"><i>2 · CHECK</i><b>PLAY dist/</b><p><code>python tools/serve.py 8740 dist</code> then open localhost:8740. Same files the public gets.</p></div>
+      <div class="step"><i>3 · SIGN IN</i><b>GITHUB</b><p>The owner runs <code>gh auth login</code> once. Credentials are his to enter.</p></div>
+      <div class="step"><i>4 · SHIP</i><b>PAGES</b><p><code>tools/publish_github.ps1</code> builds, pushes <code>dist/</code> and turns on GitHub Pages.</p></div>
+    </div>
+    <div class="cols" style="margin-top:14px">
+      <div class="box"><h4>THIS BUILD</h4><div class="kv" id="buildkv"><span class="muted">Run the packager to stamp a build.</span></div></div>
+      <div class="box"><h4>WHAT SHIPS, WHAT STAYS</h4>Ships: the landing page, <code>game/</code>, <code>studio/</code> (models, museum, story) and the cover. Stays home: <code>art/</code> sources and references, <code>tools/</code>, captures, notes. Reference images are other people's work and are never published.</div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>A CRYSTAL FROG GAMES JOINT · DZ ENGINE · NO PLUGINS REQUIRED<br><a href="../index.html">HOME</a> · <a href="../game/index.html">PLAY</a> · <a href="models/index.html">MODELS</a> · <a href="museum/index.html">MUSEUM</a> · <a href="story/index.html">STORY</a><br><span style="letter-spacing:0">Outerscope Records is a made-up label. Any resemblance to a real one is a coincidence the vampires would deny.</span></footer>
+<script type="module" src="studio.js"></script>
+</body>
+</html>

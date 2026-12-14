@@ -1,0 +1,4588 @@
+{
+ "pieces": [
+  {
+   "id": "outerscope_plaza",
+   "name": "Outerscope Plaza",
+   "category": "landmark",
+   "district": "Downtown",
+   "desc": "The plaza in front of the Spire: two-tone granite bands, planters with burnt trees, the cracked gold record sculpture, tattered label flags, bollards, lamps and a dropped police line. Back edge (-X) meets the Spire lobby.",
+   "file": "world/outerscope_plaza.dzm",
+   "footprint": [
+    10.0,
+    42.0
+   ],
+   "height": 8.0,
+   "tris": 424,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -5.0,
+    0.0,
+    -21.0,
+    5.0,
+    8.0,
+    21.0
+   ],
+   "lightSpots": [
+    [
+     3.8,
+     5.4,
+     19.5,
+     1.0,
+     0.72,
+     0.42,
+     9
+    ],
+    [
+     3.8,
+     5.4,
+     -19.5,
+     1.0,
+     0.72,
+     0.42,
+     9
+    ]
+   ],
+   "collide": [
+    [
+     -0.2,
+     6.9,
+     2.0,
+     9.1,
+     2
+    ],
+    [
+     -0.2,
+     -9.1,
+     2.0,
+     -6.9,
+     2
+    ],
+    [
+     -0.4,
+     -15.2,
+     1.6,
+     -13.2,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "outerscope_spire",
+   "name": "The Outerscope Spire",
+   "category": "landmark",
+   "district": "Downtown",
+   "desc": "The hero tower: 96 m chamfered shaft in three setbacks with stone tusk fins, gold strip lights up the chamfers, a glowing gold crown and needle, the scope-ring mark, a blown-out burning corner, and the dead elevator lobby on the front.",
+   "file": "world/outerscope_spire.dzm",
+   "footprint": [
+    23.91,
+    22.6
+   ],
+   "height": 133.35,
+   "tris": 814,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -9.3,
+    0.0,
+    -11.3,
+    14.61,
+    133.35,
+    11.3
+   ],
+   "lightSpots": [
+    [
+     3.0,
+     40.82,
+     10.7,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ],
+    [
+     8.7,
+     44.14,
+     6.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ],
+    [
+     -1.5,
+     23.08,
+     -10.7,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ],
+    [
+     0.0,
+     100.0,
+     -0.0,
+     1.0,
+     0.78,
+     0.35,
+     32
+    ],
+    [
+     13.5,
+     3.0,
+     -0.0,
+     1.0,
+     0.8,
+     0.45,
+     10
+    ],
+    [
+     0.0,
+     133.5,
+     -0.0,
+     1.0,
+     0.1,
+     0.08,
+     6
+    ]
+   ],
+   "collide": [
+    [
+     -9.0,
+     -11.0,
+     9.0,
+     11.0,
+     1
+    ],
+    [
+     9.0,
+     -5.2,
+     12.9,
+     5.2,
+     1
+    ]
+   ],
+   "elevator": [
+    12.9,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "outerscope_annex",
+   "name": "Outerscope Studio Annex",
+   "category": "landmark",
+   "district": "Midtown",
+   "desc": "The label's recording annex: black glass over a concrete plinth, a giant gold scope ring on the front, ON AIR light, loading dock with roll doors, satellite dishes and a broadcast mast. Front door burned, sound baffles on the roof.",
+   "file": "world/outerscope_annex.dzm",
+   "footprint": [
+    23.76,
+    30.44
+   ],
+   "height": 22.18,
+   "tris": 370,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -10.76,
+    0.0,
+    -16.4,
+    13.0,
+    22.18,
+    14.04
+   ],
+   "lightSpots": [
+    [
+     11.5,
+     1.2,
+     -2.0,
+     1.0,
+     0.45,
+     0.12,
+     9
+    ],
+    [
+     11.0,
+     2.8,
+     -7.2,
+     1.0,
+     0.12,
+     0.1,
+     6
+    ],
+    [
+     0.0,
+     13.2,
+     -0.0,
+     1.0,
+     0.7,
+     0.3,
+     8
+    ]
+   ],
+   "collide": [
+    [
+     -10.0,
+     -14.0,
+     10.0,
+     14.0,
+     1
+    ],
+    [
+     -6.0,
+     -16.4,
+     4.0,
+     -14.0,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "bankhead_car_wash",
+   "name": "Bankhead self-serve car wash",
+   "category": "building",
+   "district": "Bankhead",
+   "desc": "Four open bays under one blue roof with a white fascia, equipment room, vacuum arches, a pole sign; the bays are the best cover on the block.",
+   "file": "world/bankhead_car_wash.dzm",
+   "footprint": [
+    10.82,
+    23.7
+   ],
+   "height": 7.8,
+   "tris": 256,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -4.02,
+    0.0,
+    -13.2,
+    6.8,
+    7.8,
+    10.5
+   ],
+   "lightSpots": [
+    [
+     6.5,
+     6.9,
+     -11.5,
+     0.35,
+     0.6,
+     1.0,
+     9
+    ],
+    [
+     0.0,
+     3.5,
+     4.0,
+     0.85,
+     0.9,
+     1.0,
+     8
+    ]
+   ],
+   "collide": [
+    [
+     -3.5,
+     9.85,
+     3.5,
+     10.15,
+     1
+    ],
+    [
+     -3.5,
+     5.85,
+     3.5,
+     6.15,
+     1
+    ],
+    [
+     -3.5,
+     1.85,
+     3.5,
+     2.15,
+     1
+    ],
+    [
+     -3.5,
+     -2.15,
+     3.5,
+     -1.85,
+     1
+    ],
+    [
+     -3.5,
+     -6.15,
+     3.5,
+     -5.85,
+     1
+    ],
+    [
+     -3.5,
+     -10.0,
+     3.5,
+     -6.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "bankhead_gas_station",
+   "name": "Bankhead gas station",
+   "category": "building",
+   "district": "Bankhead",
+   "desc": "Canopy on four columns with a red-striped fascia and glowing light panels, two pump islands (one pump on fire), the barred convenience store behind, ice box, air pump and the price pylon.",
+   "file": "world/bankhead_gas_station.dzm",
+   "footprint": [
+    25.78,
+    18.42
+   ],
+   "height": 8.2,
+   "tris": 408,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -13.0,
+    0.0,
+    -9.4,
+    12.78,
+    8.2,
+    9.02
+   ],
+   "lightSpots": [
+    [
+     4.0,
+     4.6,
+     4.0,
+     0.9,
+     0.92,
+     1.0,
+     10
+    ],
+    [
+     4.0,
+     4.6,
+     -4.0,
+     0.9,
+     0.92,
+     1.0,
+     10
+    ],
+    [
+     5.6,
+     3.2,
+     -4.5,
+     1.0,
+     0.42,
+     0.1,
+     14
+    ],
+    [
+     -3.0,
+     2.0,
+     -0.0,
+     0.9,
+     0.95,
+     1.0,
+     8
+    ],
+    [
+     12.5,
+     6.5,
+     -8.0,
+     1.0,
+     0.2,
+     0.15,
+     7
+    ]
+   ],
+   "collide": [
+    [
+     -13.0,
+     -7.0,
+     -4.0,
+     7.0,
+     1
+    ],
+    [
+     1.0,
+     3.9,
+     7.0,
+     5.1,
+     2
+    ],
+    [
+     1.0,
+     -5.1,
+     7.0,
+     -3.9,
+     2
+    ],
+    [
+     -0.25,
+     4.75,
+     0.25,
+     5.25,
+     1
+    ],
+    [
+     -0.25,
+     -5.25,
+     0.25,
+     -4.75,
+     1
+    ],
+    [
+     7.75,
+     4.75,
+     8.25,
+     5.25,
+     1
+    ],
+    [
+     7.75,
+     -5.25,
+     8.25,
+     -4.75,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "bankhead_strip_club",
+   "name": "Bankhead strip club",
+   "category": "building",
+   "district": "Bankhead",
+   "desc": "Windowless purple-black club box with a neon-trimmed entrance canopy, velvet-rope posts, a glowing pole sign, roof units and a tagged side wall. The neon still runs off a generator.",
+   "file": "world/bankhead_strip_club.dzm",
+   "footprint": [
+    20.39,
+    24.24
+   ],
+   "height": 8.6,
+   "tris": 262,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -8.04,
+    0.0,
+    -14.2,
+    12.35,
+    8.6,
+    10.04
+   ],
+   "lightSpots": [
+    [
+     10.0,
+     2.4,
+     -0.0,
+     0.95,
+     0.25,
+     0.8,
+     9
+    ],
+    [
+     12.0,
+     7.4,
+     -12.0,
+     1.0,
+     0.25,
+     0.75,
+     12
+    ]
+   ],
+   "collide": [
+    [
+     -8.0,
+     -10.0,
+     8.0,
+     10.0,
+     1
+    ],
+    [
+     11.7,
+     -12.7,
+     12.3,
+     -11.3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "buckhead_mansion",
+   "name": "Buckhead Georgian mansion",
+   "category": "building",
+   "district": "Buckhead",
+   "desc": "Red-brick Georgian mansion: two-storey centre block with a white columned portico and pediment, two hip-roofed wings, four chimneys, boxwood hedges, a circular drive with a dry fountain. Looted, one wing burning.",
+   "file": "world/buckhead_mansion.dzm",
+   "footprint": [
+    27.28,
+    35.4
+   ],
+   "height": 13.2,
+   "tris": 564,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -6.5,
+    0.0,
+    -17.7,
+    20.78,
+    13.2,
+    17.7
+   ],
+   "lightSpots": [
+    [
+     5.7,
+     2.3,
+     12.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ],
+    [
+     0.0,
+     2.3,
+     17.2,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -6.0,
+     -16.0,
+     6.0,
+     16.0,
+     1
+    ],
+    [
+     6.0,
+     -4.3,
+     9.6,
+     4.3,
+     1
+    ],
+    [
+     12.7,
+     -1.8,
+     16.3,
+     1.8,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "buford_strip_mall",
+   "name": "Buford Hwy strip mall",
+   "category": "building",
+   "district": "Buford Hwy",
+   "desc": "Five-unit strip mall: covered walkway on posts, a shingled mansard fascia, a different neon sign band over every shop (pho, tacos, phone repair, botanica, bakery), roll gates, roof units.",
+   "file": "world/buford_strip_mall.dzm",
+   "footprint": [
+    14.79,
+    44.6
+   ],
+   "height": 5.7,
+   "tris": 364,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -6.04,
+    0.0,
+    -22.3,
+    8.75,
+    5.7,
+    22.3
+   ],
+   "lightSpots": [
+    [
+     9.1,
+     4.3,
+     17.6,
+     1.0,
+     0.173,
+     0.157,
+     7
+    ],
+    [
+     9.1,
+     4.3,
+     8.8,
+     0.353,
+     1.0,
+     0.431,
+     7
+    ],
+    [
+     9.1,
+     4.3,
+     -8.8,
+     0.667,
+     0.275,
+     1.0,
+     7
+    ],
+    [
+     9.1,
+     4.3,
+     -17.6,
+     1.0,
+     0.667,
+     0.157,
+     7
+    ]
+   ],
+   "collide": [
+    [
+     -6.0,
+     -22.0,
+     6.0,
+     22.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "cabbagetown_mill_loft",
+   "name": "Cabbagetown mill lofts",
+   "category": "building",
+   "district": "Cabbagetown",
+   "desc": "Four-storey brick cotton mill turned lofts: long gabled roof with a clerestory monitor, a six-storey stair tower with a pyramid cap and flagpole, the 42 m round smokestack, loading door, kudzu climbing the stack.",
+   "file": "world/cabbagetown_mill_loft.dzm",
+   "footprint": [
+    25.75,
+    39.03
+   ],
+   "height": 43.02,
+   "tris": 276,
+   "solid": true,
+   "tintable": true,
+   "bounds": [
+    -13.4,
+    0.0,
+    -19.3,
+    12.35,
+    43.02,
+    19.73
+   ],
+   "lightSpots": [
+    [
+     -11.2,
+     44.0,
+     -15.0,
+     1.0,
+     0.4,
+     0.1,
+     6
+    ],
+    [
+     -9.2,
+     9.22,
+     -6.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -8.0,
+     -19.0,
+     8.0,
+     19.0,
+     1
+    ],
+    [
+     8.0,
+     -2.5,
+     12.0,
+     2.5,
+     1
+    ],
+    [
+     -13.4,
+     -17.2,
+     -9.0,
+     -12.8,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "burned_precinct",
+   "name": "Burned-out police precinct",
+   "category": "building",
+   "district": "Citywide",
+   "desc": "Two-storey concrete-and-brick precinct after the riot: a collapsed back corner still burning, soot over every window, blue lamps at the door, sandbag wall, open sally-port, radio mast and a tattered flag.",
+   "file": "world/burned_precinct.dzm",
+   "footprint": [
+    22.1,
+    26.1
+   ],
+   "height": 18.58,
+   "tris": 524,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -9.05,
+    -0.09,
+    -13.05,
+    13.05,
+    18.58,
+    13.05
+   ],
+   "lightSpots": [
+    [
+     -6.5,
+     2.1,
+     10.0,
+     1.0,
+     0.42,
+     0.1,
+     14
+    ],
+    [
+     10.2,
+     5.42,
+     -9.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ],
+    [
+     -4.0,
+     2.02,
+     -14.2,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ],
+    [
+     11.3,
+     2.6,
+     2.5,
+     0.25,
+     0.4,
+     1.0,
+     8
+    ]
+   ],
+   "collide": [
+    [
+     -2.0,
+     -13.0,
+     9.0,
+     13.0,
+     1
+    ],
+    [
+     -9.0,
+     -13.0,
+     -2.0,
+     4.0,
+     1
+    ],
+    [
+     -9.0,
+     4.0,
+     -2.0,
+     13.0,
+     2
+    ],
+    [
+     12.3,
+     3.3,
+     12.9,
+     6.5,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "church_baptist",
+   "name": "Brick Baptist church",
+   "category": "building",
+   "district": "Citywide",
+   "desc": "Red-brick church: steep gabled nave with glowing stained-glass lancets, a front tower with an open white belfry and a white steeple and cross, a half-octagon apse, front steps and a marquee board.",
+   "file": "world/church_baptist.dzm",
+   "footprint": [
+    33.56,
+    13.06
+   ],
+   "height": 28.6,
+   "tris": 286,
+   "solid": true,
+   "tintable": true,
+   "bounds": [
+    -15.6,
+    0.0,
+    -6.66,
+    17.96,
+    28.6,
+    6.4
+   ],
+   "lightSpots": [
+    [
+     0.0,
+     4.0,
+     -7.5,
+     0.7,
+     0.4,
+     0.9,
+     8
+    ],
+    [
+     0.0,
+     4.0,
+     7.5,
+     1.0,
+     0.5,
+     0.3,
+     8
+    ]
+   ],
+   "collide": [
+    [
+     -15.6,
+     -6.0,
+     9.0,
+     6.0,
+     1
+    ],
+    [
+     9.0,
+     -2.3,
+     13.6,
+     2.3,
+     1
+    ],
+    [
+     17.6,
+     -6.4,
+     17.9,
+     -3.0,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "fastfood_chicken",
+   "name": "Fried chicken joint",
+   "category": "building",
+   "district": "Citywide",
+   "desc": "One-storey chicken-and-waffles joint: red mansard band, big front glass, drive-thru window with its own canopy, menu board, a nine-metre pole sign topped by a giant drumstick. Original brand, not a real chain.",
+   "file": "world/fastfood_chicken.dzm",
+   "footprint": [
+    19.43,
+    22.1
+   ],
+   "height": 12.22,
+   "tris": 274,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -7.0,
+    0.0,
+    -11.6,
+    12.43,
+    12.22,
+    10.5
+   ],
+   "lightSpots": [
+    [
+     -4.8,
+     1.5,
+     -9.8,
+     1.0,
+     0.7,
+     0.3,
+     6
+    ],
+    [
+     9.5,
+     8.0,
+     8.5,
+     1.0,
+     0.3,
+     0.15,
+     10
+    ],
+    [
+     7.5,
+     2.5,
+     -0.0,
+     1.0,
+     0.85,
+     0.6,
+     8
+    ]
+   ],
+   "collide": [
+    [
+     -6.0,
+     -6.0,
+     6.0,
+     6.0,
+     1
+    ],
+    [
+     9.25,
+     8.25,
+     9.75,
+     8.75,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "marta_station",
+   "name": "MARTA rail station",
+   "category": "building",
+   "district": "Citywide",
+   "desc": "Elevated island-platform rail station: two track beds and a platform on a concrete deck over columns, a barrel-vault canopy with an orange-blue-gold fascia band and light strips, the street-level station house with a stair up.",
+   "file": "world/marta_station.dzm",
+   "footprint": [
+    24.06,
+    40.0
+   ],
+   "height": 11.6,
+   "tris": 462,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -8.5,
+    0.0,
+    -20.0,
+    15.56,
+    11.6,
+    20.0
+   ],
+   "lightSpots": [
+    [
+     0.0,
+     10.0,
+     8.0,
+     0.85,
+     0.9,
+     1.0,
+     12
+    ],
+    [
+     0.0,
+     10.0,
+     -8.0,
+     0.85,
+     0.9,
+     1.0,
+     12
+    ],
+    [
+     17.0,
+     2.5,
+     -0.0,
+     0.85,
+     0.9,
+     1.0,
+     9
+    ]
+   ],
+   "collide": [
+    [
+     -6.0,
+     14.5,
+     -5.0,
+     15.5,
+     1
+    ],
+    [
+     -6.0,
+     4.5,
+     -5.0,
+     5.5,
+     1
+    ],
+    [
+     -6.0,
+     -5.5,
+     -5.0,
+     -4.5,
+     1
+    ],
+    [
+     -6.0,
+     -15.5,
+     -5.0,
+     -14.5,
+     1
+    ],
+    [
+     5.0,
+     14.5,
+     6.0,
+     15.5,
+     1
+    ],
+    [
+     5.0,
+     4.5,
+     6.0,
+     5.5,
+     1
+    ],
+    [
+     5.0,
+     -5.5,
+     6.0,
+     -4.5,
+     1
+    ],
+    [
+     5.0,
+     -15.5,
+     6.0,
+     -14.5,
+     1
+    ],
+    [
+     8.5,
+     -6.0,
+     15.5,
+     6.0,
+     1
+    ]
+   ],
+   "platform_height": 7.0
+  },
+  {
+   "id": "ruin_shell",
+   "name": "Gutted brick shell",
+   "category": "building",
+   "district": "Citywide",
+   "desc": "A three-storey brick building gutted to its walls: jagged broken tops, a sagging second floor, rubble heaps and a fire still going inside, kudzu pouring over one side.",
+   "file": "world/ruin_shell.dzm",
+   "footprint": [
+    14.02,
+    20.03
+   ],
+   "height": 10.2,
+   "tris": 367,
+   "solid": true,
+   "tintable": true,
+   "bounds": [
+    -7.0,
+    -0.19,
+    -11.03,
+    7.02,
+    10.2,
+    9.0
+   ],
+   "lightSpots": [
+    [
+     2.5,
+     1.9,
+     -3.5,
+     1.0,
+     0.42,
+     0.1,
+     13
+    ]
+   ],
+   "collide": [
+    [
+     -7.0,
+     8.6,
+     7.0,
+     9.0,
+     1
+    ],
+    [
+     -7.0,
+     -9.0,
+     7.0,
+     -8.6,
+     1
+    ],
+    [
+     -7.0,
+     -9.0,
+     -6.6,
+     9.0,
+     1
+    ],
+    [
+     6.6,
+     1.6,
+     7.0,
+     9.0,
+     1
+    ],
+    [
+     6.6,
+     -9.0,
+     7.0,
+     -1.6,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "peachtree_rotunda_hotel",
+   "name": "Peachtree rotunda hotel",
+   "category": "building",
+   "district": "Downtown",
+   "desc": "A 74 m cylindrical glass hotel on a square podium, a revolving-restaurant ring that overhangs the shaft, a glass elevator strip up one side, half the restaurant still lit.",
+   "file": "world/peachtree_rotunda_hotel.dzm",
+   "footprint": [
+    33.3,
+    28.6
+   ],
+   "height": 85.68,
+   "tris": 432,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -14.3,
+    0.0,
+    -14.3,
+    19.0,
+    85.68,
+    14.3
+   ],
+   "lightSpots": [
+    [
+     11.5,
+     32.0,
+     -0.0,
+     1.0,
+     0.8,
+     0.5,
+     8
+    ],
+    [
+     11.5,
+     72.5,
+     -0.0,
+     1.0,
+     0.65,
+     0.35,
+     18
+    ],
+    [
+     8.83,
+     49.08,
+     -5.9,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -14.0,
+     -14.0,
+     14.0,
+     14.0,
+     1
+    ],
+    [
+     17.9,
+     4.8,
+     19.1,
+     6.0,
+     2
+    ],
+    [
+     17.9,
+     -6.0,
+     19.1,
+     -4.8,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "peachtree_tower_slant",
+   "name": "Peachtree slant-top tower",
+   "category": "building",
+   "district": "Downtown",
+   "desc": "64 m blue-glass office tower on a stone podium, a sloped glass crown, corner fins, a helipad H on the crown deck, a burning floor band halfway up.",
+   "file": "world/peachtree_tower_slant.dzm",
+   "footprint": [
+    25.0,
+    22.0
+   ],
+   "height": 82.18,
+   "tris": 180,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -11.0,
+    0.0,
+    -11.0,
+    14.0,
+    82.18,
+    11.0
+   ],
+   "lightSpots": [
+    [
+     11.2,
+     32.2,
+     -3.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ],
+    [
+     -4.0,
+     32.2,
+     -11.2,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -11.0,
+     -11.0,
+     11.0,
+     11.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "peachtree_tower_stepped",
+   "name": "Peachtree stepped tower",
+   "category": "building",
+   "district": "Downtown",
+   "desc": "1980s stone wedding-cake tower: three setbacks, copper-green pyramid cap, flagpole. The top tier is half burnt out with a jagged broken crown and fire inside.",
+   "file": "world/peachtree_tower_stepped.dzm",
+   "footprint": [
+    18.8,
+    24.6
+   ],
+   "height": 66.0,
+   "tris": 470,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -9.4,
+    0.0,
+    -12.3,
+    9.4,
+    66.0,
+    12.3
+   ],
+   "lightSpots": [
+    [
+     -2.0,
+     48.4,
+     -2.4,
+     1.0,
+     0.42,
+     0.1,
+     14
+    ],
+    [
+     8.2,
+     39.58,
+     4.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -9.0,
+     -12.0,
+     9.0,
+     12.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "midtown_brick_midrise",
+   "name": "Midtown brick mid-rise",
+   "category": "building",
+   "district": "Midtown",
+   "desc": "Eight-storey brick apartment block: stone cornice and base, stacked steel balconies on the front, storefronts with awnings, water tower and stair house on the roof, kudzu climbing the side, one unit burning.",
+   "file": "world/midtown_brick_midrise.dzm",
+   "footprint": [
+    19.8,
+    24.96
+   ],
+   "height": 34.66,
+   "tris": 566,
+   "solid": true,
+   "tintable": true,
+   "bounds": [
+    -9.4,
+    0.0,
+    -12.56,
+    10.4,
+    34.66,
+    12.4
+   ],
+   "lightSpots": [
+    [
+     10.2,
+     18.32,
+     6.5,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -9.0,
+     -12.0,
+     9.0,
+     12.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "midtown_parking_deck",
+   "name": "Midtown parking deck",
+   "category": "building",
+   "district": "Midtown",
+   "desc": "Four-level open concrete parking deck: spandrel bands over dark voids, two stair towers, painted stalls and three abandoned cars on the roof level, light poles.",
+   "file": "world/midtown_parking_deck.dzm",
+   "footprint": [
+    25.2,
+    33.2
+   ],
+   "height": 18.65,
+   "tris": 342,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -12.6,
+    0.0,
+    -16.6,
+    12.6,
+    18.65,
+    16.6
+   ],
+   "lightSpots": [
+    [
+     0.0,
+     18.2,
+     8.0,
+     1.0,
+     0.75,
+     0.45,
+     12
+    ]
+   ],
+   "collide": [
+    [
+     -12.0,
+     -16.0,
+     12.0,
+     16.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "midtown_podium_apts",
+   "name": "Midtown podium apartments",
+   "category": "building",
+   "district": "Midtown",
+   "desc": "Six-storey L-shaped apartments over a parking podium: colour-blocked panels, a drained rooftop pool on the podium deck, garage mouths at street level, burnt-out corner unit.",
+   "file": "world/midtown_podium_apts.dzm",
+   "footprint": [
+    24.05,
+    26.0
+   ],
+   "height": 24.8,
+   "tris": 265,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -12.0,
+    0.0,
+    -13.0,
+    12.05,
+    24.8,
+    13.0
+   ],
+   "lightSpots": [
+    [
+     13.2,
+     15.68,
+     -6.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -12.0,
+     -13.0,
+     12.0,
+     13.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "westend_brick_row",
+   "name": "West End brick commercial row",
+   "category": "building",
+   "district": "West End",
+   "desc": "Two-storey Victorian commercial row: three storefronts with striped awnings, brick pilasters, a corbelled stone cornice with a raised centre pediment, a faded ghost sign on the side, roof skylights.",
+   "file": "world/westend_brick_row.dzm",
+   "footprint": [
+    16.11,
+    24.8
+   ],
+   "height": 10.4,
+   "tris": 272,
+   "solid": true,
+   "tintable": true,
+   "bounds": [
+    -7.61,
+    0.0,
+    -12.4,
+    8.5,
+    10.4,
+    12.4
+   ],
+   "lightSpots": [
+    [
+     8.2,
+     5.86,
+     -8.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -7.0,
+     -12.0,
+     7.0,
+     12.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "westend_victorian",
+   "name": "West End Queen Anne house",
+   "category": "building",
+   "district": "West End",
+   "desc": "Two-storey Victorian with a corner turret and witch-hat roof, a wraparound porch on turned posts, steep hip roof with a front gable, chimneys, faded paint and kudzu on the porch.",
+   "file": "world/westend_victorian.dzm",
+   "footprint": [
+    13.5,
+    12.17
+   ],
+   "height": 13.6,
+   "tris": 405,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -5.9,
+    0.0,
+    -6.9,
+    7.6,
+    13.6,
+    5.27
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -5.5,
+     -4.5,
+     4.5,
+     4.5,
+     1
+    ],
+    [
+     2.8,
+     -6.2,
+     6.2,
+     -2.8,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "westend_warehouse",
+   "name": "West End sawtooth warehouse",
+   "category": "building",
+   "district": "West End",
+   "desc": "Three-storey brick warehouse with a sawtooth roof of north lights, a loading dock and roll doors on the side, a painted ghost ad, broken glass and one bay on fire.",
+   "file": "world/westend_warehouse.dzm",
+   "footprint": [
+    22.15,
+    34.14
+   ],
+   "height": 13.2,
+   "tris": 180,
+   "solid": true,
+   "tintable": true,
+   "bounds": [
+    -11.05,
+    0.0,
+    -18.5,
+    11.1,
+    13.2,
+    15.64
+   ],
+   "lightSpots": [
+    [
+     -12.2,
+     5.6,
+     -6.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ],
+    [
+     4.0,
+     2.4,
+     16.2,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -11.0,
+     -15.0,
+     11.0,
+     15.0,
+     1
+    ],
+    [
+     -8.0,
+     -18.0,
+     8.0,
+     -15.0,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "zone6_corner_store",
+   "name": "Zone 6 corner store",
+   "category": "building",
+   "district": "Zone 6",
+   "desc": "One-storey painted-brick corner store with a stepped false front: shop glass on two streets with half-down roll gates, a hand-painted sign band, neon OPEN, ice chest, payphone, mural and roof units.",
+   "file": "world/zone6_corner_store.dzm",
+   "footprint": [
+    13.04,
+    11.15
+   ],
+   "height": 6.4,
+   "tris": 244,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -6.03,
+    0.0,
+    -5.05,
+    7.01,
+    6.4,
+    6.1
+   ],
+   "lightSpots": [
+    [
+     7.0,
+     2.4,
+     2.8,
+     1.0,
+     0.3,
+     0.7,
+     6
+    ]
+   ],
+   "collide": [
+    [
+     -6.0,
+     -5.0,
+     6.0,
+     5.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "zone6_garden_apartments",
+   "name": "Zone 6 garden apartments",
+   "category": "building",
+   "district": "Zone 6",
+   "desc": "Two-storey 1960s brick garden apartments: open concrete walkway and iron rail along the upper floor, two exterior stairs, a row of doors, hip roof, AC units, one burnt unit.",
+   "file": "world/zone6_garden_apartments.dzm",
+   "footprint": [
+    13.1,
+    34.03
+   ],
+   "height": 8.6,
+   "tris": 338,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -6.0,
+    -0.05,
+    -17.01,
+    7.1,
+    8.6,
+    17.01
+   ],
+   "lightSpots": [
+    [
+     6.7,
+     4.54,
+     -5.0,
+     1.0,
+     0.45,
+     0.12,
+     9.0
+    ]
+   ],
+   "collide": [
+    [
+     -5.5,
+     -14.0,
+     7.1,
+     14.0,
+     1
+    ],
+    [
+     5.7,
+     -17.0,
+     6.9,
+     -14.0,
+     2
+    ],
+    [
+     5.7,
+     14.0,
+     6.9,
+     17.0,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "zone6_shotgun_burned",
+   "name": "Zone 6 shotgun house (burned)",
+   "category": "building",
+   "district": "Zone 6",
+   "desc": "The same house after the fire: back half of the roof gone to charred rafters, still burning inside, sagging porch, soot-black windows, kudzu already moving in.",
+   "file": "world/zone6_shotgun_burned.dzm",
+   "footprint": [
+    16.8,
+    5.9
+   ],
+   "height": 6.2,
+   "tris": 347,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -8.9,
+    0.0,
+    -2.85,
+    7.9,
+    6.2,
+    3.05
+   ],
+   "lightSpots": [
+    [
+     -2.9,
+     1.9,
+     0.6,
+     1.0,
+     0.42,
+     0.1,
+     10
+    ]
+   ],
+   "collide": [
+    [
+     -8.9,
+     -2.5,
+     7.0,
+     2.5,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "zone6_shotgun_house",
+   "name": "Zone 6 shotgun house (yellow)",
+   "category": "building",
+   "district": "Zone 6",
+   "desc": "Narrow clapboard shotgun house on brick piers: front gable, tin porch roof on three posts, concrete steps, boarded windows, window AC, dish, rear lean-to.",
+   "file": "world/zone6_shotgun_house.dzm",
+   "footprint": [
+    16.8,
+    5.8
+   ],
+   "height": 6.8,
+   "tris": 244,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -8.9,
+    0.0,
+    -2.85,
+    7.9,
+    6.8,
+    2.95
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -8.9,
+     -2.5,
+     7.0,
+     2.5,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "zone6_shotgun_house_blue",
+   "name": "Zone 6 shotgun house (blue)",
+   "category": "building",
+   "district": "Zone 6",
+   "desc": "Narrow clapboard shotgun house on brick piers: front gable, tin porch roof on three posts, concrete steps, boarded windows, window AC, dish, rear lean-to.",
+   "file": "world/zone6_shotgun_house_blue.dzm",
+   "footprint": [
+    16.8,
+    5.8
+   ],
+   "height": 6.8,
+   "tris": 244,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -8.9,
+    0.0,
+    -2.85,
+    7.9,
+    6.8,
+    2.95
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -8.9,
+     -2.5,
+     7.0,
+     2.5,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "zone6_shotgun_house_white",
+   "name": "Zone 6 shotgun house (white)",
+   "category": "building",
+   "district": "Zone 6",
+   "desc": "Narrow clapboard shotgun house on brick piers: front gable, tin porch roof on three posts, concrete steps, boarded windows, window AC, dish, rear lean-to.",
+   "file": "world/zone6_shotgun_house_white.dzm",
+   "footprint": [
+    16.8,
+    5.8
+   ],
+   "height": 6.8,
+   "tris": 244,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -8.9,
+    0.0,
+    -2.85,
+    7.9,
+    6.8,
+    2.95
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -8.9,
+     -2.5,
+     7.0,
+     2.5,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "alley",
+   "name": "Alley",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "4 x 12 m back alley: cracked concrete, a V drain channel, a grate, a puddle, grime and litter.",
+   "file": "world/alley.dzm",
+   "footprint": [
+    12.0,
+    4.0
+   ],
+   "height": 0.03,
+   "tris": 31,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -6.0,
+    0.01,
+    -2.0,
+    6.0,
+    0.03,
+    2.0
+   ],
+   "lightSpots": [],
+   "collide": []
+  },
+  {
+   "id": "marta_rail",
+   "name": "MARTA rail, at grade",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "24 m at-grade track: ballast bed, ties, running rails, third rail with its yellow cover board, a cable trough. Tiles along X.",
+   "file": "world/marta_rail.dzm",
+   "footprint": [
+    24.0,
+    5.9
+   ],
+   "height": 1.9,
+   "tris": 98,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -12.0,
+    0.0,
+    -2.4,
+    12.0,
+    1.9,
+    3.5
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -12.0,
+     -2.4,
+     12.0,
+     2.4,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "marta_rail_elevated",
+   "name": "MARTA rail, elevated",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "24 m elevated guideway: concrete U-trough with parapets on a T-pier, track inside, a signal head. Rail top about 6.9 m; tiles along X.",
+   "file": "world/marta_rail_elevated.dzm",
+   "footprint": [
+    24.0,
+    5.2
+   ],
+   "height": 10.9,
+   "tris": 128,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -12.0,
+    0.0,
+    -2.6,
+    12.0,
+    10.9,
+    2.6
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -1.0,
+     -1.4,
+     1.0,
+     1.4,
+     1
+    ]
+   ],
+   "deck_height": 6.5
+  },
+  {
+   "id": "road_crosswalk",
+   "name": "Road, crosswalk",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "12 m road tile with a continental crosswalk across all four lanes and stop bars on both approaches.",
+   "file": "world/road_crosswalk.dzm",
+   "footprint": [
+    12.0,
+    12.0
+   ],
+   "height": 0.03,
+   "tris": 86,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -6.0,
+    0.01,
+    -6.0,
+    6.0,
+    0.03,
+    6.0
+   ],
+   "lightSpots": [],
+   "collide": []
+  },
+  {
+   "id": "road_intersection",
+   "name": "Road, intersection",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "12 m four-way junction box: no paint but skid marks, storm grates at the corners, a manhole and a scorch mark.",
+   "file": "world/road_intersection.dzm",
+   "footprint": [
+    12.0,
+    12.0
+   ],
+   "height": 0.03,
+   "tris": 101,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -6.0,
+    0.01,
+    -6.0,
+    6.0,
+    0.03,
+    6.0
+   ],
+   "lightSpots": [],
+   "collide": []
+  },
+  {
+   "id": "road_straight",
+   "name": "Road, straight",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "12 m four-lane road tile: double yellow centre, dashed lanes, a manhole, patched asphalt, a pothole and cracks. Traffic runs along X.",
+   "file": "world/road_straight.dzm",
+   "footprint": [
+    12.0,
+    12.0
+   ],
+   "height": 0.03,
+   "tris": 100,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -6.0,
+    0.01,
+    -6.0,
+    6.0,
+    0.03,
+    6.0
+   ],
+   "lightSpots": [],
+   "collide": []
+  },
+  {
+   "id": "road_t",
+   "name": "Road, T junction",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "12 m T junction: the through road runs along X with its curb-side edge line on +Y; the branch enters from -Y with a stop bar.",
+   "file": "world/road_t.dzm",
+   "footprint": [
+    12.0,
+    12.0
+   ],
+   "height": 0.03,
+   "tris": 74,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -6.0,
+    0.01,
+    -6.0,
+    6.0,
+    0.03,
+    6.0
+   ],
+   "lightSpots": [],
+   "collide": []
+  },
+  {
+   "id": "sidewalk_corner",
+   "name": "Sidewalk corner",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "3.2 x 3.2 m corner with a rounded 1.6 m curb return, yellow tactile ramp pad; the roads lie on -X and -Y.",
+   "file": "world/sidewalk_corner.dzm",
+   "footprint": [
+    3.2,
+    3.2
+   ],
+   "height": 0.15,
+   "tris": 22,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -1.6,
+    0.0,
+    -1.6,
+    1.6,
+    0.15,
+    1.6
+   ],
+   "lightSpots": [],
+   "collide": []
+  },
+  {
+   "id": "sidewalk_curb",
+   "name": "Sidewalk with curb",
+   "category": "street",
+   "district": "Citywide",
+   "desc": "12 x 3.2 m sidewalk, 15 cm curb on the road side (-Y), expansion joints, a tree pit, a storm inlet in the curb and a utility cover.",
+   "file": "world/sidewalk_curb.dzm",
+   "footprint": [
+    12.0,
+    3.2
+   ],
+   "height": 0.19,
+   "tris": 44,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -6.0,
+    0.0,
+    -1.6,
+    6.0,
+    0.19,
+    1.6
+   ],
+   "lightSpots": [],
+   "collide": []
+  },
+  {
+   "id": "connector_broken",
+   "name": "Connector span, broken end",
+   "category": "street",
+   "district": "Downtown",
+   "desc": "A Connector span that snapped: the deck ends in a jagged edge with a curtain of rebar, the broken slab hangs down to the street onto rubble, one parapet torn away. A ramp up onto the highway for anyone desperate.",
+   "file": "world/connector_broken.dzm",
+   "footprint": [
+    27.52,
+    20.0
+   ],
+   "height": 8.6,
+   "tris": 428,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -12.0,
+    -0.52,
+    -10.0,
+    15.52,
+    8.6,
+    10.0
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -12.0,
+     -10.0,
+     -1.0,
+     10.0,
+     1
+    ],
+    [
+     9.0,
+     -2.0,
+     13.5,
+     4.0,
+     2
+    ]
+   ],
+   "deck_height": 7.6,
+   "ramp": "the hanging slab is a walkable ramp from the street (+X end) up to the deck"
+  },
+  {
+   "id": "connector_collapsed",
+   "name": "Connector span, collapsed",
+   "category": "street",
+   "district": "Downtown",
+   "desc": "A whole span pancaked into the street: the deck lies tilted from a snapped pier stump to the asphalt, girders crushed, rubble at both ends, a flattened car under the low edge.",
+   "file": "world/connector_collapsed.dzm",
+   "footprint": [
+    28.03,
+    24.35
+   ],
+   "height": 4.55,
+   "tris": 310,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -12.2,
+    -1.42,
+    -12.06,
+    15.83,
+    4.55,
+    12.3
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -12.2,
+     -2.0,
+     -9.8,
+     2.0,
+     1
+    ],
+    [
+     -11.5,
+     -10.0,
+     12.0,
+     10.0,
+     2
+    ]
+   ],
+   "ramp": "the tilted deck is walkable from the +X end (street) up to about 3.3 m"
+  },
+  {
+   "id": "connector_deck",
+   "name": "Downtown Connector deck span",
+   "category": "street",
+   "district": "Downtown",
+   "desc": "24 m span of the elevated Connector: 20 m deck with five lanes, F-shape parapets, four girders underneath, a light pole each side. Deck surface at 7.6 m; tiles along X.",
+   "file": "world/connector_deck.dzm",
+   "footprint": [
+    24.0,
+    20.0
+   ],
+   "height": 17.55,
+   "tris": 154,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -12.0,
+    5.6,
+    -10.0,
+    12.0,
+    17.55,
+    10.0
+   ],
+   "lightSpots": [
+    [
+     0.0,
+     16.6,
+     7.5,
+     1.0,
+     0.6,
+     0.3,
+     12
+    ]
+   ],
+   "collide": [
+    [
+     -12.0,
+     9.4,
+     12.0,
+     10.0,
+     2
+    ],
+    [
+     -12.0,
+     -10.0,
+     12.0,
+     -9.4,
+     2
+    ]
+   ],
+   "deck_height": 7.6
+  },
+  {
+   "id": "connector_pillar",
+   "name": "Connector hammerhead pier",
+   "category": "street",
+   "district": "Downtown",
+   "desc": "Concrete hammerhead pier for the Connector deck: tagged column, flared cap with bearing pads, spalled corner with rebar, kudzu at the foot.",
+   "file": "world/connector_pillar.dzm",
+   "footprint": [
+    3.95,
+    18.05
+   ],
+   "height": 5.81,
+   "tris": 151,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -1.24,
+    0.0,
+    -9.05,
+    2.71,
+    5.81,
+    9.0
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -1.2,
+     -2.0,
+     1.2,
+     2.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "ambulance",
+   "name": "Ambulance",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Type-III ambulance: van cab and a white box module with a red stripe, corner beacons still flashing, rear doors hanging open on a lit, empty patient bay.",
+   "file": "world/ambulance.dzm",
+   "footprint": [
+    7.66,
+    3.33
+   ],
+   "height": 3.05,
+   "tris": 244,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -4.35,
+    0.0,
+    -1.69,
+    3.31,
+    3.05,
+    1.64
+   ],
+   "lightSpots": [
+    [
+     -1.0,
+     3.6,
+     -0.0,
+     1.0,
+     0.1,
+     0.1,
+     8
+    ],
+    [
+     -4.2,
+     1.6,
+     -0.0,
+     0.85,
+     0.9,
+     1.0,
+     4
+    ]
+   ],
+   "collide": [
+    [
+     -3.4,
+     -1.18,
+     3.3,
+     1.18,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "army_truck",
+   "name": "Army cargo truck",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Six-wheel quarantine-force cargo truck: blunt cab, canvas tilt over the bed with the back flap rolled up, jerry cans, red quarantine placards.",
+   "file": "world/army_truck.dzm",
+   "footprint": [
+    7.84,
+    2.66
+   ],
+   "height": 3.2,
+   "tris": 258,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -4.13,
+    0.0,
+    -1.3,
+    3.71,
+    3.2,
+    1.36
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -4.0,
+     -1.3,
+     3.7,
+     1.36,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "bus_marta",
+   "name": "MARTA transit bus",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "12 m city bus: window band with pillars, orange-blue-gold stripes, two door sets on the curb side, a roof AC pod, destination sign still lit.",
+   "file": "world/bus_marta.dzm",
+   "footprint": [
+    12.22,
+    2.58
+   ],
+   "height": 3.4,
+   "tris": 258,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -6.11,
+    0.0,
+    -1.29,
+    6.11,
+    3.4,
+    1.3
+   ],
+   "lightSpots": [
+    [
+     6.6,
+     2.8,
+     -0.0,
+     1.0,
+     0.7,
+     0.3,
+     5
+    ]
+   ],
+   "collide": [
+    [
+     -6.1,
+     -1.28,
+     6.1,
+     1.28,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "car_police",
+   "name": "Police cruiser",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Black-and-white cruiser: white doors and roof, push bar, light bar still flashing red and blue, spotlight on the A-pillar.",
+   "file": "world/car_police.dzm",
+   "footprint": [
+    4.9,
+    2.08
+   ],
+   "height": 1.66,
+   "tris": 319,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -2.36,
+    0.0,
+    -1.04,
+    2.54,
+    1.66,
+    1.04
+   ],
+   "lightSpots": [
+    [
+     -0.15,
+     1.9,
+     0.4,
+     1.0,
+     0.1,
+     0.1,
+     7
+    ],
+    [
+     -0.15,
+     1.9,
+     -0.4,
+     0.15,
+     0.3,
+     1.0,
+     7
+    ]
+   ],
+   "collide": [
+    [
+     -2.35,
+     -0.92,
+     2.35,
+     0.92,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "car_sedan",
+   "name": "Sedan",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Mid-size four-door sedan, lofted through eight sections; headlights and tail lights still burning on a dying battery. Tintable body.",
+   "file": "world/car_sedan.dzm",
+   "footprint": [
+    4.72,
+    2.08
+   ],
+   "height": 1.44,
+   "tris": 224,
+   "solid": true,
+   "tintable": true,
+   "bounds": [
+    -2.36,
+    0.0,
+    -1.04,
+    2.36,
+    1.44,
+    1.04
+   ],
+   "lightSpots": [
+    [
+     3.2,
+     0.6,
+     -0.0,
+     1.0,
+     0.95,
+     0.8,
+     6
+    ]
+   ],
+   "collide": [
+    [
+     -2.35,
+     -0.92,
+     2.35,
+     0.92,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "car_suv",
+   "name": "SUV",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Boxy full-size SUV: tall greenhouse with pillars, roof rails, a spare tyre on the tailgate, tinted glass. Tintable body.",
+   "file": "world/car_suv.dzm",
+   "footprint": [
+    5.28,
+    2.2
+   ],
+   "height": 1.97,
+   "tris": 240,
+   "solid": true,
+   "tintable": true,
+   "bounds": [
+    -2.77,
+    0.0,
+    -1.1,
+    2.51,
+    1.97,
+    1.1
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -2.5,
+     -0.98,
+     2.5,
+     0.98,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "car_taxi",
+   "name": "Taxi",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Yellow cab sedan with a lit roof sign and a checker band.",
+   "file": "world/car_taxi.dzm",
+   "footprint": [
+    4.72,
+    2.08
+   ],
+   "height": 1.72,
+   "tris": 260,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -2.36,
+    0.0,
+    -1.04,
+    2.36,
+    1.72,
+    1.04
+   ],
+   "lightSpots": [
+    [
+     -0.1,
+     1.9,
+     -0.0,
+     1.0,
+     0.85,
+     0.4,
+     4
+    ]
+   ],
+   "collide": [
+    [
+     -2.35,
+     -0.92,
+     2.35,
+     0.92,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "heli_crashed",
+   "name": "Crashed army helicopter",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Utility helicopter down in the street: fuselage on its belly, tail boom snapped and bent, rotor blades drooped and one torn off into the road, skids crushed, engine fire. Generic design.",
+   "file": "world/heli_crashed.dzm",
+   "footprint": [
+    17.95,
+    9.47
+   ],
+   "height": 4.0,
+   "tris": 270,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -10.26,
+    -0.16,
+    -5.37,
+    7.7,
+    4.0,
+    4.11
+   ],
+   "lightSpots": [
+    [
+     -0.41,
+     3.62,
+     0.3,
+     1.0,
+     0.42,
+     0.1,
+     11
+    ]
+   ],
+   "collide": [
+    [
+     -3.0,
+     -1.4,
+     3.5,
+     1.2,
+     1
+    ],
+    [
+     -9.6,
+     -0.3,
+     -2.9,
+     2.7,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "metro_railcar",
+   "name": "MARTA rail car",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "22 m stainless rail car: window band with pillars, orange-blue stripes, plug doors, lit destination signs at both ends, on two bogies. Wheels sit on rail tops: place it 0.59 m up on marta_rail, 6.69 m up on marta_rail_elevated.",
+   "file": "world/metro_railcar.dzm",
+   "footprint": [
+    22.02,
+    3.12
+   ],
+   "height": 3.9,
+   "tris": 262,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -11.01,
+    0.0,
+    -1.56,
+    11.01,
+    3.9,
+    1.56
+   ],
+   "lightSpots": [
+    [
+     12.0,
+     1.4,
+     -0.0,
+     1.0,
+     0.9,
+     0.7,
+     7
+    ]
+   ],
+   "collide": [
+    [
+     -11.0,
+     -1.55,
+     11.0,
+     1.55,
+     1
+    ]
+   ],
+   "rail_top": {
+    "marta_rail": 0.59,
+    "marta_rail_elevated": 6.69
+   }
+  },
+  {
+   "id": "tank_army",
+   "name": "Main battle tank",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Olive quarantine-force tank: sloped glacis, side skirts and track fenders with stowage bins, a faceted turret with a long gun and fume extractor, commander cupola and MG. Generic design.",
+   "file": "world/tank_army.dzm",
+   "footprint": [
+    11.6,
+    3.92
+   ],
+   "height": 2.75,
+   "tris": 236,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -4.2,
+    0.05,
+    -1.96,
+    7.4,
+    2.75,
+    1.96
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -4.2,
+     -1.96,
+     4.0,
+     1.96,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "truck_box",
+   "name": "Box truck",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Rental-style box truck: cab, six-metre cargo box with ribbed sides and a roll door half up, rust streaks.",
+   "file": "world/truck_box.dzm",
+   "footprint": [
+    8.22,
+    2.6
+   ],
+   "height": 3.6,
+   "tris": 240,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -4.21,
+    0.0,
+    -1.3,
+    4.01,
+    3.6,
+    1.3
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -4.2,
+     -1.25,
+     4.0,
+     1.25,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "wreck_bus_burned",
+   "name": "Burned bus shell",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "A transit bus gutted by fire: windows blown out, the roof burned open over the middle with bare hoops, fire still going inside, stripes blistered away.",
+   "file": "world/wreck_bus_burned.dzm",
+   "footprint": [
+    12.22,
+    2.56
+   ],
+   "height": 3.05,
+   "tris": 304,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -6.11,
+    0.0,
+    -1.28,
+    6.11,
+    3.05,
+    1.28
+   ],
+   "lightSpots": [
+    [
+     -1.5,
+     1.62,
+     -0.1,
+     1.0,
+     0.42,
+     0.1,
+     10
+    ]
+   ],
+   "collide": [
+    [
+     -6.1,
+     -1.28,
+     6.1,
+     1.28,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "wreck_pileup",
+   "name": "Three-car pileup",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "Two sedans crushed nose to nose across a lane and a taxi rolled on its side against them: a ready-made barricade. Composite of three lofted cars.",
+   "file": "world/wreck_pileup.dzm",
+   "footprint": [
+    8.35,
+    7.5
+   ],
+   "height": 1.85,
+   "tris": 559,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -4.23,
+    -0.27,
+    -5.7,
+    4.13,
+    1.85,
+    1.8
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -4.1,
+     -2.0,
+     4.0,
+     1.7,
+     1
+    ],
+    [
+     -1.1,
+     -5.9,
+     0.2,
+     -1.1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "wreck_sedan_burned",
+   "name": "Burned sedan shell",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "A sedan burned to the frame: paint gone to rust and char, glass gone, roof sagging, sitting on bare rims, hood sprung.",
+   "file": "world/wreck_sedan_burned.dzm",
+   "footprint": [
+    4.72,
+    1.87
+   ],
+   "height": 1.3,
+   "tris": 210,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -2.36,
+    0.0,
+    -0.94,
+    2.36,
+    1.3,
+    0.94
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -2.35,
+     -0.92,
+     2.35,
+     0.92,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "wreck_suv_flipped",
+   "name": "Flipped SUV",
+   "category": "vehicle",
+   "district": "Citywide",
+   "desc": "An SUV on its roof, roof crushed, wheels in the air, glass gone, a fuel stain spreading underneath.",
+   "file": "world/wreck_suv_flipped.dzm",
+   "footprint": [
+    5.21,
+    3.3
+   ],
+   "height": 1.63,
+   "tris": 186,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -2.6,
+    -0.0,
+    -1.7,
+    2.6,
+    1.63,
+    1.6
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -2.5,
+     -0.98,
+     2.5,
+     0.98,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "buckhead_gate",
+   "name": "Buckhead estate gate",
+   "category": "prop",
+   "district": "Buckhead",
+   "desc": "Wrought-iron double gate between brick pillars with stone caps and lantern globes, one leaf hanging open.",
+   "file": "world/buckhead_gate.dzm",
+   "footprint": [
+    3.2,
+    7.8
+   ],
+   "height": 3.8,
+   "tris": 272,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -2.5,
+    0.0,
+    -3.9,
+    0.7,
+    3.8,
+    3.9
+   ],
+   "lightSpots": [
+    [
+     0.0,
+     3.6,
+     3.2,
+     1.0,
+     0.8,
+     0.5,
+     7
+    ],
+    [
+     0.0,
+     3.6,
+     -3.2,
+     1.0,
+     0.8,
+     0.5,
+     7
+    ]
+   ],
+   "collide": [
+    [
+     -0.55,
+     2.65,
+     0.55,
+     3.75,
+     1
+    ],
+    [
+     -0.55,
+     -3.75,
+     0.55,
+     -2.65,
+     1
+    ],
+    [
+     -0.1,
+     -0.0,
+     0.1,
+     2.65,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "buckhead_wall",
+   "name": "Buckhead estate wall",
+   "category": "prop",
+   "district": "Buckhead",
+   "desc": "6 m brick estate wall with a stone coping and a pier at one end, kudzu spilling over.",
+   "file": "world/buckhead_wall.dzm",
+   "footprint": [
+    1.54,
+    6.1
+   ],
+   "height": 2.9,
+   "tris": 65,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.67,
+    0.0,
+    -3.1,
+    0.87,
+    2.9,
+    3.0
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -0.25,
+     -3.0,
+     0.25,
+     3.0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "buford_sign_pylon",
+   "name": "Buford Hwy sign pylon",
+   "category": "prop",
+   "district": "Buford Hwy",
+   "desc": "Nine-metre multi-tenant pylon: two steel legs, five stacked glowing panels in five colours, a cap; one panel smashed dark.",
+   "file": "world/buford_sign_pylon.dzm",
+   "footprint": [
+    1.0,
+    4.4
+   ],
+   "height": 9.9,
+   "tris": 90,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.5,
+    0.0,
+    -2.2,
+    0.5,
+    9.9,
+    2.2
+   ],
+   "lightSpots": [
+    [
+     0.8,
+     6.5,
+     -0.0,
+     1.0,
+     0.6,
+     0.5,
+     10
+    ]
+   ],
+   "collide": [
+    [
+     -0.25,
+     1.35,
+     0.25,
+     1.85,
+     2
+    ],
+    [
+     -0.25,
+     -1.85,
+     0.25,
+     -1.35,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "jersey_barrier",
+   "name": "Jersey barrier",
+   "category": "prop",
+   "district": "Citywide",
+   "desc": "Concrete F-shape barrier, 3 m, chipped, with a hazard stripe.",
+   "file": "world/jersey_barrier.dzm",
+   "footprint": [
+    0.6,
+    3.0
+   ],
+   "height": 0.81,
+   "tris": 30,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.3,
+    0.0,
+    -1.5,
+    0.3,
+    0.81,
+    1.5
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -0.3,
+     -1.5,
+     0.3,
+     1.5,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "loot_club_cash",
+   "name": "Stage money",
+   "category": "loot",
+   "district": "Bankhead",
+   "desc": "A Bankhead club stage after the last song: a drift of singles across the stage and floor, a money gun dropped mid-spray, a toppled ice bucket and bottle, pink stage lights still on.",
+   "file": "world/loot_club_cash.dzm",
+   "footprint": [
+    2.93,
+    2.46
+   ],
+   "height": 3.2,
+   "tris": 278,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -1.06,
+    0.0,
+    -1.12,
+    1.87,
+    3.2,
+    1.34
+   ],
+   "lightSpots": [
+    [
+     0.0,
+     1.5,
+     -0.0,
+     1.0,
+     0.3,
+     0.7,
+     4.0
+    ]
+   ],
+   "collide": [
+    [
+     -1.1,
+     -1.1,
+     1.1,
+     1.1,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "uncommon",
+    "kind": "container",
+    "cash": [
+     140,
+     300
+    ],
+    "score": [
+     2500,
+     4000
+    ],
+    "search": 2.0,
+    "noise": 5,
+    "alarm": 0,
+    "gives": {},
+    "glint": 3.5,
+    "verb": "SCOOP THE STAGE",
+    "where": "Bankhead strip club front, interior",
+    "perMap": 2,
+    "districts": [
+     "Bankhead"
+    ],
+    "spot": [
+     0.2,
+     0.5,
+     -0.1
+    ],
+    "lootedTris": 154
+   }
+  },
+  {
+   "id": "loot_jewelry_case",
+   "name": "Smashed jewellery case",
+   "category": "loot",
+   "district": "Buckhead",
+   "desc": "Buckhead jeweller's counter: walnut base with brass trim, the glass top smashed out, a lit back rail over black velvet with rings, watches and gold chains still laid out.",
+   "file": "world/loot_jewelry_case.dzm",
+   "footprint": [
+    1.08,
+    1.84
+   ],
+   "height": 1.08,
+   "tris": 259,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.32,
+    0.0,
+    -0.92,
+    0.76,
+    1.08,
+    0.92
+   ],
+   "lightSpots": [
+    [
+     0.1,
+     1.4,
+     -0.0,
+     0.9,
+     0.92,
+     1.0,
+     3.0
+    ]
+   ],
+   "collide": [
+    [
+     -0.3,
+     -0.9,
+     0.3,
+     0.9,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "rare",
+    "kind": "container",
+    "cash": [
+     350,
+     700
+    ],
+    "score": [
+     6000,
+     8500
+    ],
+    "search": 3.0,
+    "noise": 14,
+    "alarm": 0,
+    "gives": {},
+    "glint": 4.0,
+    "verb": "CLEAN OUT THE CASE",
+    "where": "storefront",
+    "perMap": 2,
+    "districts": [
+     "Buckhead",
+     "Buford Hwy"
+    ],
+    "spot": [
+     0.0,
+     0.95,
+     -0.0
+    ],
+    "lootedTris": 79
+   }
+  },
+  {
+   "id": "loot_safe",
+   "name": "Cracked floor safe",
+   "category": "loot",
+   "district": "Buckhead",
+   "desc": "Heavy office safe, door hanging open on its hinge, dial still on: gold bars on the floor of the vault, banded cash on the shelf, two bars dropped on the carpet in front.",
+   "file": "world/loot_safe.dzm",
+   "footprint": [
+    1.64,
+    1.07
+   ],
+   "height": 1.1,
+   "tris": 234,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.4,
+    0.0,
+    -0.4,
+    1.24,
+    1.1,
+    0.67
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -0.4,
+     -0.4,
+     0.5,
+     0.4,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "rare",
+    "kind": "container",
+    "cash": [
+     400,
+     750
+    ],
+    "score": [
+     6000,
+     9000
+    ],
+    "search": 4.5,
+    "noise": 12,
+    "alarm": 0,
+    "gives": {},
+    "glint": 4.0,
+    "verb": "CRACK THE SAFE",
+    "where": "interior, lobby, behind a counter",
+    "perMap": 2,
+    "districts": [
+     "Buckhead",
+     "Downtown",
+     "Midtown"
+    ],
+    "spot": [
+     0.6,
+     0.5,
+     -0.0
+    ],
+    "lootedTris": 124
+   }
+  },
+  {
+   "id": "loot_ammo_crate",
+   "name": "Ammo crate",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "Olive military crate with the lid propped back: ammo cans packed inside, one dragged out beside it, rope handles and a stencilled band.",
+   "file": "world/loot_ammo_crate.dzm",
+   "footprint": [
+    1.37,
+    1.28
+   ],
+   "height": 1.06,
+   "tris": 190,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.54,
+    0.0,
+    -0.63,
+    0.83,
+    1.06,
+    0.64
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -0.3,
+     -0.6,
+     0.3,
+     0.6,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "uncommon",
+    "kind": "container",
+    "cash": [
+     40,
+     80
+    ],
+    "score": [
+     1500,
+     2500
+    ],
+    "search": 2.0,
+    "noise": 6,
+    "alarm": 0,
+    "gives": {
+     "ammo": 1,
+     "frag": 1
+    },
+    "glint": 3.0,
+    "verb": "CRACK THE AMMO",
+    "where": "checkpoint, barricade",
+    "perMap": 3,
+    "districts": [
+     "Citywide",
+     "Downtown"
+    ],
+    "spot": [
+     0.2,
+     0.6,
+     -0.0
+    ],
+    "lootedTris": 92
+   }
+  },
+  {
+   "id": "loot_atm",
+   "name": "Jacked ATM",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "Freestanding ATM kiosk pried open with a red crowbar still in it: the safe door bent out, screen cracked but lit, two cash cassettes dragged onto the sidewalk and bills everywhere.",
+   "file": "world/loot_atm.dzm",
+   "footprint": [
+    2.37,
+    1.56
+   ],
+   "height": 1.85,
+   "tris": 113,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.42,
+    0.0,
+    -0.77,
+    1.95,
+    1.85,
+    0.79
+   ],
+   "lightSpots": [
+    [
+     0.9,
+     1.4,
+     -0.0,
+     0.4,
+     0.7,
+     1.0,
+     3.5
+    ]
+   ],
+   "collide": [
+    [
+     -0.42,
+     -0.42,
+     0.58,
+     0.42,
+     1
+    ]
+   ],
+   "loot": {
+    "tier": "uncommon",
+    "kind": "container",
+    "cash": [
+     150,
+     320
+    ],
+    "score": [
+     3000,
+     4500
+    ],
+    "search": 3.0,
+    "noise": 22,
+    "alarm": 20,
+    "gives": {},
+    "glint": 4.0,
+    "verb": "JACK THE ATM",
+    "where": "sidewalk",
+    "perMap": 4,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.95,
+     0.3,
+     -0.0
+    ],
+    "lootedTris": 77
+   }
+  },
+  {
+   "id": "loot_fema_crate",
+   "name": "FEMA supply pallet",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "A dropped FEMA pallet: shrink-wrapped boxes with the blue band, water jugs and MRE cases on top, the wrap slit open and the tarp dragged half off.",
+   "file": "world/loot_fema_crate.dzm",
+   "footprint": [
+    1.24,
+    1.04
+   ],
+   "height": 0.9,
+   "tris": 176,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.62,
+    0.0,
+    -0.52,
+    0.62,
+    0.9,
+    0.52
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -0.6,
+     -0.5,
+     0.6,
+     0.5,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "common",
+    "kind": "container",
+    "cash": [
+     5,
+     20
+    ],
+    "score": [
+     500,
+     800
+    ],
+    "search": 2.0,
+    "noise": 6,
+    "alarm": 0,
+    "gives": {
+     "band": 2,
+     "stam": 1
+    },
+    "glint": 3.0,
+    "verb": "CUT OPEN THE PALLET",
+    "where": "camp, plaza, street",
+    "perMap": 4,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.0,
+     1.0,
+     -0.0
+    ],
+    "lootedTris": 90
+   }
+  },
+  {
+   "id": "loot_pharmacy_shelf",
+   "name": "Pharmacy shelf",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "Pharmacy gondola under a green cross: pill bottles, boxed meds and one red first-aid kit. Pays a little, heals a lot.",
+   "file": "world/loot_pharmacy_shelf.dzm",
+   "footprint": [
+    0.6,
+    1.8
+   ],
+   "height": 2.1,
+   "tris": 224,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.3,
+    0.0,
+    -0.9,
+    0.3,
+    2.1,
+    0.9
+   ],
+   "lightSpots": [
+    [
+     0.4,
+     2.0,
+     -0.0,
+     0.4,
+     1.0,
+     0.5,
+     3.0
+    ]
+   ],
+   "collide": [
+    [
+     -0.3,
+     -0.9,
+     0.3,
+     0.9,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "common",
+    "kind": "container",
+    "cash": [
+     10,
+     30
+    ],
+    "score": [
+     500,
+     900
+    ],
+    "search": 1.5,
+    "noise": 4,
+    "alarm": 0,
+    "gives": {
+     "med": 1,
+     "band": 1
+    },
+    "glint": 3.0,
+    "verb": "RAID THE MEDS",
+    "where": "storefront, clinic",
+    "perMap": 4,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.4,
+     0.9,
+     -0.0
+    ],
+    "lootedTris": 46
+   }
+  },
+  {
+   "id": "loot_vending",
+   "name": "Smashed vending machine",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "Snack machine with the glass kicked in and the lights still on: three rows of snacks, the coin box torn open and change across the pavement.",
+   "file": "world/loot_vending.dzm",
+   "footprint": [
+    1.64,
+    1.02
+   ],
+   "height": 1.85,
+   "tris": 233,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.4,
+    0.0,
+    -0.57,
+    1.24,
+    1.85,
+    0.45
+   ],
+   "lightSpots": [
+    [
+     0.6,
+     1.2,
+     0.1,
+     0.95,
+     0.95,
+     1.0,
+     3.0
+    ]
+   ],
+   "collide": [
+    [
+     -0.4,
+     -0.45,
+     0.42,
+     0.45,
+     1
+    ]
+   ],
+   "loot": {
+    "tier": "common",
+    "kind": "container",
+    "cash": [
+     8,
+     25
+    ],
+    "score": [
+     400,
+     800
+    ],
+    "search": 0.8,
+    "noise": 10,
+    "alarm": 0,
+    "gives": {
+     "stam": 1
+    },
+    "glint": 3.0,
+    "verb": "LOOT THE MACHINE",
+    "where": "sidewalk, station, gas station",
+    "perMap": 6,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.5,
+     1.0,
+     0.1
+    ],
+    "lootedTris": 59
+   }
+  },
+  {
+   "id": "pickup_cash_roll",
+   "name": "Cash roll",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "A rolled wad of bills with a red rubber band.",
+   "file": "world/pickup_cash_roll.dzm",
+   "footprint": [
+    0.32,
+    0.17
+   ],
+   "height": 0.19,
+   "tris": 32,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -0.16,
+    -0.01,
+    -0.08,
+    0.16,
+    0.19,
+    0.08
+   ],
+   "lightSpots": [],
+   "collide": [],
+   "scale": "modelled about 2.5x real size so it reads from the game camera",
+   "loot": {
+    "tier": "common",
+    "kind": "pickup",
+    "cash": [
+     20,
+     45
+    ],
+    "score": [
+     400,
+     700
+    ],
+    "search": 0,
+    "noise": 0,
+    "alarm": 0,
+    "gives": {},
+    "glint": 2.0,
+    "verb": "",
+    "where": "zombie drops, rooftops, alleys, inside wrecks",
+    "perMap": 0,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.0,
+     0.2,
+     -0.0
+    ]
+   }
+  },
+  {
+   "id": "pickup_cash_stack",
+   "name": "Cash stack",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "Three banded bricks of hundreds, one laid across the top two.",
+   "file": "world/pickup_cash_stack.dzm",
+   "footprint": [
+    0.4,
+    0.4
+   ],
+   "height": 0.19,
+   "tris": 60,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -0.2,
+    0.0,
+    -0.2,
+    0.2,
+    0.19,
+    0.2
+   ],
+   "lightSpots": [],
+   "collide": [],
+   "scale": "modelled about 2.5x real size so it reads from the game camera",
+   "loot": {
+    "tier": "uncommon",
+    "kind": "pickup",
+    "cash": [
+     80,
+     150
+    ],
+    "score": [
+     1800,
+     2400
+    ],
+    "search": 0,
+    "noise": 0,
+    "alarm": 0,
+    "gives": {},
+    "glint": 2.5,
+    "verb": "",
+    "where": "zombie drops, rooftops, alleys, inside wrecks",
+    "perMap": 0,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.0,
+     0.2,
+     -0.0
+    ]
+   }
+  },
+  {
+   "id": "pickup_diamond",
+   "name": "Loose diamond",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "A brilliant-cut stone the size of a fist (for the camera's sake), lit from inside.",
+   "file": "world/pickup_diamond.dzm",
+   "footprint": [
+    0.32,
+    0.32
+   ],
+   "height": 0.26,
+   "tris": 30,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -0.16,
+    0.0,
+    -0.16,
+    0.16,
+    0.26,
+    0.16
+   ],
+   "lightSpots": [],
+   "collide": [],
+   "scale": "modelled about 2.5x real size so it reads from the game camera",
+   "loot": {
+    "tier": "epic",
+    "kind": "pickup",
+    "cash": [
+     800,
+     1200
+    ],
+    "score": [
+     13000,
+     15000
+    ],
+    "search": 0,
+    "noise": 0,
+    "alarm": 0,
+    "gives": {},
+    "glint": 4.0,
+    "verb": "",
+    "where": "zombie drops, rooftops, alleys, inside wrecks",
+    "perMap": 0,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.0,
+     0.15,
+     -0.0
+    ]
+   }
+  },
+  {
+   "id": "pickup_gold_bar",
+   "name": "Gold bars",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "Two gold bars, crossed.",
+   "file": "world/pickup_gold_bar.dzm",
+   "footprint": [
+    0.5,
+    0.5
+   ],
+   "height": 0.24,
+   "tris": 20,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -0.25,
+    0.0,
+    -0.25,
+    0.25,
+    0.24,
+    0.25
+   ],
+   "lightSpots": [],
+   "collide": [],
+   "scale": "modelled about 2.5x real size so it reads from the game camera",
+   "loot": {
+    "tier": "epic",
+    "kind": "pickup",
+    "cash": [
+     700,
+     1000
+    ],
+    "score": [
+     11000,
+     13000
+    ],
+    "search": 0,
+    "noise": 0,
+    "alarm": 0,
+    "gives": {},
+    "glint": 4.0,
+    "verb": "",
+    "where": "zombie drops, rooftops, alleys, inside wrecks",
+    "perMap": 0,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.0,
+     0.2,
+     -0.0
+    ]
+   }
+  },
+  {
+   "id": "pickup_gold_chain",
+   "name": "Gold chain",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "A heavy gold rope chain coiled around a medallion.",
+   "file": "world/pickup_gold_chain.dzm",
+   "footprint": [
+    0.55,
+    0.44
+   ],
+   "height": 0.04,
+   "tris": 88,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -0.27,
+    0.0,
+    -0.22,
+    0.28,
+    0.04,
+    0.22
+   ],
+   "lightSpots": [],
+   "collide": [],
+   "scale": "modelled about 2.5x real size so it reads from the game camera",
+   "loot": {
+    "tier": "uncommon",
+    "kind": "pickup",
+    "cash": [
+     100,
+     180
+    ],
+    "score": [
+     2200,
+     3000
+    ],
+    "search": 0,
+    "noise": 0,
+    "alarm": 0,
+    "gives": {},
+    "glint": 2.5,
+    "verb": "",
+    "where": "zombie drops, rooftops, alleys, inside wrecks",
+    "perMap": 0,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.0,
+     0.2,
+     -0.0
+    ]
+   }
+  },
+  {
+   "id": "pickup_watch",
+   "name": "Gold watch",
+   "category": "loot",
+   "district": "Citywide",
+   "desc": "A gold watch with a glowing dial and a black strap.",
+   "file": "world/pickup_watch.dzm",
+   "footprint": [
+    0.23,
+    0.68
+   ],
+   "height": 0.07,
+   "tris": 58,
+   "solid": false,
+   "tintable": false,
+   "bounds": [
+    -0.12,
+    0.0,
+    -0.34,
+    0.12,
+    0.07,
+    0.34
+   ],
+   "lightSpots": [],
+   "collide": [],
+   "scale": "modelled about 2.5x real size so it reads from the game camera",
+   "loot": {
+    "tier": "rare",
+    "kind": "pickup",
+    "cash": [
+     250,
+     400
+    ],
+    "score": [
+     4500,
+     5500
+    ],
+    "search": 0,
+    "noise": 0,
+    "alarm": 0,
+    "gives": {},
+    "glint": 3.0,
+    "verb": "",
+    "where": "zombie drops, rooftops, alleys, inside wrecks",
+    "perMap": 0,
+    "districts": [
+     "Citywide"
+    ],
+    "spot": [
+     0.0,
+     0.2,
+     -0.0
+    ]
+   }
+  },
+  {
+   "id": "loot_armored_truck",
+   "name": "Blown armored truck",
+   "category": "loot",
+   "district": "Downtown",
+   "desc": "An armored cash truck stopped dead, rear doors blown off their hinges (one on the road), the vault lit inside: money sacks and a tray of gold bars, more sacks spilled behind it.",
+   "file": "world/loot_armored_truck.dzm",
+   "footprint": [
+    9.03,
+    3.3
+   ],
+   "height": 2.9,
+   "tris": 511,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -5.62,
+    0.0,
+    -1.6,
+    3.41,
+    2.9,
+    1.7
+   ],
+   "lightSpots": [
+    [
+     -1.7,
+     2.0,
+     -0.0,
+     0.9,
+     0.92,
+     1.0,
+     4.0
+    ]
+   ],
+   "collide": [
+    [
+     -3.85,
+     -1.25,
+     3.4,
+     1.25,
+     1
+    ]
+   ],
+   "loot": {
+    "tier": "epic",
+    "kind": "container",
+    "cash": [
+     1200,
+     2200
+    ],
+    "score": [
+     15000,
+     22000
+    ],
+    "search": 6.0,
+    "noise": 30,
+    "alarm": 25,
+    "gives": {},
+    "glint": 6.0,
+    "verb": "CLEAN OUT THE TRUCK",
+    "where": "street (blocks one lane)",
+    "perMap": 1,
+    "districts": [
+     "Downtown",
+     "Midtown"
+    ],
+    "spot": [
+     -4.3,
+     0.6,
+     -0.0
+    ],
+    "lootedTris": 237
+   }
+  },
+  {
+   "id": "loot_courier_body",
+   "name": "Dead armored-car courier",
+   "category": "loot",
+   "district": "Downtown",
+   "desc": "A courier in a grey uniform lying in his own blood, a lockbox chained to his wrist and pried open, and the cash duffel he died for still beside him.",
+   "file": "world/loot_courier_body.dzm",
+   "footprint": [
+    2.25,
+    2.66
+   ],
+   "height": 0.35,
+   "tris": 211,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -1.08,
+    -0.0,
+    -1.31,
+    1.17,
+    0.35,
+    1.35
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -1.1,
+     -0.4,
+     0.8,
+     0.4,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "rare",
+    "kind": "container",
+    "cash": [
+     450,
+     800
+    ],
+    "score": [
+     6500,
+     9500
+    ],
+    "search": 2.5,
+    "noise": 4,
+    "alarm": 0,
+    "gives": {},
+    "glint": 4.0,
+    "verb": "TAKE THE BAG",
+    "where": "street, beside an armored truck or bank",
+    "perMap": 2,
+    "districts": [
+     "Downtown",
+     "Midtown",
+     "Buckhead"
+    ],
+    "spot": [
+     0.0,
+     0.4,
+     -0.5
+    ],
+    "lootedTris": 149
+   }
+  },
+  {
+   "id": "loot_evidence_locker",
+   "name": "Evidence locker",
+   "category": "loot",
+   "district": "Downtown",
+   "desc": "Precinct evidence locker, the middle bay pried open: taped cash bricks and a bagged pistol on the shelves, a seized duffel of money dumped on the floor in front.",
+   "file": "world/loot_evidence_locker.dzm",
+   "footprint": [
+    1.37,
+    1.2
+   ],
+   "height": 1.9,
+   "tris": 226,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.25,
+    -0.0,
+    -0.6,
+    1.12,
+    1.9,
+    0.6
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -0.25,
+     -0.6,
+     0.27,
+     0.6,
+     1
+    ]
+   ],
+   "loot": {
+    "tier": "rare",
+    "kind": "container",
+    "cash": [
+     300,
+     650
+    ],
+    "score": [
+     5000,
+     8000
+    ],
+    "search": 3.5,
+    "noise": 10,
+    "alarm": 0,
+    "gives": {
+     "ammo": 1
+    },
+    "glint": 4.0,
+    "verb": "LOOT THE EVIDENCE",
+    "where": "precinct, interior",
+    "perMap": 2,
+    "districts": [
+     "Downtown",
+     "Midtown"
+    ],
+    "spot": [
+     0.6,
+     0.6,
+     -0.0
+    ],
+    "lootedTris": 86
+   }
+  },
+  {
+   "id": "loot_platinum_plaque",
+   "name": "The platinum plaque",
+   "category": "loot",
+   "district": "Downtown",
+   "desc": "The jackpot of the Outerscope Spire lobby: a black marble plinth with the gold scope mark, its vitrine smashed, a framed platinum record on an easel under two spotlights.",
+   "file": "world/loot_platinum_plaque.dzm",
+   "footprint": [
+    1.73,
+    1.25
+   ],
+   "height": 1.96,
+   "tris": 243,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.82,
+    0.0,
+    -0.85,
+    0.92,
+    1.96,
+    0.4
+   ],
+   "lightSpots": [
+    [
+     0.6,
+     2.2,
+     -0.0,
+     1.0,
+     0.95,
+     0.85,
+     4.5
+    ]
+   ],
+   "collide": [
+    [
+     -0.4,
+     -0.4,
+     0.4,
+     0.4,
+     1
+    ]
+   ],
+   "loot": {
+    "tier": "legendary",
+    "kind": "container",
+    "cash": [
+     2500,
+     3500
+    ],
+    "score": [
+     40000,
+     40000
+    ],
+    "search": 5.0,
+    "noise": 35,
+    "alarm": 30,
+    "gives": {},
+    "glint": 8.0,
+    "verb": "TAKE THE PLATINUM",
+    "where": "Outerscope Spire lobby (one per map)",
+    "perMap": 1,
+    "districts": [
+     "Downtown"
+    ],
+    "spot": [
+     0.3,
+     1.5,
+     -0.0
+    ],
+    "lootedTris": 149
+   }
+  },
+  {
+   "id": "loot_cash_register",
+   "name": "Corner-store register",
+   "category": "loot",
+   "district": "Zone 6",
+   "desc": "Shop counter with the register drawer sprung open: four slots of bills, coin piles, scratch-offs, and two bills blown onto the floor by whoever left in a hurry.",
+   "file": "world/loot_cash_register.dzm",
+   "footprint": [
+    1.52,
+    1.7
+   ],
+   "height": 1.51,
+   "tris": 166,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.4,
+    0.0,
+    -0.85,
+    1.12,
+    1.51,
+    0.85
+   ],
+   "lightSpots": [
+    [
+     0.1,
+     1.5,
+     0.32,
+     0.4,
+     1.0,
+     0.8,
+     2.5
+    ]
+   ],
+   "collide": [
+    [
+     -0.4,
+     -0.85,
+     0.42,
+     0.85,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "common",
+    "kind": "container",
+    "cash": [
+     25,
+     70
+    ],
+    "score": [
+     800,
+     1500
+    ],
+    "search": 1.0,
+    "noise": 6,
+    "alarm": 0,
+    "gives": {},
+    "glint": 3.0,
+    "verb": "EMPTY THE REGISTER",
+    "where": "storefront",
+    "perMap": 8,
+    "districts": [
+     "Zone 6",
+     "Buford Hwy",
+     "West End",
+     "Bankhead",
+     "Midtown"
+    ],
+    "spot": [
+     0.4,
+     1.15,
+     0.3
+    ],
+    "lootedTris": 90
+   }
+  },
+  {
+   "id": "loot_chain_rack",
+   "name": "Chain board",
+   "category": "loot",
+   "district": "Zone 6",
+   "desc": "Zone 6 jeweller's chain board on a stand: a lit gold header over six chains with pendants on black felt, and a low counter of medallions in front.",
+   "file": "world/loot_chain_rack.dzm",
+   "footprint": [
+    0.71,
+    1.56
+   ],
+   "height": 2.14,
+   "tris": 272,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.1,
+    0.0,
+    -0.78,
+    0.61,
+    2.14,
+    0.78
+   ],
+   "lightSpots": [
+    [
+     0.6,
+     2.1,
+     -0.0,
+     1.0,
+     0.8,
+     0.4,
+     3.5
+    ]
+   ],
+   "collide": [
+    [
+     -0.1,
+     -0.78,
+     0.6,
+     0.78,
+     2
+    ]
+   ],
+   "loot": {
+    "tier": "uncommon",
+    "kind": "container",
+    "cash": [
+     120,
+     260
+    ],
+    "score": [
+     2500,
+     4000
+    ],
+    "search": 2.0,
+    "noise": 8,
+    "alarm": 0,
+    "gives": {},
+    "glint": 3.5,
+    "verb": "GRAB THE CHAINS",
+    "where": "storefront",
+    "perMap": 3,
+    "districts": [
+     "Zone 6",
+     "West End",
+     "Bankhead"
+    ],
+    "spot": [
+     0.4,
+     1.2,
+     -0.0
+    ],
+    "lootedTris": 52
+   }
+  },
+  {
+   "id": "loot_sneaker_wall",
+   "name": "Sneaker wall",
+   "category": "loot",
+   "district": "Zone 6",
+   "desc": "Sneaker-store wall unit with lit shelves: limited pairs on display and orange boxes of stock underneath. Resale is the new currency.",
+   "file": "world/loot_sneaker_wall.dzm",
+   "footprint": [
+    0.97,
+    2.0
+   ],
+   "height": 2.42,
+   "tris": 284,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.25,
+    0.0,
+    -1.0,
+    0.72,
+    2.42,
+    1.0
+   ],
+   "lightSpots": [
+    [
+     0.6,
+     1.6,
+     -0.0,
+     1.0,
+     0.5,
+     0.8,
+     3.5
+    ]
+   ],
+   "collide": [
+    [
+     -0.25,
+     -1.0,
+     0.27,
+     1.0,
+     1
+    ]
+   ],
+   "loot": {
+    "tier": "uncommon",
+    "kind": "container",
+    "cash": [
+     100,
+     220
+    ],
+    "score": [
+     2000,
+     3500
+    ],
+    "search": 2.5,
+    "noise": 6,
+    "alarm": 0,
+    "gives": {},
+    "glint": 3.5,
+    "verb": "LIFT THE PAIRS",
+    "where": "storefront",
+    "perMap": 3,
+    "districts": [
+     "Zone 6",
+     "West End",
+     "Midtown"
+    ],
+    "spot": [
+     0.4,
+     1.2,
+     -0.0
+    ],
+    "lootedTris": 64
+   }
+  },
+  {
+   "id": "buckhead_hedge",
+   "name": "Boxwood hedge",
+   "category": "nature",
+   "district": "Buckhead",
+   "desc": "Clipped boxwood hedge, 4 m, overgrown on top.",
+   "file": "world/buckhead_hedge.dzm",
+   "footprint": [
+    1.2,
+    4.03
+   ],
+   "height": 1.65,
+   "tris": 55,
+   "solid": true,
+   "tintable": false,
+   "bounds": [
+    -0.6,
+    0.0,
+    -2.03,
+    0.6,
+    1.65,
+    2.0
+   ],
+   "lightSpots": [],
+   "collide": [
+    [
+     -0.6,
+     -2.0,
+     0.6,
+     2.0,
+     2
+    ]
+   ]
+  }
+ ],
+ "format": "DZM1 non-indexed triangles; engine axes +X forward (the piece front), +Y up, ground y=0, metres; footprint centred on the origin. footprint=[x extent, z extent]; bounds=[minx,miny,minz,maxx,maxy,maxz]. Vertex alpha = material id (255 plain, 200 facade windows, 150 emissive). lightSpots=[x,y,z,r,g,b,radius] local to the piece. collide=[x0,z0,x1,z1,kind] local, kind 1 wall / 2 low obstacle (world.js tiles). loot (category loot): see the top-level \"loot\" block.",
+ "generated": "2026-12-13 20:33",
+ "count": 83,
+ "loot": {
+  "tiers": {
+   "common": {
+    "name": "Scrap",
+    "col": [
+     0.92,
+     0.9,
+     0.84
+    ],
+    "beam": 0
+   },
+   "uncommon": {
+    "name": "Street",
+    "col": [
+     0.35,
+     1.0,
+     0.45
+    ],
+    "beam": 0
+   },
+   "rare": {
+    "name": "Score",
+    "col": [
+     0.3,
+     0.7,
+     1.0
+    ],
+    "beam": 1
+   },
+   "epic": {
+    "name": "Heist",
+    "col": [
+     0.78,
+     0.36,
+     1.0
+    ],
+    "beam": 1
+   },
+   "legendary": {
+    "name": "Legend",
+    "col": [
+     1.0,
+     0.8,
+     0.25
+    ],
+    "beam": 2
+   }
+  },
+  "fields": {
+   "tier": "key into tiers: glint colour, beam (0 none, 1 thin beam, 2 tall beam seen across the map)",
+   "kind": "container (hold [E] to search) or pickup (walk over it; the magnet radius applies)",
+   "cash": "[min, max] rolled into p.cash",
+   "score": "[min, max] rolled into p.score",
+   "search": "seconds of holding [E]; moving off the spot or taking a hit cancels it",
+   "noise": "metres: zombies inside turn toward the spot when a search starts",
+   "alarm": "seconds an alarm keeps ringing after the search starts (it keeps pulling zombies in)",
+   "gives": "extra rewards using the game pickup types (med, band, stam) plus ammo (refill the magazine) and frag",
+   "spot": "local [x, y, z]: where the glint pulses and the progress ring and prompt sit",
+   "glint": "radius of the tier-coloured light",
+   "lootedTris": "containers: after looting draw only this many triangles (the valuables are the last triangles of the mesh)",
+   "verb": "prompt text, e.g. [E] CRACK THE SAFE",
+   "where": "placement hint for the map",
+   "perMap": "suggested count on one map"
+  },
+  "rules": [
+   "Greed streak: each loot within 25 s of the previous one adds +0.25 to a score multiplier (max x2.0); taking damage resets it. Show it beside the score.",
+   "Searching is the risk: the bigger the payout, the longer the hold and the louder the noise. Alarmed loot (ATM, safe, armored truck, the platinum plaque) keeps calling the dead for loot.alarm seconds.",
+   "Readability: unlooted loot pulses its tier colour at loot.spot; rare and above throw a light beam (tiers.beam), legendary is visible across the map. After looting, the glint and beam die and the mesh drops to lootedTris.",
+   "Payout pops as \"+$cash\" in the tier colour and the score adds into the counter (existing text/shout helpers)."
+  ]
+ }
+}

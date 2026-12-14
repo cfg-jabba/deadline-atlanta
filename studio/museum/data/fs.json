@@ -1,0 +1,1343 @@
+{
+  "wing": {
+    "id": "fs",
+    "name": "FUR SEASON",
+    "subtitle": "Mink, fox and mohair for the last cold snap in Atlanta",
+    "note": "Atlanta was never built for cold. When the power died and the last ice storm locked the city, the furs came out: Buckhead minks, church mothers' fox collars, the fur vault's whole summer stock and the shag rug from Grandma's den. Mink, fox, rabbit, mohair and shearling, dyed bruise violet, bubblegum and blood, worn by messengers who refuse to freeze plainly.",
+    "palette": [
+      [
+        0.08,
+        0.08,
+        0.09
+      ],
+      [
+        0.9,
+        0.89,
+        0.86
+      ],
+      [
+        0.32,
+        0.2,
+        0.12
+      ],
+      [
+        0.44,
+        0.24,
+        0.6
+      ],
+      [
+        0.9,
+        0.48,
+        0.66
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "fs_package_store_bear",
+      "name": "Package Store Bear",
+      "collection": "FUR SEASON",
+      "rarity": 0,
+      "price": 200,
+      "story": "Guards the last lit package store in Zone 6 in a teddy coat three sizes up. The horde thinks he's the mascot.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.66,
+        0.5,
+        0.32
+      ],
+      "bottom": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "shoes": [
+        0.72,
+        0.56,
+        0.32
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "fur",
+      "accessories": [
+        "beanie",
+        "shades",
+        "chain",
+        "holster",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "coat",
+        "bottom": "cargo",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "fur",
+        "bottom": "canvas"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black pullover hoodie, drawcords out",
+        "outer": "honey faux-fur teddy coat, knee length, notch lapels",
+        "bottom": "black canvas cargos, thigh pockets",
+        "shoes": "wheat nubuck combat boots, black laces",
+        "accessories": "black beanie, shades, curb chain, stake holster, cut-off gloves"
+      }
+    },
+    {
+      "id": "fs_avocado_shag",
+      "name": "Avocado Shag",
+      "collection": "FUR SEASON",
+      "rarity": 0,
+      "price": 250,
+      "story": "Cut a head-hole in the shag rug from Grandma's Collier Heights den. Still smells like pound cake and kerosene.",
+      "top": [
+        0.3,
+        0.19,
+        0.12
+      ],
+      "outer": [
+        0.44,
+        0.46,
+        0.16
+      ],
+      "bottom": [
+        0.32,
+        0.42,
+        0.58
+      ],
+      "shoes": [
+        0.5,
+        0.28,
+        0.14
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.64,
+        0.54,
+        0.38
+      ],
+      "finish": "fur",
+      "accessories": [
+        "durag",
+        "shades",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "cape",
+        "bottom": "flare",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "fur",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "chocolate rib turtleneck",
+        "outer": "avocado shag-rug poncho, jute backing for a collar",
+        "bottom": "mid-wash flared jeans over the boot",
+        "shoes": "cognac square-toe boots",
+        "accessories": "jute-tan durag, gold-rim shades, gold rope chain, Grandma's rings"
+      }
+    },
+    {
+      "id": "fs_mohair_static",
+      "name": "Mohair Static",
+      "collection": "FUR SEASON",
+      "rarity": 0,
+      "price": 300,
+      "story": "Crackles with blue sparks every time she moves in the dry cold. In the blackout, the other runners steer by her.",
+      "top": [
+        0.22,
+        0.32,
+        0.66
+      ],
+      "outer": null,
+      "bottom": [
+        0.42,
+        0.42,
+        0.44
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.1
+      ],
+      "finish": "knit",
+      "accessories": [
+        "beanie",
+        "chain",
+        "safety_pins",
+        "rings"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "none",
+        "bottom": "baggy",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "mohair",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "stripes",
+      "patternOn": "top",
+      "layers": {
+        "top": "hairy cobalt mohair jumper, black bands, long sleeves",
+        "outer": null,
+        "bottom": "grey-wash baggy jeans, gold topstitching",
+        "shoes": "black suede creepers, gum crepe soles",
+        "accessories": "black beanie, ball chain, safety pins up the front, rings"
+      }
+    },
+    {
+      "id": "fs_rabbits_foot",
+      "name": "Rabbit's Foot",
+      "collection": "FUR SEASON",
+      "rarity": 0,
+      "price": 300,
+      "story": "One rabbit's foot is luck, so he wears the whole rabbit, dyed keychain orange. It has gotten him to every dawn so far.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.94,
+        0.48,
+        0.14
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "finish": "fur",
+      "accessories": [
+        "hood_up",
+        "shades",
+        "chain",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "vest",
+        "bottom": "stacked",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "fur",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black heavyweight hoodie, hood up",
+        "outer": "rabbit-fur vest dyed keychain orange, zipped to the throat",
+        "bottom": "black denim stacked over the tongue",
+        "shoes": "white leather high-tops, black laces",
+        "accessories": "black hood up, shades, curb chain, wallet chain, rings"
+      }
+    },
+    {
+      "id": "fs_polar_plunge",
+      "name": "Polar Plunge",
+      "collection": "FUR SEASON",
+      "rarity": 0,
+      "price": 150,
+      "story": "Still does the New Year plunge in Lake Lanier. The drowned town is mostly awake now; she goes in anyway.",
+      "top": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "outer": [
+        0.64,
+        0.8,
+        0.9
+      ],
+      "bottom": [
+        0.72,
+        0.12,
+        0.12
+      ],
+      "shoes": [
+        0.86,
+        0.87,
+        0.88
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.2,
+        0.2,
+        0.23
+      ],
+      "finish": "fur",
+      "accessories": [
+        "beanie",
+        "goggles",
+        "chain",
+        "knee_pads"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "cropped",
+        "bottom": "shorts",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "fur",
+        "bottom": "nylon"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "ribbed white tank, in December, on purpose",
+        "outer": "boxy ice-blue faux-fur jacket cropped at the ribs",
+        "bottom": "red board shorts over charcoal leggings",
+        "shoes": "white mesh runners",
+        "accessories": "charcoal beanie, swim goggles, chain, knee pads"
+      }
+    },
+    {
+      "id": "fs_whiteout",
+      "name": "Whiteout",
+      "collection": "FUR SEASON",
+      "rarity": 0,
+      "price": 350,
+      "story": "White parka, white hood, white night over Candler Park. The horde only finds him when the snow turns red.",
+      "top": [
+        0.22,
+        0.22,
+        0.24
+      ],
+      "outer": [
+        0.86,
+        0.87,
+        0.88
+      ],
+      "bottom": [
+        0.36,
+        0.37,
+        0.4
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.66,
+        0.67,
+        0.7
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "hood_up",
+        "goggles",
+        "gloves",
+        "backpack"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "parka",
+        "bottom": "parachute",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "charcoal waffle thermal",
+        "outer": "snow-white parka, grey fox ruff, flap pockets",
+        "bottom": "storm-grey parachute pants cinched at the ankle",
+        "shoes": "black moto boots, gunmetal buckles",
+        "accessories": "fox-ruffed hood up, ski goggles, padded gloves, backpack"
+      }
+    },
+    {
+      "id": "fs_playing_possum",
+      "name": "Playing Possum",
+      "collection": "FUR SEASON",
+      "rarity": 0,
+      "price": 200,
+      "story": "Learned it from the possums under a Capitol View porch: go stiff, grin wide, and the horde shuffles right on by.",
+      "top": [
+        0.86,
+        0.85,
+        0.82
+      ],
+      "outer": [
+        0.6,
+        0.59,
+        0.56
+      ],
+      "bottom": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "shoes": [
+        0.86,
+        0.62,
+        0.66
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "finish": "fur",
+      "accessories": [
+        "beanie",
+        "shades",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "fur_coat",
+        "bottom": "baggy",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "fur",
+        "bottom": "denim"
+      },
+      "pattern": "distressed",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "bone waffle thermal",
+        "outer": "grizzled grey faux-possum coat, shawl collar, past the knee",
+        "bottom": "black baggy jeans, blown out at the knees",
+        "shoes": "dusty-pink suede sneakers, possum-nose pink",
+        "accessories": "bone beanie, black shades, thin chain, rings"
+      }
+    },
+    {
+      "id": "fs_cold_storage",
+      "name": "Cold Storage",
+      "collection": "FUR SEASON",
+      "rarity": 0,
+      "price": 350,
+      "story": "Kept the city's furs cold every summer for thirty years. Now he rents the vault's dark to vampires by the hour.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.14,
+        0.18,
+        0.32
+      ],
+      "bottom": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "shoes": [
+        0.82,
+        0.8,
+        0.74
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "finish": "fur",
+      "accessories": [
+        "balaclava",
+        "shades",
+        "gloves",
+        "harness"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "shearling",
+        "bottom": "bootcut",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "suede",
+        "bottom": "leather"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black longsleeve",
+        "outer": "midnight-navy suede shearling, snow-white fleece trim",
+        "bottom": "black leather bootcuts",
+        "shoes": "bone-white moto boots, steel buckles",
+        "accessories": "white knit balaclava, shades, freezer gloves, key harness"
+      }
+    },
+    {
+      "id": "fs_bubblegum_blizzard",
+      "name": "Bubblegum Blizzard",
+      "collection": "FUR SEASON",
+      "rarity": 1,
+      "price": 600,
+      "story": "Bubblegum pink in a blizzard on Edgewood Ave. The horde stops to stare, and that's the whole plan.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.92,
+        0.5,
+        0.7
+      ],
+      "bottom": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "shoes": [
+        0.9,
+        0.5,
+        0.68
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "fur",
+      "accessories": [
+        "visor_shades",
+        "cross_pendant",
+        "double_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "bomber",
+        "bottom": "stacked",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "fur",
+        "bottom": "leather"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black heavyweight hoodie, hood down",
+        "outer": "shaggy bubblegum faux-fur bomber, ribbed cuffs and hem",
+        "bottom": "black leather trousers stacked over the boot",
+        "shoes": "bubblegum platform boots, four-inch tread",
+        "accessories": "visor shades, silver cross, two chains, stacked rings"
+      }
+    },
+    {
+      "id": "fs_fox_collar_funeral",
+      "name": "Fox Collar Funeral",
+      "collection": "FUR SEASON",
+      "rarity": 1,
+      "price": 550,
+      "story": "Front row at every homegoing on Auburn Avenue, fox collar up, shades on. Business has never been better.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.2,
+        0.2,
+        0.21
+      ],
+      "shoes": [
+        0.36,
+        0.08,
+        0.1
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.74,
+        0.75,
+        0.78
+      ],
+      "finish": "fur",
+      "accessories": [
+        "fur_collar",
+        "shades",
+        "cross_pendant",
+        "gloves"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "coat",
+        "bottom": "kilt",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "wool",
+        "bottom": "wool"
+      },
+      "pattern": "crosses",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "fine black rib turtleneck",
+        "outer": "knee-length black wool coat, vast silver fox collar",
+        "bottom": "charcoal wool apron-kilt over trousers, silver crosses",
+        "shoes": "oxblood pointed boots, mirror shine",
+        "accessories": "silver fox collar, black shades, gold cross, oxblood kid gloves"
+      }
+    },
+    {
+      "id": "fs_high_stakes",
+      "name": "High Stakes",
+      "collection": "FUR SEASON",
+      "rarity": 1,
+      "price": 750,
+      "story": "Deals the all-night card game in a Peoplestown basement. Buy-in is scrip, the stakes are sharpened. He won the mink.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.58,
+        0.62,
+        0.68
+      ],
+      "bottom": [
+        0.26,
+        0.17,
+        0.11
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.86,
+        0.8,
+        0.68
+      ],
+      "finish": "fur",
+      "accessories": [
+        "shades",
+        "lock_pendant",
+        "rings",
+        "belt",
+        "holster"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "blazer",
+        "bottom": "drop_crotch",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "fur",
+        "bottom": "wool"
+      },
+      "pattern": "stripes",
+      "patternOn": "bottom",
+      "stripe": "chalk",
+      "layers": {
+        "top": "black satin shirt, open two buttons too far",
+        "outer": "silver-blue mink blazer, notch lapels, one gold button",
+        "bottom": "chocolate wool trousers, cream pinstripe, deep drop crotch",
+        "shoes": "black patent square-toe boots",
+        "accessories": "gold-rim shades, gold padlock pendant, rings, belt, stake holster"
+      }
+    },
+    {
+      "id": "fs_mall_walker",
+      "name": "Mall Walker",
+      "collection": "FUR SEASON",
+      "rarity": 1,
+      "price": 500,
+      "story": "Still walks her laps of the dead mall in Morrow at 5AM, mohair zipped to the chin. The horde can't hold her pace.",
+      "top": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "outer": [
+        0.16,
+        0.5,
+        0.52
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.9,
+        0.86,
+        0.76
+      ],
+      "finish": "knit",
+      "accessories": [
+        "visor_shades",
+        "double_chain",
+        "rings",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "track",
+        "bottom": "flare",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "mohair",
+        "bottom": "leather"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "white tee under the zip",
+        "outer": "teal mohair track top, cream stripe down each arm, zipped",
+        "bottom": "black leather flares, long over the shoe",
+        "shoes": "cream leather high-tops, laced to the top",
+        "accessories": "visor shades, two gold chains, rings, gold cuffs"
+      }
+    },
+    {
+      "id": "fs_kudzu_wolf",
+      "name": "Kudzu Wolf",
+      "collection": "FUR SEASON",
+      "rarity": 1,
+      "price": 650,
+      "story": "Kudzu swallowed Grove Park whole. Something howls in there at 3AM, and it's only mostly him.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.5,
+        0.48,
+        0.46
+      ],
+      "bottom": [
+        0.16,
+        0.15,
+        0.16
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.58,
+        0.1,
+        0.1
+      ],
+      "finish": "fur",
+      "accessories": [
+        "hood_up",
+        "bandana",
+        "studded_belt",
+        "leg_straps",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "zip_hoodie",
+        "bottom": "kilt",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "fur",
+        "bottom": "wool"
+      },
+      "pattern": "plaid",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black tee",
+        "outer": "shaggy wolf-grey faux-fur zip hoodie, fur hood",
+        "bottom": "charcoal-and-red tartan kilt over black skinnies",
+        "shoes": "black lace-up combat boots",
+        "accessories": "fur hood up, blood-red bandana, studded belt, leg straps, cut-off gloves"
+      }
+    },
+    {
+      "id": "fs_bridge_freezes_first",
+      "name": "Bridge Freezes First",
+      "collection": "FUR SEASON",
+      "rarity": 1,
+      "price": 800,
+      "story": "Freedom Parkway's overpass iced over at 4AM, like the sign warned. She glides it in latex; the horde goes over the rail.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.17,
+        0.17,
+        0.19
+      ],
+      "shoes": [
+        0.06,
+        0.06,
+        0.07
+      ],
+      "accent": [
+        0.6,
+        0.84,
+        0.96
+      ],
+      "trim": [
+        0.56,
+        0.78,
+        0.9
+      ],
+      "finish": "latex",
+      "accessories": [
+        "visor_shades",
+        "spiked_collar",
+        "rings",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "biker",
+        "bottom": "bootcut",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "fur",
+        "bottom": "latex"
+      },
+      "pattern": "cobweb",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "sheer black mesh top, long sleeves",
+        "outer": "jet mink biker, ice-blue zips, asymmetric front",
+        "bottom": "gloss black latex bootcuts, cracked-ice print",
+        "shoes": "glossy black square-toe boots",
+        "accessories": "ice-blue visor shades, spiked collar, rings, steel cuffs"
+      }
+    },
+    {
+      "id": "fs_atrium_lynx",
+      "name": "Atrium Lynx",
+      "collection": "FUR SEASON",
+      "rarity": 2,
+      "price": 1400,
+      "story": "Holds court in the glass atrium of a dead Peachtree hotel. Room service is whoever walks in.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.82,
+        0.74,
+        0.62
+      ],
+      "bottom": [
+        0.1,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.62,
+        0.5,
+        0.28
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.1,
+        0.08,
+        0.07
+      ],
+      "finish": "fur",
+      "accessories": [
+        "wide_hat",
+        "shades",
+        "choker",
+        "rings",
+        "chain"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "fur_coat",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "fur",
+        "bottom": "velvet"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black fishnet mesh top",
+        "outer": "knee-length lynx, cream flecked with tawny, wide shawl collar",
+        "bottom": "black velvet flares that sweep the floor",
+        "shoes": "gold metallic platform boots",
+        "accessories": "black wide-brim hat, gold-rim shades, choker, rings, chain"
+      }
+    },
+    {
+      "id": "fs_bruised_mink",
+      "name": "Bruised Mink",
+      "collection": "FUR SEASON",
+      "rarity": 2,
+      "price": 1600,
+      "story": "Dyed to match a three-day bruise. In Little Five Points that counts as a compliment.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.44,
+        0.24,
+        0.6
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.66,
+        0.52,
+        0.8
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.1,
+        0.08,
+        0.12
+      ],
+      "finish": "fur",
+      "accessories": [
+        "veil",
+        "choker",
+        "rosary",
+        "rings"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "fur_coat",
+        "bottom": "skinny",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "fur",
+        "bottom": "leather"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black satin camisole",
+        "outer": "calf-length violet mink, deep shawl collar",
+        "bottom": "black leather skinnies",
+        "shoes": "lilac pointed boots",
+        "accessories": "black net veil, velvet choker, jet rosary, silver rings"
+      }
+    },
+    {
+      "id": "fs_hot_stole",
+      "name": "Hot Stole",
+      "collection": "FUR SEASON",
+      "rarity": 2,
+      "price": 1100,
+      "story": "Lifted it off a Lenox window mannequin mid-riot. The store alarm still rings, so technically he's still running.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.9,
+        0.89,
+        0.86
+      ],
+      "bottom": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "shoes": [
+        0.56,
+        0.57,
+        0.6
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.4,
+        0.4,
+        0.42
+      ],
+      "finish": "fur",
+      "accessories": [
+        "ski_mask",
+        "shades",
+        "sling_bag",
+        "gloves",
+        "chain"
+      ],
+      "cut": {
+        "top": "jersey",
+        "outer": "cape",
+        "bottom": "parachute",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "nylon",
+        "outer": "fur",
+        "bottom": "nylon"
+      },
+      "pattern": "camo",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black hockey jersey, grey number",
+        "outer": "arctic fox stole-cape, hooked shut at the throat",
+        "bottom": "black parachute pants, grey city camo",
+        "shoes": "grey trail runners",
+        "accessories": "grey ski mask, gold-rim shades, sling bag, gloves, rope chain"
+      }
+    },
+    {
+      "id": "fs_first_pew_fox",
+      "name": "First Pew Fox",
+      "collection": "FUR SEASON",
+      "rarity": 2,
+      "price": 1250,
+      "story": "The church mothers of West End taught him: fox for weddings, mink for Sunday, and for the horde, both at once.",
+      "top": [
+        0.34,
+        0.08,
+        0.11
+      ],
+      "outer": [
+        0.3,
+        0.19,
+        0.12
+      ],
+      "bottom": [
+        0.34,
+        0.34,
+        0.36
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.74,
+        0.74,
+        0.76
+      ],
+      "finish": "fur",
+      "accessories": [
+        "shades",
+        "fur_collar",
+        "cross_pendant",
+        "rings"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "trench",
+        "bottom": "skinny",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "velvet",
+        "outer": "fur",
+        "bottom": "leather"
+      },
+      "pattern": "snakeskin",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black-cherry velvet shirt, buttoned to the throat",
+        "outer": "belted chocolate mink trench, double-breasted",
+        "bottom": "pewter snakeskin leather skinnies",
+        "shoes": "tall black high-tops, white soles",
+        "accessories": "silver fox collar, black shades, silver cross, rings"
+      }
+    },
+    {
+      "id": "fs_red_wake",
+      "name": "Red Wake",
+      "collection": "FUR SEASON",
+      "rarity": 3,
+      "price": 4200,
+      "story": "Ankle-length fox, dyed in-house. Every vampire inside the Perimeter knows exactly what with.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.56,
+        0.06,
+        0.08
+      ],
+      "bottom": [
+        0.9,
+        0.88,
+        0.86
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.5,
+        0.04,
+        0.06
+      ],
+      "finish": "fur",
+      "accessories": [
+        "crown_thorns",
+        "shades",
+        "cross_pendant",
+        "double_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "duster",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "lace",
+        "outer": "fur",
+        "bottom": "patent"
+      },
+      "pattern": "painted",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black lace mock-neck, sheer at the sleeves",
+        "outer": "ankle-length blood-red fox duster, drags the street",
+        "bottom": "white patent flares, splattered red",
+        "shoes": "black platform boots, five-inch soles",
+        "accessories": "silver thorn crown, silver-rim shades, cross, two chains, rings"
+      }
+    },
+    {
+      "id": "fs_estate_sale",
+      "name": "Estate Sale",
+      "collection": "FUR SEASON",
+      "rarity": 3,
+      "price": 5000,
+      "story": "Every fur from every dead closet in Buckhead, cut into bands and sewn into one coat. He wears the whole zip code.",
+      "top": [
+        0.74,
+        0.58,
+        0.28
+      ],
+      "outer": [
+        0.16,
+        0.12,
+        0.09
+      ],
+      "bottom": [
+        0.8,
+        0.75,
+        0.64
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.76,
+        0.62,
+        0.42
+      ],
+      "finish": "fur",
+      "accessories": [
+        "shades",
+        "cape_clasp",
+        "double_chain",
+        "rings",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "fur_coat",
+        "bottom": "stacked",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "mohair",
+        "outer": "fur",
+        "bottom": "leather"
+      },
+      "pattern": "stripes",
+      "patternOn": "outer",
+      "layers": {
+        "top": "old-gold mohair knit, fuzzy at the cuffs",
+        "outer": "shin-length sable worked in bands of golden mink, shawl collar",
+        "bottom": "bone leather trousers, stacked in soft rings",
+        "shoes": "tall black high-tops, golden laces",
+        "accessories": "gold-rim shades, gold crest clasp, two gold chains, rings, cuffs"
+      },
+      "stripe": "hoop"
+    }
+  ]
+}

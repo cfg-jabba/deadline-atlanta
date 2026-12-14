@@ -1,0 +1,1340 @@
+{
+  "wing": {
+    "id": "tw",
+    "name": "TECHWEAR",
+    "subtitle": "Matte shells and acid seams for the long run to dawn",
+    "note": "Techwear is what the messengers sewed once the city stopped making anything: matte shells, taped seams, a buckle for every fear. Every piece in this room does one job on the run to dawn, keeping out rain, heat, pollen, daylight or teeth, and not one of them was ever meant to look humble.",
+    "palette": [
+      [
+        0.07,
+        0.07,
+        0.08
+      ],
+      [
+        0.4,
+        0.42,
+        0.45
+      ],
+      [
+        0.62,
+        0.92,
+        0.15
+      ],
+      [
+        0.52,
+        0.82,
+        0.92
+      ],
+      [
+        0.48,
+        0.22,
+        0.85
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "tw_no_service",
+      "name": "No Service",
+      "collection": "TECHWEAR",
+      "rarity": 0,
+      "price": 300,
+      "story": "Every cell tower from Vine City to Decatur went dark. His acid-green seams are the last signal still broadcasting.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.21,
+        0.22,
+        0.23
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.62,
+        0.92,
+        0.15
+      ],
+      "trim": [
+        0.62,
+        0.92,
+        0.15
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "balaclava",
+        "sling_bag",
+        "chain",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "parka",
+        "bottom": "cargo",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black grid-fleece thermal, thumbhole cuffs",
+        "outer": "black shell parka, pile-lined hood, acid-green taped seams",
+        "bottom": "graphite ripstop cargo joggers, cinched ankles",
+        "shoes": "black trail runners on bone lugged soles",
+        "accessories": "balaclava, sling bag, anodised chain, fingerless gloves"
+      }
+    },
+    {
+      "id": "tw_brakeless",
+      "name": "Brakeless",
+      "collection": "TECHWEAR",
+      "rarity": 0,
+      "price": 250,
+      "story": "Ten years brakeless on a fixed gear down Ponce. Stopping was never part of the plan, and now it's fatal.",
+      "top": [
+        0.88,
+        0.89,
+        0.9
+      ],
+      "outer": null,
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.62,
+        0.92,
+        0.15
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "mesh",
+      "accessories": [
+        "cap",
+        "sling_bag",
+        "belt_chain",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "none",
+        "bottom": "shorts",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": null,
+        "bottom": "nylon"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "NO BRAKES",
+      "print2": "DELIVER OR DIE",
+      "motif": "skull",
+      "layers": {
+        "top": "white mesh cycling top, NO BRAKES over a skull",
+        "outer": null,
+        "bottom": "black nylon cut-offs over black cycling tights",
+        "shoes": "acid-green skate shoes with toe straps",
+        "accessories": "black cycling cap, messenger bag, U-lock chain, track mitts"
+      }
+    },
+    {
+      "id": "tw_dead_drop",
+      "name": "Dead Drop",
+      "collection": "TECHWEAR",
+      "rarity": 0,
+      "price": 200,
+      "story": "Package says DO NOT OPEN. Recipient's been dead since Tuesday. Scrip is scrip, so he delivers.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "bottom": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "shoes": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "accent": [
+        0.52,
+        0.82,
+        0.92
+      ],
+      "trim": [
+        0.52,
+        0.82,
+        0.92
+      ],
+      "finish": "knit",
+      "accessories": [
+        "headphones",
+        "bandana",
+        "backpack",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "zip_hoodie",
+        "bottom": "drop_crotch",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "knit",
+        "bottom": "nylon"
+      },
+      "pattern": "painted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black heavyweight tee, boxy and long",
+        "outer": "charcoal bonded-fleece zip hoodie, ice-blue paint spatter",
+        "bottom": "black drop-crotch joggers with zipped ankles",
+        "shoes": "ice-white low sneakers on clear soles",
+        "accessories": "headphones, red bandana, roll-top pack, wallet chain"
+      }
+    },
+    {
+      "id": "tw_extraction_window",
+      "name": "Extraction Window",
+      "collection": "TECHWEAR",
+      "rarity": 0,
+      "price": 350,
+      "story": "The extraction bird holds over a Midtown helipad at 5:59AM for sixty seconds. He's never missed it. Never been early.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.95,
+        0.45,
+        0.1
+      ],
+      "bottom": [
+        0.2,
+        0.21,
+        0.22
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "headphones",
+        "visor_shades",
+        "sling_bag",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "vest",
+        "bottom": "cargo",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "canvas"
+      },
+      "pattern": "reflective",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black hoodie, hood down",
+        "outer": "signal-orange landing vest, reflective bands",
+        "bottom": "graphite canvas cargos, cinched at the ankle",
+        "shoes": "black runners on bone soles",
+        "accessories": "comms headset, visor shades, sling bag, black mitts"
+      }
+    },
+    {
+      "id": "tw_brutalist_summer",
+      "name": "Brutalist Summer",
+      "collection": "TECHWEAR",
+      "rarity": 0,
+      "price": 150,
+      "story": "July among the concrete towers downtown: no power, too many teeth. Wear mesh, carry a stake, keep moving.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.52,
+        0.52,
+        0.49
+      ],
+      "bottom": [
+        0.22,
+        0.22,
+        0.23
+      ],
+      "shoes": [
+        0.6,
+        0.6,
+        0.57
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "finish": "mesh",
+      "accessories": [
+        "cap",
+        "goggles",
+        "holster",
+        "leg_straps"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "vest",
+        "bottom": "shorts",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "camo",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black open-mesh longsleeve with thumb loops",
+        "outer": "stone utility vest in concrete camo, cargo pockets",
+        "bottom": "graphite long shorts over black running tights",
+        "shoes": "stone-grey trail runners, toggle laces",
+        "accessories": "six-panel cap, smoked goggles, stake holster, leg straps"
+      }
+    },
+    {
+      "id": "tw_canopy",
+      "name": "Canopy",
+      "collection": "TECHWEAR",
+      "rarity": 0,
+      "price": 300,
+      "story": "The last supply drop missed Centennial Park and snagged an English Ave steeple. She cut the canopy into pants.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.84,
+        0.82,
+        0.76
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.95,
+        0.42,
+        0.08
+      ],
+      "trim": [
+        0.95,
+        0.42,
+        0.08
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "beanie",
+        "goggles",
+        "lanyard",
+        "belt"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "flight",
+        "bottom": "parachute",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black ribbed tank",
+        "outer": "black nylon flight jacket off the drop crate, orange lining",
+        "bottom": "bone parachute pants cut from the drop canopy",
+        "shoes": "black combat boots laced with shroud cord",
+        "accessories": "black beanie, smoked goggles, drop tag lanyard, web belt"
+      }
+    },
+    {
+      "id": "tw_night_bus_saint",
+      "name": "Night Bus Saint",
+      "collection": "TECHWEAR",
+      "rarity": 0,
+      "price": 200,
+      "story": "Sewed reflective crosses on his shell so the night bus would see him. The night bus stopped in May.",
+      "top": [
+        0.84,
+        0.84,
+        0.82
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.46,
+        0.48,
+        0.5
+      ],
+      "shoes": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "accent": [
+        0.52,
+        0.82,
+        0.92
+      ],
+      "trim": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "hood_up",
+        "shades",
+        "rosary",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "trucker",
+        "bottom": "baggy",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "crosses",
+      "patternOn": "outer",
+      "layers": {
+        "top": "bone-white heavyweight hoodie",
+        "outer": "black nylon coach jacket, reflective crosses up the front",
+        "bottom": "light grey wide nylon trousers, toggle hems",
+        "shoes": "black runners on bone soles",
+        "accessories": "bone hood up, wraparound shades, pale rosary, wallet chain"
+      }
+    },
+    {
+      "id": "tw_refinery_weather",
+      "name": "Refinery Weather",
+      "collection": "TECHWEAR",
+      "rarity": 0,
+      "price": 250,
+      "story": "The rain fell green the week the Doraville tank farm burned. He quit hiding from it and started matching it.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.58,
+        0.86,
+        0.14
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.62,
+        0.92,
+        0.15
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "ski_mask",
+        "goggles",
+        "harness",
+        "gloves"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "bomber",
+        "bottom": "stacked",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "distressed",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black ribbed longsleeve with thumbholes",
+        "outer": "acid-green nylon bomber, rain-burned holes",
+        "bottom": "black nylon trousers stacked over the high-tops",
+        "shoes": "acid-green high-tops, laced to the top",
+        "accessories": "ski mask, smoked goggles, chest harness, black nitrile gloves"
+      }
+    },
+    {
+      "id": "tw_siren_test",
+      "name": "Siren Test",
+      "collection": "TECHWEAR",
+      "rarity": 1,
+      "price": 650,
+      "story": "The tornado sirens on the Westside still wail at 3AM with no storm. The horde turns to listen. That's when she runs.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.34,
+        0.37,
+        0.41
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "accent": [
+        0.88,
+        0.16,
+        0.12
+      ],
+      "trim": [
+        0.9,
+        0.82,
+        0.2
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "headphones",
+        "shades",
+        "belt",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "track",
+        "bottom": "bootcut",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "nylon",
+        "bottom": "canvas"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "print": "TAKE COVER",
+      "print2": "THIS IS ONLY A TEST",
+      "motif": "none",
+      "layers": {
+        "top": "black merino turtleneck",
+        "outer": "storm-slate anorak, yellow piped sleeves, TAKE COVER print",
+        "bottom": "black coated-canvas bootcut trousers",
+        "shoes": "bone combat boots, black laces",
+        "accessories": "ear defenders, red-rim shades, web belt, black mitts"
+      }
+    },
+    {
+      "id": "tw_bunker_rave",
+      "name": "Bunker Rave",
+      "collection": "TECHWEAR",
+      "rarity": 1,
+      "price": 550,
+      "story": "The rave in a bank vault under Castleberry Hill never stopped. Nobody upstairs is left to file a noise complaint.",
+      "top": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "outer": null,
+      "bottom": [
+        0.48,
+        0.22,
+        0.85
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.62,
+        0.92,
+        0.15
+      ],
+      "finish": "latex",
+      "accessories": [
+        "respirator",
+        "choker",
+        "wrist_cuffs",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "none",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "latex",
+        "outer": null,
+        "bottom": "nylon"
+      },
+      "pattern": "stripes",
+      "patternOn": "bottom",
+      "stripe": "side",
+      "layers": {
+        "top": "black latex tank, high shine",
+        "outer": null,
+        "bottom": "UV-violet nylon flares, acid-green side stripes",
+        "shoes": "black platform boots, triple buckles",
+        "accessories": "acid-filter respirator, choker, cuffs, wallet chain, rings"
+      }
+    },
+    {
+      "id": "tw_one_bar_left",
+      "name": "One Bar Left",
+      "collection": "TECHWEAR",
+      "rarity": 1,
+      "price": 450,
+      "story": "Heated jacket, one battery left: warmth or the flashlight. The horde on Memorial Drive is very patient.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "bottom": [
+        0.32,
+        0.33,
+        0.35
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.52,
+        0.82,
+        0.92
+      ],
+      "trim": [
+        0.52,
+        0.82,
+        0.92
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "beanie",
+        "scarf",
+        "backpack",
+        "belt"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "puffer",
+        "bottom": "kilt",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "washed-black waffle thermal",
+        "outer": "matte black heated puffer, ice-blue glowing baffles",
+        "bottom": "gunmetal nylon apron kilt over black joggers",
+        "shoes": "black moto boots with buckled shafts",
+        "accessories": "rib beanie, long scarf, battery pack, web belt"
+      }
+    },
+    {
+      "id": "tw_rope_access",
+      "name": "Rope Access",
+      "collection": "TECHWEAR",
+      "rarity": 1,
+      "price": 750,
+      "story": "Washed tower glass downtown on ropes before the fall. Now he drops floor to floor outside, where the horde can't follow.",
+      "top": [
+        0.24,
+        0.25,
+        0.27
+      ],
+      "outer": null,
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.62,
+        0.6,
+        0.55
+      ],
+      "accent": [
+        0.95,
+        0.5,
+        0.12
+      ],
+      "trim": [
+        0.95,
+        0.5,
+        0.12
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "beanie",
+        "gloves",
+        "harness",
+        "leg_straps",
+        "knee_pads"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "none",
+        "bottom": "drop_crotch",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "nylon",
+        "outer": null,
+        "bottom": "canvas"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "graphite softshell longsleeve, taped seams",
+        "outer": null,
+        "bottom": "black canvas climbing pants, gusseted crotch",
+        "shoes": "stone high-tops with sticky rubber soles",
+        "accessories": "graphite beanie, black gloves, harness, leg loops, knee pads"
+      }
+    },
+    {
+      "id": "tw_pollen_count",
+      "name": "Pollen Count",
+      "collection": "TECHWEAR",
+      "rarity": 1,
+      "price": 400,
+      "story": "Every March the pines dust Atlanta yellow. This year it settled on the dead too, so the respirator never comes off.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.86,
+        0.74,
+        0.22
+      ],
+      "bottom": [
+        0.22,
+        0.22,
+        0.23
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.86,
+        0.74,
+        0.22
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "bucket_hat",
+        "respirator",
+        "sling_bag",
+        "gloves"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "cropped",
+        "bottom": "parachute",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "painted",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black hoodie under the shell",
+        "outer": "boxy pollen-yellow ripstop shell",
+        "bottom": "graphite parachute pants dusted pollen-yellow",
+        "shoes": "black trail runners on bone soles",
+        "accessories": "yellow bucket hat, twin-filter respirator, sling, gloves"
+      }
+    },
+    {
+      "id": "tw_dead_reckoning",
+      "name": "Dead Reckoning",
+      "collection": "TECHWEAR",
+      "rarity": 1,
+      "price": 800,
+      "story": "The satellites went dark in week two. She steers by the water towers on Howell Mill and the fires she knows by name.",
+      "top": [
+        0.12,
+        0.13,
+        0.17
+      ],
+      "outer": [
+        0.1,
+        0.13,
+        0.22
+      ],
+      "bottom": [
+        0.64,
+        0.58,
+        0.46
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.82,
+        0.64,
+        0.3
+      ],
+      "trim": [
+        0.62,
+        0.6,
+        0.55
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "beanie",
+        "goggles",
+        "lanyard",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "trench",
+        "bottom": "stacked",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "nylon",
+        "bottom": "canvas"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "ink rib-knit watch sweater",
+        "outer": "ink-navy bonded nylon trench, storm flap",
+        "bottom": "sand canvas trousers, stacked",
+        "shoes": "black combat boots, brass eyelets",
+        "accessories": "stone watch cap, brass goggles, compass card, rings, belt"
+      }
+    },
+    {
+      "id": "tw_blacklight_district",
+      "name": "Blacklight District",
+      "collection": "TECHWEAR",
+      "rarity": 2,
+      "price": 1500,
+      "story": "Under the blacklight, every bloodstain on Edgewood Avenue glows. So does she.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.42,
+        0.2,
+        0.78
+      ],
+      "bottom": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "shoes": [
+        0.55,
+        0.85,
+        0.15
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.62,
+        0.92,
+        0.15
+      ],
+      "finish": "latex",
+      "accessories": [
+        "wide_hat",
+        "visor_shades",
+        "choker",
+        "gloves"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "trench",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "latex",
+        "bottom": "patent"
+      },
+      "pattern": "cobweb",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black mesh shirt, collar up",
+        "outer": "UV-violet latex trench, glow-green cobweb print",
+        "bottom": "black patent flares with split hems",
+        "shoes": "acid-green platform boots on five-inch soles",
+        "accessories": "acid-green wide hat, silver visor, choker, black opera gloves"
+      }
+    },
+    {
+      "id": "tw_flood_season",
+      "name": "Flood Season",
+      "collection": "TECHWEAR",
+      "rarity": 2,
+      "price": 1100,
+      "story": "The Gulch flooded in the June storms. He walks it anyway, under the viaducts: ankle-deep, coat dry, never alone.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.34,
+        0.35,
+        0.36
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "hood_up",
+        "gas_mask",
+        "backpack",
+        "knee_pads"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "duster",
+        "bottom": "cargo",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "reflective",
+      "patternOn": "all",
+      "layers": {
+        "top": "black dry-knit longsleeve",
+        "outer": "ankle-length rubberised rain duster, reflective taping",
+        "bottom": "concrete-grey cargo pants, reflective strips",
+        "shoes": "black waterproof combat boots, sealed seams",
+        "accessories": "hood up, twin-filter gas mask, dry-bag pack, knee pads"
+      }
+    },
+    {
+      "id": "tw_nine_finger_toll",
+      "name": "Nine Finger Toll",
+      "collection": "TECHWEAR",
+      "rarity": 2,
+      "price": 1800,
+      "story": "Somebody reopened the old toll plaza on Georgia 400. One scrip or one finger. He had a bad week in April.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.6,
+        0.65,
+        0.7
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.52,
+        0.82,
+        0.92
+      ],
+      "trim": [
+        0.52,
+        0.82,
+        0.92
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "goggles",
+        "gloves",
+        "double_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "biker",
+        "bottom": "skinny",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "stripes",
+      "patternOn": "outer",
+      "stripe": "sleeve",
+      "layers": {
+        "top": "black mesh base layer",
+        "outer": "armoured ballistic-nylon moto jacket, ice-blue sleeve stripes",
+        "bottom": "ice-grey armoured skinny trousers, knee panels",
+        "shoes": "black moto boots with steel shin plates",
+        "accessories": "goggles, moto gloves, two chains, rings on nine fingers"
+      }
+    },
+    {
+      "id": "tw_room_temperature",
+      "name": "Room Temperature",
+      "collection": "TECHWEAR",
+      "rarity": 2,
+      "price": 1300,
+      "story": "The dead hunt by body heat. Her cloak runs at room temperature, so in the dark she reads as furniture.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.66,
+        0.62,
+        0.55
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.36,
+        0.37,
+        0.39
+      ],
+      "accent": [
+        0.52,
+        0.82,
+        0.92
+      ],
+      "trim": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "hood_up",
+        "visor_shades",
+        "gloves",
+        "cape_clasp"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "cape",
+        "bottom": "skinny",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black mesh turtleneck",
+        "outer": "plaster-grey thermal cloak, gunmetal lining, pointed hood",
+        "bottom": "black nylon skinny trousers",
+        "shoes": "graphite square-toe boots",
+        "accessories": "hood up, ice-rimmed visor, black gloves, ice-blue clasps"
+      }
+    },
+    {
+      "id": "tw_daylight_saving",
+      "name": "Daylight Saving",
+      "collection": "TECHWEAR",
+      "rarity": 3,
+      "price": 4800,
+      "story": "Sealed head to heel, not an inch of skin. The only runner still out after dawn, and every vampire wants her size.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.74,
+        0.76,
+        0.8
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.62,
+        0.64,
+        0.68
+      ],
+      "accent": [
+        0.92,
+        0.7,
+        0.25
+      ],
+      "trim": [
+        0.9,
+        0.68,
+        0.22
+      ],
+      "finish": "latex",
+      "accessories": [
+        "hood_up",
+        "gas_mask",
+        "gloves",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "trench",
+        "bottom": "stacked",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "latex",
+        "outer": "latex",
+        "bottom": "latex"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black latex turtleneck, sealed at the throat",
+        "outer": "aluminised silver trench, gold heat-quilting, sealed hood",
+        "bottom": "black latex trousers, stacked and taped at the boot",
+        "shoes": "silver platform boots, welded seams",
+        "accessories": "hood up, gold-lens gas mask, sealed black gloves, gold cuffs"
+      }
+    },
+    {
+      "id": "tw_static_crown",
+      "name": "Static Crown",
+      "collection": "TECHWEAR",
+      "rarity": 3,
+      "price": 4200,
+      "story": "Crowned in every antenna off the Peachtree Spire, still listening for a broadcast from anywhere else.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.3,
+        0.31,
+        0.34
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.3,
+        0.31,
+        0.33
+      ],
+      "accent": [
+        0.62,
+        0.92,
+        0.15
+      ],
+      "trim": [
+        0.62,
+        0.92,
+        0.15
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "crown_thorns",
+        "gas_mask",
+        "backpack",
+        "wrist_cuffs",
+        "leg_straps"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "vest",
+        "bottom": "kilt",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "latex",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black latex longsleeve, sleeves past the knuckles",
+        "outer": "gunmetal radio vest printed CQ CQ CQ in acid green",
+        "bottom": "black nylon apron kilt over drop-crotch pants",
+        "shoes": "gunmetal platform boots, tread like tank tracks",
+        "accessories": "bent-antenna crown, gas mask, radio pack, cuffs, leg straps"
+      },
+      "print": "CQ CQ CQ",
+      "print2": "CALLING ANY STATION",
+      "motif": "none"
+    }
+  ]
+}

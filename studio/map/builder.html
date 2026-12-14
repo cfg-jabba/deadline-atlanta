@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<title>DEADLINE: ATLANTA · map builder</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { --bg: #0d0a0a; --panel: #151010; --line: #3a2a27; --ink: #e6ddd4; --dim: #9a8c82; --red: #d8452e; --gold: #e0b24a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 13px/1.35 "Barlow Condensed", "Arial Narrow", Arial, sans-serif; overflow: hidden; }
+  #app { display: grid; grid-template-columns: 210px 1fr 300px; height: 100vh; }
+  aside { background: var(--panel); border-right: 1px solid var(--line); overflow-y: auto; padding: 10px; }
+  aside#right { border-right: 0; border-left: 1px solid var(--line); }
+  h1 { font-size: 15px; letter-spacing: .14em; margin: 0 0 2px; } h1 b { color: var(--red); }
+  h2 { font-size: 11px; letter-spacing: .16em; color: var(--dim); margin: 14px 0 6px; text-transform: uppercase; border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+  .sub { color: var(--dim); font-size: 11px; }
+  button, select, input, textarea { font: inherit; color: var(--ink); background: #1e1716; border: 1px solid var(--line); padding: 3px 6px; }
+  button { cursor: pointer; text-transform: uppercase; letter-spacing: .06em; font-size: 11px; }
+  button:hover { border-color: var(--red); } button.on { background: var(--red); border-color: var(--red); color: #fff; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; } .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; }
+  label.chk { display: flex; gap: 6px; align-items: center; padding: 1px 0; cursor: pointer; }
+  main { position: relative; overflow: hidden; }
+  canvas#map { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; }
+  #status { position: absolute; left: 8px; bottom: 6px; background: rgba(10, 7, 7, .85); padding: 3px 8px; border-left: 2px solid var(--red); pointer-events: none; }
+  #busy { position: absolute; right: 8px; top: 6px; color: var(--gold); display: none; }
+  .field { display: grid; grid-template-columns: 70px 1fr; gap: 4px; align-items: center; margin: 3px 0; }
+  .field span { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; }
+  .field input, .field select, .field textarea { width: 100%; }
+  textarea { resize: vertical; min-height: 44px; font-family: Consolas, monospace; font-size: 11px; }
+  .issue { padding: 3px 6px; margin: 2px 0; border-left: 2px solid var(--gold); background: #1a1312; font-size: 12px; }
+  .issue.bad { border-color: var(--red); } .issue.ok { border-color: #4caf6a; }
+  .route li { margin: 1px 0; } .route { padding-left: 18px; margin: 4px 0; }
+  .stat { display: flex; justify-content: space-between; font-size: 12px; } .stat b { color: #fff; font-weight: 600; }
+  a { color: var(--gold); }
+  kbd { background: #241b1a; border: 1px solid var(--line); padding: 0 4px; font-size: 10px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside id="left">
+    <h1>MAP <b>BUILDER</b></h1>
+    <div class="sub">DEADLINE: ATLANTA · city layout</div>
+    <h2>Map</h2>
+    <div class="grid2">
+      <select id="mapSel" title="maps in game/assets/maps"></select><button id="loadBtn">Load</button>
+      <button id="saveBtn" title="write the JSON to game/assets/maps">Save…</button><button id="dlBtn">Download</button>
+      <button id="playBtn" title="play this layout in the game (draft)">Play draft</button><button id="viewBtn" title="3D preview with the game engine">3D view</button>
+    </div>
+    <div class="field" style="margin-top:6px"><span>Seed</span><input id="seed" type="number" value="7"></div>
+    <div class="grid2"><button id="reseed">New seed</button><button id="regen">Regenerate</button></div>
+    <h2>Tools</h2>
+    <div class="grid2" id="tools"></div>
+    <div class="field" id="kindRow"><span>Kind</span><select id="kindSel"></select></div>
+    <div class="sub" style="margin-top:4px">Drag to move · corner handles resize · <kbd>Alt</kbd>+click a road adds a point · <kbd>Del</kbd> deletes · <kbd>Ctrl</kbd>+<kbd>Z</kbd>/<kbd>Y</kbd> undo/redo · <kbd>Ctrl</kbd>+<kbd>D</kbd> duplicate · right-drag or space-drag pans · wheel zooms · <kbd>Enter</kbd> ends a road</div>
+    <h2>Layers</h2>
+    <div id="layers"></div>
+    <h2>View</h2>
+    <label class="chk"><input type="checkbox" id="showCity" checked> generated city</label>
+    <label class="chk"><input type="checkbox" id="showRoute" checked> run route</label>
+    <label class="chk"><input type="checkbox" id="showDanger"> danger heat</label>
+    <label class="chk"><input type="checkbox" id="showReach"> unreachable ground</label>
+  </aside>
+  <main>
+    <canvas id="map"></canvas>
+    <div id="status">ready</div>
+    <div id="busy">generating…</div>
+  </main>
+  <aside id="right">
+    <h2 style="margin-top:0">Selection</h2>
+    <div id="props"><div class="sub">Nothing selected. Click a district, road, area, landmark or marker.</div></div>
+    <h2>Check</h2>
+    <div id="check"></div>
+    <h2>Run route</h2>
+    <ol class="route" id="route"></ol>
+    <h2>City</h2>
+    <div id="stats"></div>
+    <h2>Bot test</h2>
+    <div class="grid2"><button id="botBtn">Run 3 seeds</button><input id="botSeeds" value="3,7,21" title="seeds"></div>
+    <div id="bot" class="sub" style="margin-top:4px"></div>
+  </aside>
+</div>
+<script type="module">
+// The builder edits game/assets/maps/*.json and previews it with the game's own generator (world.js), so what you see
+// here is what ships. Data model: { size, districts[], roads[], freeway[], rails[], areas[], landmarks[], markers[] }.
+import * as WM from '../../game/src/world.js';
+await WM.worldReady;
+const $ = (id) => document.getElementById(id), cv = $('map'), ctx = cv.getContext('2d');
+const LAYERS = ['districts', 'areas', 'landmarks', 'roads', 'freeway', 'rails', 'markers'];
+const KINDS = {
+  districts: [], roads: ['avenue', 'street', 'lane', 'alley', 'highway'], freeway: [], rails: ['marta', 'freight'],
+  areas: ['park', 'plaza', 'spireplaza', 'kudzu', 'parking', 'cemetery', 'heli', 'construction', 'court', 'gas', 'railyard', 'tankfarm'],
+  landmarks: ['spire', 'station', 'ferris', 'stadium', 'mill', 'theatre', 'mall', 'church', 'annex', 'watertower'],
+  markers: ['start', 'gear', 'machine', 'box', 'relay', 'survivor', 'safe', 'danger'],
+};
+const MCOL = { start: '#5ce08a', gear: '#ffd23a', machine: '#5ab4ff', box: '#f2c14e', relay: '#ff4a3a', survivor: '#c08cff', safe: '#4ad1c5', danger: '#ff2a55' };
+const ACOL = { park: '#3f6a34', plaza: '#8a8070', spireplaza: '#b09048', kudzu: '#2f6a2a', parking: '#555', cemetery: '#4c5a40', heli: '#9a5a30', construction: '#a08030', court: '#9a4c2e', gas: '#c06020', railyard: '#6a5a50', tankfarm: '#8a8a80' };
+const ROLE_COL = { near: '#7dff9a', open: '#ffd23a', drill: '#ff9a2a', hot: '#ff4a2a', arena: '#ff2a8a' };
+let data = null, world = null, bg = null, sel = null, tool = 'select', addKind = {}, undo = [], redo = [], genTimer = 0, roadDraft = null;
+const vis = Object.fromEntries(LAYERS.map((l) => [l, true]));
+const view = { s: 2, ox: 20, oy: 20 };
+const status = (t) => $('status').textContent = t;
+
+// ------------------------------------------------------------------------- load / save
+async function listMaps() {
+  const sel = $('mapSel'); sel.innerHTML = '';
+  let names = ['atlanta'];
+  try { const html = await (await fetch('../../game/assets/maps/', { cache: 'no-store' })).text(); const m = [...html.matchAll(/href="([^"]+)\.json"/g)].map((x) => decodeURIComponent(x[1])); if (m.length) names = m; } catch (e) { }
+  if (localStorage.getItem('deadline_map_draft')) names.unshift('draft');
+  for (const n of names) { const o = document.createElement('option'); o.value = o.textContent = n; sel.appendChild(o); }
+  sel.value = names.includes('atlanta') ? 'atlanta' : names[0];
+}
+async function loadMap(name) {
+  let m = null;
+  if (name === 'draft') { try { m = JSON.parse(localStorage.getItem('deadline_map_draft')); } catch (e) { } }
+  else m = await WM.fetchMap(name);
+  if (!m) { status('could not load ' + name); return; }
+  data = m; for (const l of LAYERS) data[l] = data[l] || [];
+  undo = []; redo = []; sel = null; fit(); regen(true); showProps();
+  status('loaded ' + name + ' · ' + LAYERS.map((l) => data[l].length + ' ' + l).join(' · '));
+}
+const json = () => JSON.stringify(data, null, 1).replace(/\[\s+(-?[\d.]+),\s+(-?[\d.]+)\s+\]/g, '[$1, $2]').replace(/\[\s+(-?[\d.]+),\s+(-?[\d.]+),\s+(-?[\d.]+),\s+(-?[\d.]+)\s+\]/g, '[$1, $2, $3, $4]');
+$('loadBtn').onclick = () => loadMap($('mapSel').value);
+$('dlBtn').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([json()], { type: 'application/json' })); a.download = (data.id || 'map') + '.json'; a.click(); };
+$('saveBtn').onclick = async () => {
+  saveDraft();
+  if (window.showSaveFilePicker) {
+    try {
+      const h = await showSaveFilePicker({ suggestedName: (data.id || 'atlanta') + '.json', types: [{ description: 'DEADLINE map', accept: { 'application/json': ['.json'] } }] });
+      const w = await h.createWritable(); await w.write(json()); await w.close(); status('saved ' + h.name + ' (pick game/assets/maps to ship it)'); return;
+    } catch (e) { if (e.name === 'AbortError') return; }
+  }
+  $('dlBtn').onclick(); status('downloaded: put it in game/assets/maps/');
+};
+function saveDraft() { localStorage.setItem('deadline_map_draft', JSON.stringify(data)); }
+$('playBtn').onclick = () => { saveDraft(); open('../../game/?map=draft&mute=1', '_blank'); };
+$('viewBtn').onclick = () => { saveDraft(); const c = screenToWorld(cv.clientWidth / 2, cv.clientHeight / 2); open(`view.html?map=draft&seed=${$('seed').value}&x=${c[0] | 0}&z=${c[1] | 0}&dist=90`, '_blank'); };
+$('reseed').onclick = () => { $('seed').value = (Math.random() * 1e6) | 0; regen(true); };
+$('regen').onclick = () => regen(true); $('seed').onchange = () => regen(true);
+
+// ------------------------------------------------------------------------- generation preview (the game's generator)
+function regen(now) {
+  clearTimeout(genTimer); $('busy').style.display = 'block';
+  genTimer = setTimeout(() => {
+    const t0 = performance.now();
+    try { world = new WM.World(+$('seed').value || 1, data); bg = makeBG(world); } catch (e) { console.error(e); status('generator error: ' + e.message); }
+    $('busy').style.display = 'none'; report(); draw(); status(`generated in ${(performance.now() - t0) | 0} ms`);
+  }, now ? 0 : 350);
+}
+function makeBG(w) {
+  const g = w.paintGround(document), c = document.createElement('canvas'); c.width = c.height = g.width; const x = c.getContext('2d'), k = g.width / WM.W;
+  x.drawImage(g, 0, 0);
+  for (const b of w.buildings) {
+    const hk = Math.min(1, b.h / 60), base = b === w.meridianB ? [200, 160, 60] : b.style === 'annex' ? [150, 30, 40] : b.kit ? [96 + hk * 70, 88 + hk * 60, 84 + hk * 55] : [82 + hk * 80, 74 + hk * 70, 70 + hk * 64];
+    x.fillStyle = `rgb(${base.map((v) => v | 0)})`; x.fillRect(b.x0 * k, b.z0 * k, (b.x1 - b.x0) * k, (b.z1 - b.z0) * k);
+    x.strokeStyle = 'rgba(0,0,0,.55)'; x.lineWidth = 1; x.strokeRect(b.x0 * k + .5, b.z0 * k + .5, (b.x1 - b.x0) * k - 1, (b.z1 - b.z0) * k - 1);
+    if (b.enter) { x.fillStyle = 'rgba(255,220,160,.5)'; for (const d of b.doors) { const s = d.side; if (s === 0) x.fillRect(d.a * k, (b.z1 - 1) * k, 2 * k, k); else if (s === 2) x.fillRect(d.a * k, b.z0 * k, 2 * k, k); else if (s === 1) x.fillRect((b.x1 - 1) * k, d.a * k, k, 2 * k); else x.fillRect(b.x0 * k, d.a * k, k, 2 * k); } }
+  }
+  for (const st of w.structs) if (st.kind === 'freeway' || st.kind === 'viaduct') {
+    x.strokeStyle = st.kind === 'freeway' ? 'rgba(150,140,130,.55)' : 'rgba(110,150,200,.5)'; x.lineWidth = (st.kind === 'freeway' ? st.f.w : 6.4) * k; x.lineCap = 'butt';
+    x.beginPath(); (st.kind === 'freeway' ? st.f.pts : st.rl.pts).forEach(([a, b], i) => (i ? x.lineTo : x.moveTo).call(x, a * k, b * k)); x.stroke();
+  }
+  x.fillStyle = 'rgba(255,140,40,.9)'; for (const f of w.all.fires) { x.beginPath(); x.arc(f.x * k, f.z * k, 3, 0, 7); x.fill(); }
+  x.fillStyle = 'rgba(255,90,30,.9)'; for (const f of w.all.fireBarrels) x.fillRect(f.x * k - 2, f.z * k - 2, 4, 4);
+  return c;
+}
+
+// ------------------------------------------------------------------------- view
+function fit() { const r = cv.getBoundingClientRect(), size = data.size || WM.W; view.s = Math.min(r.width, r.height) / (size + 20); view.ox = (r.width - size * view.s) / 2; view.oy = (r.height - size * view.s) / 2; }
+const W2S = (x, z) => [view.ox + x * view.s, view.oy + z * view.s];
+function screenToWorld(px, py) { return [(px - view.ox) / view.s, (py - view.oy) / view.s]; }
+function resize() { const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1; cv.width = r.width * d; cv.height = r.height * d; ctx.setTransform(d, 0, 0, d, 0, 0); draw(); }
+addEventListener('resize', resize);
+
+function draw() {
+  if (!data) return; const r = cv.getBoundingClientRect(); ctx.clearRect(0, 0, r.width, r.height);
+  ctx.fillStyle = '#0d0a0a'; ctx.fillRect(0, 0, r.width, r.height);
+  const size = data.size || WM.W, [ax, ay] = W2S(0, 0);
+  if (bg && $('showCity').checked) { ctx.imageSmoothingEnabled = view.s < 4; ctx.globalAlpha = 0.92; ctx.drawImage(bg, ax, ay, size * view.s, size * view.s); ctx.globalAlpha = 1; }
+  else { ctx.fillStyle = '#1a1414'; ctx.fillRect(ax, ay, size * view.s, size * view.s); }
+  if (world && $('showDanger').checked) { const C = 4, n = WM.W / C; for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const v = world.dgrid[j * n + i]; if (Math.abs(v - 1) < 0.05) continue; ctx.fillStyle = v > 1 ? `rgba(255,30,40,${Math.min(0.55, (v - 1) * 0.9)})` : `rgba(40,220,200,${Math.min(0.5, (1 - v) * 1.1)})`; const [x, y] = W2S(i * C, j * C); ctx.fillRect(x, y, C * view.s + 0.5, C * view.s + 0.5); } }
+  if (world && $('showReach').checked) { ctx.fillStyle = 'rgba(255,0,200,.45)'; for (let z = 0; z < WM.W; z += 2) for (let x = 0; x < WM.W; x += 2) { const i = z * WM.W + x; if (!world.tiles[i] && !world.reach[i]) { const [sx, sy] = W2S(x, z); ctx.fillRect(sx, sy, 2 * view.s, 2 * view.s); } } }
+  ctx.strokeStyle = '#6a4a44'; ctx.lineWidth = 1; ctx.strokeRect(ax, ay, size * view.s, size * view.s);
+  const label = (t, x, y, c, s = 11) => { ctx.font = `600 ${s}px "Barlow Condensed", "Arial Narrow", sans-serif`; ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(0,0,0,.8)'; ctx.strokeText(t, x, y); ctx.fillStyle = c; ctx.fillText(t, x, y); };
+  const rect = (o, stroke, dash, fill) => { const [x, y] = W2S(o.x0, o.z0), w = (o.x1 - o.x0) * view.s, h = (o.z1 - o.z0) * view.s; if (fill) { ctx.fillStyle = fill; ctx.fillRect(x, y, w, h); } ctx.setLineDash(dash || []); ctx.strokeStyle = stroke; ctx.lineWidth = sel && sel.o === o ? 2.5 : 1.2; ctx.strokeRect(x, y, w, h); ctx.setLineDash([]); return [x, y]; };
+  if (vis.districts) for (const d of data.districts) { const c = d.col ? `rgb(${d.col})` : '#c87060'; const [x, y] = rect(d, c, [6, 4]); label((d.name || d.id).toUpperCase(), x + 4, y + 13, c, 12); }
+  if (vis.areas) for (const a of data.areas) { const [x, y] = rect(a, ACOL[a.kind] || '#888', [3, 3], 'rgba(255,255,255,.04)'); label(a.kind, x + 3, y + 11, ACOL[a.kind] || '#bbb', 10); }
+  if (vis.landmarks) for (const l of data.landmarks) { const [x, y] = rect(l, '#e0b24a', null, 'rgba(224,178,74,.10)'); label(l.id, x + 3, y + 11, '#ffd98a', 10); }
+  const poly = (pts, w, c, a) => { ctx.strokeStyle = c; ctx.globalAlpha = a; ctx.lineWidth = Math.max(1, w * view.s); ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.beginPath(); pts.forEach(([x, z], i) => { const [sx, sy] = W2S(x, z); i ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); }); ctx.stroke(); ctx.globalAlpha = 1; };
+  if (vis.freeway) for (const f of data.freeway) { poly(f.pts, f.w || 22, '#b0a090', 0.35); poly(f.pts, 0.4, '#d8c8b0', 1); }
+  if (vis.rails) for (const rl of data.rails) { poly(rl.pts, rl.w || 10, '#6aa0d8', 0.3); poly(rl.pts, 0.4, '#9cc8f0', 1); }
+  if (vis.roads) for (const rd of data.roads) { const k = WM.ROADKIND[rd.kind] || WM.ROADKIND.street; poly(rd.pts, (rd.w || k.w), rd.kind === 'avenue' ? '#e8d8b0' : rd.kind === 'highway' ? '#e8a060' : '#c8c0b8', sel && sel.o === rd ? 0.5 : 0.22); poly(rd.pts, 0.3, '#fff', 0.8); if (rd.name && view.s > 1.2) { const m = rd.pts[(rd.pts.length / 2) | 0], [sx, sy] = W2S(m[0], m[1]); label(rd.name, sx + 4, sy - 4, '#f0e6d8', 10); } }
+  // the selected polyline's vertices
+  if (sel && sel.o.pts) for (const [x, z] of sel.o.pts) { const [sx, sy] = W2S(x, z); ctx.fillStyle = '#fff'; ctx.fillRect(sx - 3, sy - 3, 6, 6); ctx.strokeStyle = '#d8452e'; ctx.strokeRect(sx - 3, sy - 3, 6, 6); }
+  if (sel && sel.o.x1 != null) for (const [x, z] of [[sel.o.x0, sel.o.z0], [sel.o.x1, sel.o.z0], [sel.o.x0, sel.o.z1], [sel.o.x1, sel.o.z1]]) { const [sx, sy] = W2S(x, z); ctx.fillStyle = '#fff'; ctx.fillRect(sx - 3, sy - 3, 6, 6); }
+  if (vis.markers) for (const m of data.markers) {
+    const [sx, sy] = W2S(m.x, m.z), c = MCOL[m.type] || '#fff';
+    if (m.r) { ctx.strokeStyle = c; ctx.globalAlpha = 0.35; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(sx, sy, m.r * view.s, 0, 7); ctx.stroke(); ctx.globalAlpha = 1; }
+    ctx.fillStyle = c; ctx.beginPath(); ctx.arc(sx, sy, sel && sel.o === m ? 6 : 4.5, 0, 7); ctx.fill(); ctx.strokeStyle = '#000'; ctx.lineWidth = 1; ctx.stroke();
+    if (view.s > 1.4) label(m.type[0].toUpperCase() + (m.tags ? ' ' + m.tags.join('/') : m.annex ? ' ' + m.annex : ''), sx + 6, sy + 3, c, 9);
+  }
+  // the run as the generator lays it out for this seed: start, the six gears in signal order, the elevator
+  if (world && $('showRoute').checked) {
+    const ri = world.routeInfo(), pts = [ri.start, ...ri.gears.map((g) => [g.x, g.z]), [ri.elevator.x, ri.elevator.z]];
+    ctx.setLineDash([7, 5]); poly(pts, 0.8, '#ffe066', 0.9); ctx.setLineDash([]);
+    ri.gears.forEach((g, i) => { const [sx, sy] = W2S(g.x, g.z); ctx.fillStyle = ROLE_COL[g.role] || '#ffd23a'; ctx.beginPath(); ctx.arc(sx, sy, 9, 0, 7); ctx.fill(); ctx.fillStyle = '#000'; ctx.font = '700 11px Arial'; ctx.fillText(String(i + 1), sx - 3.5, sy + 4); });
+    const [ssx, ssy] = W2S(ri.start[0], ri.start[1]); ctx.fillStyle = '#5ce08a'; ctx.beginPath(); ctx.arc(ssx, ssy, 8, 0, 7); ctx.fill(); label('START', ssx + 9, ssy + 4, '#5ce08a', 11);
+    const [ex, ey] = W2S(ri.elevator.x, ri.elevator.z); ctx.fillStyle = '#ffdd33'; ctx.fillRect(ex - 6, ey - 6, 12, 12); label('ELEVATOR', ex + 9, ey + 4, '#ffdd33', 11);
+    for (const m of world.machines) { const [x, y] = W2S(m.x, m.z); ctx.fillStyle = '#5ab4ff'; ctx.fillRect(x - 3, y - 3, 6, 6); }
+    for (const b of world.boxes) { const [x, y] = W2S(b.x, b.z); ctx.fillStyle = '#f2c14e'; ctx.fillRect(x - 3, y - 3, 6, 6); }
+    for (const b of world.relays) { const [x, y] = W2S(b.x, b.z); ctx.fillStyle = '#ff4a3a'; ctx.fillRect(x - 3, y - 3, 6, 6); }
+    for (const b of world.survivorSpots) { const [x, y] = W2S(b.x, b.z); ctx.fillStyle = '#c08cff'; ctx.fillRect(x - 3, y - 3, 6, 6); }
+  }
+  if (roadDraft) { poly(roadDraft.pts.concat([roadDraft.mouse || roadDraft.pts[roadDraft.pts.length - 1]]), 0.5, '#fff', 0.9); }
+  if (dragRect) { ctx.setLineDash([4, 3]); ctx.strokeStyle = '#fff'; const [x, y] = W2S(Math.min(dragRect[0], dragRect[2]), Math.min(dragRect[1], dragRect[3])); ctx.strokeRect(x, y, Math.abs(dragRect[2] - dragRect[0]) * view.s, Math.abs(dragRect[3] - dragRect[1]) * view.s); ctx.setLineDash([]); }
+}
+
+// ------------------------------------------------------------------------- hit testing
+function segDist(px, pz, a, b) { const dx = b[0] - a[0], dz = b[1] - a[1], l2 = dx * dx + dz * dz || 1, t = Math.max(0, Math.min(1, ((px - a[0]) * dx + (pz - a[1]) * dz) / l2)); return [Math.hypot(a[0] + dx * t - px, a[1] + dz * t - pz), t]; }
+function hit(px, pz) {
+  const tol = 7 / view.s;
+  if (sel && sel.o.pts) { const i = sel.o.pts.findIndex(([x, z]) => Math.hypot(x - px, z - pz) < tol); if (i >= 0) return { ...sel, vert: i }; }
+  if (sel && sel.o.x1 != null) { const c = [[0, 0], [1, 0], [0, 1], [1, 1]].find(([a, b]) => Math.hypot((a ? sel.o.x1 : sel.o.x0) - px, (b ? sel.o.z1 : sel.o.z0) - pz) < tol); if (c) return { ...sel, corner: c }; }
+  if (vis.markers) for (const m of data.markers) if (Math.hypot(m.x - px, m.z - pz) < tol) return { layer: 'markers', o: m };
+  for (const layer of ['roads', 'rails', 'freeway']) if (vis[layer]) for (const o of data[layer]) { const w = (o.w || (WM.ROADKIND[o.kind] || WM.ROADKIND.street).w) / 2; for (let i = 0; i < o.pts.length - 1; i++) { const [d, t] = segDist(px, pz, o.pts[i], o.pts[i + 1]); if (d < Math.max(w * 0.6, tol)) return { layer, o, seg: i, t }; } }
+  for (const layer of ['landmarks', 'areas', 'districts']) if (vis[layer]) { let best = null, ba = 1e12; for (const o of data[layer]) if (px >= o.x0 && px <= o.x1 && pz >= o.z0 && pz <= o.z1) { const a = (o.x1 - o.x0) * (o.z1 - o.z0); if (a < ba) { ba = a; best = o; } } if (best) return { layer, o: best }; }
+  return null;
+}
+
+// ------------------------------------------------------------------------- editing
+function snapshot() { undo.push(JSON.stringify(data)); if (undo.length > 120) undo.shift(); redo = []; }
+function changed(reprops) { regen(false); draw(); if (reprops) showProps(); saveDraft(); }
+const snap = (v) => Math.round(v * 2) / 2;
+let drag = null, dragRect = null, panning = false, spaceDown = false;
+cv.addEventListener('contextmenu', (e) => e.preventDefault());
+cv.addEventListener('pointerdown', (e) => {
+  cv.setPointerCapture(e.pointerId);
+  const [px, pz] = screenToWorld(e.offsetX, e.offsetY);
+  if (e.button === 2 || e.button === 1 || spaceDown) { panning = [e.offsetX, e.offsetY]; return; }
+  if (tool === 'select') {
+    const h = hit(px, pz);
+    if (h && e.altKey && h.seg != null) { snapshot(); h.o.pts.splice(h.seg + 1, 0, [snap(px), snap(pz)]); sel = { layer: h.layer, o: h.o }; drag = { ...sel, vert: h.seg + 1, start: [px, pz] }; changed(true); return; }
+    sel = h ? { layer: h.layer, o: h.o } : null; showProps();
+    if (h) { snapshot(); drag = { ...h, start: [px, pz], orig: JSON.parse(JSON.stringify(h.o)) }; }
+    draw(); return;
+  }
+  if (tool === 'road') {
+    if (!roadDraft) roadDraft = { pts: [] };
+    roadDraft.pts.push([snap(px), snap(pz)]); if (e.detail >= 2) finishRoad(); draw(); return;
+  }
+  if (tool === 'marker') { snapshot(); const m = { type: addKind.markers || 'gear', x: snap(px), z: snap(pz), r: 10 }; if (m.type === 'gear') m.tags = ['open']; if (m.type === 'danger') m.v = 1.4; if (m.type === 'safe') m.r = 12; data.markers.push(m); sel = { layer: 'markers', o: m }; changed(true); return; }
+  dragRect = [snap(px), snap(pz), snap(px), snap(pz)];
+});
+cv.addEventListener('pointermove', (e) => {
+  const [px, pz] = screenToWorld(e.offsetX, e.offsetY);
+  const d = world ? world.districtAt(px, pz) : null; status(`${px.toFixed(1)}, ${pz.toFixed(1)}${d ? '  ·  ' + d.name : ''}${world ? '  ·  danger ' + world.dangerAt(px, pz).toFixed(2) : ''}`);
+  if (panning) { view.ox += e.offsetX - panning[0]; view.oy += e.offsetY - panning[1]; panning = [e.offsetX, e.offsetY]; draw(); return; }
+  if (roadDraft) { roadDraft.mouse = [snap(px), snap(pz)]; draw(); }
+  if (dragRect) { dragRect[2] = snap(px); dragRect[3] = snap(pz); draw(); return; }
+  if (!drag) return;
+  const dx = snap(px - drag.start[0]), dz = snap(pz - drag.start[1]), o = drag.o, g = drag.orig;
+  if (drag.vert != null) { o.pts[drag.vert] = [snap(px), snap(pz)]; }
+  else if (drag.corner) { if (drag.corner[0]) o.x1 = snap(px); else o.x0 = snap(px); if (drag.corner[1]) o.z1 = snap(pz); else o.z0 = snap(pz); }
+  else if (o.pts) o.pts = g.pts.map(([x, z]) => [x + dx, z + dz]);
+  else if (o.x1 != null) { o.x0 = g.x0 + dx; o.x1 = g.x1 + dx; o.z0 = g.z0 + dz; o.z1 = g.z1 + dz; }
+  else { o.x = g.x + dx; o.z = g.z + dz; }
+  draw();
+});
+cv.addEventListener('pointerup', () => {
+  if (panning) { panning = false; return; }
+  if (dragRect) {
+    const [a, b, c, d] = dragRect; dragRect = null; const r = { x0: Math.min(a, c), z0: Math.min(b, d), x1: Math.max(a, c), z1: Math.max(b, d) };
+    if (r.x1 - r.x0 >= 4 && r.z1 - r.z0 >= 4) {
+      snapshot(); const layer = tool, n = data[layer].length + 1; let o;
+      if (layer === 'districts') o = { id: 'district' + n, name: 'New District', ...r, styles: { rowshops: 0.6, houses: 0.4 }, danger: 1, fire: 0.25, wires: true, col: [200, 120, 90], tags: [], notes: '' };
+      else if (layer === 'areas') o = { id: (addKind.areas || 'park') + n, kind: addKind.areas || 'park', ...r };
+      else o = { id: (addKind.landmarks || 'annex') + n, kind: addKind.landmarks || 'annex', ...r, front: 0 };
+      data[layer].push(o); sel = { layer, o }; changed(true);
+    } else draw();
+    return;
+  }
+  if (drag) { const moved = JSON.stringify(drag.o) !== JSON.stringify(drag.orig); drag = null; if (moved) changed(true); else undo.pop(); }
+});
+cv.addEventListener('wheel', (e) => { const k = e.deltaY > 0 ? 0.88 : 1.14, [px, pz] = screenToWorld(e.offsetX, e.offsetY); view.s = Math.max(0.4, Math.min(30, view.s * k)); view.ox = e.offsetX - px * view.s; view.oy = e.offsetY - pz * view.s; draw(); e.preventDefault(); }, { passive: false });
+function finishRoad() {
+  if (roadDraft && roadDraft.pts.length >= 2) { snapshot(); const o = { id: 'road' + (data.roads.length + 1), name: '', kind: addKind.roads || 'street', pts: roadDraft.pts }; data.roads.push(o); sel = { layer: 'roads', o }; changed(true); }
+  roadDraft = null; draw();
+}
+addEventListener('keydown', (e) => {
+  if (e.target.matches('input, textarea, select')) return;
+  if (e.key === ' ') { spaceDown = true; e.preventDefault(); }
+  if (e.key === 'Enter') finishRoad();
+  if (e.key === 'Escape') { roadDraft = null; sel = null; showProps(); draw(); }
+  if ((e.key === 'Delete' || e.key === 'Backspace') && sel) {
+    snapshot();
+    if (drag && drag.vert != null) { }
+    const list = data[sel.layer], i = list.indexOf(sel.o); if (i >= 0) list.splice(i, 1); sel = null; changed(true);
+  }
+  if (e.ctrlKey && e.key.toLowerCase() === 'z') { if (undo.length) { redo.push(JSON.stringify(data)); data = JSON.parse(undo.pop()); sel = null; changed(true); } e.preventDefault(); }
+  if (e.ctrlKey && e.key.toLowerCase() === 'y') { if (redo.length) { undo.push(JSON.stringify(data)); data = JSON.parse(redo.pop()); sel = null; changed(true); } e.preventDefault(); }
+  if (e.ctrlKey && e.key.toLowerCase() === 'd' && sel) { snapshot(); const c = JSON.parse(JSON.stringify(sel.o)); if (c.id) c.id += '_b'; if (c.pts) c.pts = c.pts.map(([x, z]) => [x + 6, z + 6]); else if (c.x1 != null) { c.x0 += 6; c.x1 += 6; c.z0 += 6; c.z1 += 6; } else { c.x += 6; c.z += 6; } data[sel.layer].push(c); sel = { layer: sel.layer, o: c }; changed(true); e.preventDefault(); }
+});
+addEventListener('keyup', (e) => { if (e.key === ' ') spaceDown = false; });
+
+// ------------------------------------------------------------------------- tools + layers UI
+const TOOLS = [['select', 'Select'], ['districts', '+ District'], ['areas', '+ Area'], ['landmarks', '+ Landmark'], ['road', '+ Road'], ['marker', '+ Marker']];
+for (const [id, name] of TOOLS) { const b = document.createElement('button'); b.textContent = name; b.dataset.t = id; b.onclick = () => setTool(id); $('tools').appendChild(b); }
+function setTool(t) {
+  tool = t; roadDraft = null; for (const b of $('tools').children) b.classList.toggle('on', b.dataset.t === t);
+  const layer = t === 'road' ? 'roads' : t === 'marker' ? 'markers' : t; const kinds = KINDS[layer] || [];
+  $('kindRow').style.display = kinds.length ? '' : 'none'; $('kindSel').innerHTML = kinds.map((k) => `<option>${k}</option>`).join(''); $('kindSel').value = addKind[layer] || kinds[0] || '';
+  $('kindSel').onchange = () => addKind[layer] = $('kindSel').value; addKind[layer] = $('kindSel').value;
+}
+for (const l of LAYERS) { const lb = document.createElement('label'); lb.className = 'chk'; lb.innerHTML = `<input type="checkbox" checked> ${l}`; lb.firstChild.onchange = (e) => { vis[l] = e.target.checked; draw(); }; $('layers').appendChild(lb); }
+for (const id of ['showCity', 'showRoute', 'showDanger', 'showReach']) $(id).onchange = draw;
+
+// ------------------------------------------------------------------------- properties
+function showProps() {
+  const P = $('props'); P.innerHTML = '';
+  if (!sel) { P.innerHTML = '<div class="sub">Nothing selected. Click a district, road, area, landmark or marker.</div>'; return; }
+  const o = sel.o, head = document.createElement('div'); head.className = 'sub'; head.textContent = sel.layer.toUpperCase(); P.appendChild(head);
+  const set = (k, v) => { snapshot(); if (v === '' || v == null) delete o[k]; else o[k] = v; changed(false); };
+  const field = (k, el) => { const f = document.createElement('div'); f.className = 'field'; f.innerHTML = `<span>${k}</span>`; f.appendChild(el); P.appendChild(f); };
+  const kinds = KINDS[sel.layer] || [];
+  const keys = Object.keys(o); if (kinds.length && sel.layer !== 'markers' && !keys.includes('kind')) keys.push('kind'); if (sel.layer === 'markers' && !keys.includes('type')) keys.unshift('type');
+  for (const k of keys) {
+    const v = o[k];
+    if ((k === 'kind' && kinds.length) || (k === 'type' && sel.layer === 'markers')) { const s = document.createElement('select'); s.innerHTML = kinds.map((x) => `<option>${x}</option>`).join(''); s.value = v ?? kinds[0]; s.onchange = () => set(k, s.value); field(k, s); continue; }
+    if (typeof v === 'number') { const i = document.createElement('input'); i.type = 'number'; i.step = 'any'; i.value = v; i.onchange = () => set(k, +i.value); field(k, i); continue; }
+    if (typeof v === 'boolean') { const i = document.createElement('input'); i.type = 'checkbox'; i.checked = v; i.onchange = () => set(k, i.checked); field(k, i); continue; }
+    if (typeof v === 'string') { const i = k === 'notes' ? document.createElement('textarea') : document.createElement('input'); i.value = v; i.onchange = () => set(k, i.value); field(k, i); continue; }
+    if (Array.isArray(v) && v.every((x) => typeof x === 'string')) { const i = document.createElement('input'); i.value = v.join(', '); i.onchange = () => set(k, i.value.split(',').map((s) => s.trim()).filter(Boolean)); field(k, i); continue; }
+    const t = document.createElement('textarea'); t.value = JSON.stringify(v); t.rows = Math.min(8, 2 + (JSON.stringify(v).length / 40) | 0);
+    t.onchange = () => { try { set(k, JSON.parse(t.value)); t.style.borderColor = ''; } catch (e) { t.style.borderColor = '#d8452e'; } }; field(k, t);
+  }
+  const add = document.createElement('div'); add.className = 'grid2'; add.style.marginTop = '6px';
+  const nk = document.createElement('input'); nk.placeholder = 'new field'; const nb = document.createElement('button'); nb.textContent = 'Add field';
+  nb.onclick = () => { if (!nk.value) return; snapshot(); o[nk.value] = ''; changed(true); }; add.append(nk, nb); P.appendChild(add);
+  const del = document.createElement('button'); del.textContent = 'Delete'; del.style.marginTop = '6px'; del.onclick = () => { snapshot(); const l = data[sel.layer]; l.splice(l.indexOf(o), 1); sel = null; changed(true); }; P.appendChild(del);
+}
+
+// ------------------------------------------------------------------------- the check: what the generator made of it
+function report() {
+  if (!world) return; const C = $('check'); C.innerHTML = ''; const issue = (t, cls) => { const d = document.createElement('div'); d.className = 'issue ' + (cls || ''); d.textContent = t; C.appendChild(d); };
+  const ri = world.routeInfo(), roles = ['near', 'near', 'open', 'drill', 'hot', 'arena'];
+  if (ri.gears.length < 6) issue(`only ${ri.gears.length} of 6 gears placed: add gear markers`, 'bad');
+  ri.gears.forEach((g, i) => { if (!(g.tags || []).includes(roles[i]) && !(roles[i] === 'open' && !(g.tags || []).some((t) => t === 'drill' || t === 'hot'))) issue(`gear ${i + 1} should be ${roles[i]}, got ${(g.tags || []).join('/')}`); });
+  if (!ri.gears.some((g) => g.role === 'drill' && g.annex)) issue('no Outerscope annex safe in the route (gear marker with annex: <landmark id>)', 'bad');
+  for (let i = 0; i < ri.gears.length; i++) for (let j = i + 1; j < ri.gears.length; j++) { const d = Math.hypot(ri.gears[i].x - ri.gears[j].x, ri.gears[i].z - ri.gears[j].z); if (d < 40) issue(`gears ${i + 1} and ${j + 1} are only ${d | 0} m apart`); }
+  const need = [['machines', world.machines.length, 6], ['Lost & Found boxes', world.boxes.length, 2], ['relays', world.relays.length, 3], ['survivors', world.survivorSpots.length, 3]];
+  for (const [n, have, want] of need) if (have < want) issue(`${n}: ${have} of ${want} placed`, 'bad');
+  for (const m of data.markers) if (['start', 'gear', 'machine', 'box', 'relay', 'survivor'].includes(m.type) && !m.annex && world.t(m.x, m.z) === 1) issue(`${m.type} marker at ${m.x | 0},${m.z | 0} sits inside a wall`);
+  if (!world.reachable(ri.elevator.x, ri.elevator.z)) issue('the elevator cannot be reached', 'bad');
+  if (world.sealed > 400) issue(`${world.sealed} m² of open ground sealed off (filled as junk)`);
+  const holes = (() => { let n = 0; for (let i = 0; i < world.dist.length; i += 7) if (world.dist[i] < 0) n++; return n; })(); if (holes > 50) issue(`ground outside every district (~${holes * 7} m²)`);
+  if (!C.children.length) issue('route, objectives and reachability all good', 'ok');
+  $('route').innerHTML = `<li><b>Start</b> ${ri.startName || ''} (${ri.start.map((v) => v | 0)})</li>` + ri.gears.map((g, i) => `<li><span style="color:${ROLE_COL[g.role]}">${g.role.toUpperCase()}</span> · ${g.dist} · ${g.d | 0} m${g.annex ? ' · safe in ' + g.annex.id : ''}</li>`).join('') + `<li><b>Elevator</b> · Spire</li>`;
+  const s = world.stats(); $('stats').innerHTML = Object.entries({ ...s, kitUsed: world.kitUsed ?? '-', 'mesh tris': cityTris() }).map(([k, v]) => `<div class="stat"><span>${k}</span><b>${v}</b></div>`).join('');
+}
+function cityTris() { try { return Math.round(world.cityBuilder().p.length / 9 / 1000) + 'k'; } catch (e) { return '?'; } }
+
+// ------------------------------------------------------------------------- bot test: the lead's playtest bot, on this layout, in a hidden game frame
+$('botBtn').onclick = async () => {
+  saveDraft(); const out = $('bot'); out.textContent = 'loading the game…';
+  const fr = document.createElement('iframe'); fr.style.cssText = 'position:fixed;width:320px;height:240px;right:0;bottom:0;opacity:.01;pointer-events:none'; fr.src = '../../game/index.html?map=draft&mute=1'; document.body.appendChild(fr);
+  try {
+    for (let i = 0; i < 200 && !(fr.contentWindow && fr.contentWindow.__deadline && fr.contentWindow.__deadline.eng); i++) await new Promise((r) => setTimeout(r, 100));
+    out.textContent = 'running…';
+    const bot = await fr.contentWindow.Function('return import("/game/src/bot.js")')();
+    const seeds = $('botSeeds').value.split(',').map((s) => +s.trim()).filter((n) => !isNaN(n));
+    const res = await bot.runBatch({ seeds, hero: 'rico', skill: 1 });
+    out.innerHTML = `<b>${res.summary.wins}/${res.summary.runs} extracted</b> · avg ${res.summary.avgT}s · L${res.summary.avgLevel} · gears ${res.summary.avgGears}<br>` + res.runs.map((r) => `seed ${r.seed}: ${r.outcome} @ ${r.t}s, ${r.gears} gears`).join('<br>');
+  } catch (e) { out.textContent = 'bot failed: ' + e.message; }
+  fr.remove();
+};
+
+await listMaps(); setTool('select'); resize(); await loadMap($('mapSel').value);
+window.builder = { get data() { return data; }, get world() { return world; }, regen, draw };
+</script>
+</body>
+</html>

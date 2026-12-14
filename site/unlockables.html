@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unlockables · DEADLINE: ATLANTA</title>
+<meta name="description" content="Scrip, booster packs and the pack-locked cards, 666 Mode and how to unlock it, rider fits and the fashion archive in DEADLINE: ATLANTA. Reads your save on this browser to show what you've got.">
+<meta property="og:title" content="Unlockables · DEADLINE: ATLANTA">
+<meta property="og:description" content="Scrip, booster packs, 666 Mode, fits.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cfg-jabba.github.io/deadline-atlanta/site/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120202">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="fonts/dz-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script type="module" src="js/pages/unlocks.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main"><!--nav--><div class="wrap"><a class="brand" href="../index.html" aria-label="DEADLINE: ATLANTA home"><b>DEADLINE</b><span>ATLANTA</span></a><ul id="navlist"><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li><li><a href="unlockables.html" aria-current="page">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul><div class="play"><a class="btn sm gold" href="../game/index.html">Play now</a></div></div><!--/nav--></nav>
+<div class="site">
+
+<header class="hero page-hero">
+  <div class="bg"><img src="media/bg_unlocks.jpg" alt="" width="1600" height="900"></div>
+  <div class="wrap">
+    <div class="kicker">Unlockables</div>
+    <h1>Every run <em>pays.</em></h1>
+    <p class="lede">Win or die, every night pays scrip. Scrip opens booster packs, packs put new cards in the deck for good, and one run done the hard way turns the moon red.</p>
+    <nav class="toc" aria-label="On this page"><a href="#yours">Your save</a><a href="#scrip">Scrip</a><a href="#packs">Booster packs</a><a href="#m666">666 Mode</a><a href="#fits">Fits</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <svg class="torn" data-torn="#0b0404"></svg>
+  <section class="band dark" id="yours">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Your save</div><h2>What you've got</h2></div>
+        <p>Read from this browser's save, the same one the game writes. Nothing leaves your machine.</p></div>
+      <div id="savebox"></div>
+    </div>
+  </section>
+
+  <section class="band" id="scrip">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">Scrip</div><h2>What a night is worth</h2>
+        <p class="lede" id="scripnote"></p>
+      </div>
+      <div class="panel cut">
+        <h3>Scrip calculator</h3>
+        <div class="calc" id="calc"></div>
+        <div class="calcout" id="calcout" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#2a0306" data-seed="pk"></svg>
+  <section class="band blood" id="packs">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Booster packs</div><h2 id="packh">Booster packs</h2></div>
+        <p id="packnote"></p></div>
+      <div class="cardgrid" id="packcards"></div>
+    </div>
+  </section>
+  <svg class="torn down" data-torn="#2a0306" data-seed="pk2"></svg>
+
+  <section class="band" id="m666">
+    <div class="wrap">
+      <div class="m666" id="m666box"></div>
+    </div>
+  </section>
+
+  <section class="band dark" id="fits">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Fits</div><h2>Dress for the end</h2></div>
+        <p>What your rider wears in the game, and the archive the studio is building for it.</p></div>
+      <div class="skins" id="skins"></div>
+      <div class="subhead" id="collhead"><h3>The archive</h3><span class="lorebadge">Coming to the game</span></div>
+      <p class="note" id="collnote"></p>
+      <div class="colls" id="colls"></div>
+    </div>
+  </section>
+
+  <section class="band final">
+    <div class="wrap">
+      <h2>Go earn <span class="red">some scrip.</span></h2>
+      <a class="btn big gold" href="../game/index.html">Play now <span class="tri" aria-hidden="true"></span></a>
+    </div>
+  </section>
+</main>
+</div>
+<dialog class="carddlg" id="carddlg"></dialog>
+<footer class="foot" id="foot"><!--foot--><div class="wrap"><div class="cols"><div><a class="brand" href="../index.html" style="display:inline-flex"><b>DEADLINE</b><span>ATLANTA</span></a><p style="margin-top:16px;max-width:38ch">Eighteen minutes until the bombers hit Atlanta at dawn. Six gears. One elevator. Free, in your browser, on our own engine.</p><a class="btn sm" href="../game/index.html">Play now</a></div><div><h4>The game</h4><ul><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li></ul></div><div><h4>More</h4><ul><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h4>Studio</h4><ul><li><a href="../studio/index.html">The studio</a></li><li><a href="faq.html#credits">Credits</a></li></ul></div></div><div class="legal"><span>© 2026 Crystal Frog Games · DZ engine · DZ Gothic and Inter type, no plugins, nothing tracked.</span><span>Outerscope Records, the Count and every name in DEADLINE are made up. Any resemblance to a real label is a coincidence the vampires would deny.</span></div></div><!--/foot--></footer>
+</body>
+</html>

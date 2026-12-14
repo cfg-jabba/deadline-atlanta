@@ -1,0 +1,1344 @@
+{
+  "wing": {
+    "id": "sl",
+    "name": "STUDDED LEATHER",
+    "subtitle": "Pyramid studs, cone spikes, hides that bite back",
+    "note": "Every stud in this room was set by hand, most of them after the end: biker jackets, bondage kilts, racing leathers, a charro suit, a wrestler's spikes. Hides in oxblood, bone, chocolate and candy paint. In the dead city, swagger is armour.",
+    "palette": [
+      [
+        0.07,
+        0.07,
+        0.08
+      ],
+      [
+        0.8,
+        0.82,
+        0.86
+      ],
+      [
+        0.4,
+        0.07,
+        0.1
+      ],
+      [
+        0.86,
+        0.82,
+        0.72
+      ],
+      [
+        0.27,
+        0.16,
+        0.1
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "sl_ten_thousand_studs",
+      "name": "Ten Thousand Studs",
+      "collection": "STUDDED LEATHER",
+      "rarity": 3,
+      "price": 4800,
+      "story": "Coffin tacks pried from every lid in Oakland Cemetery and set by hand. The horde breaks its teeth on him.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.42,
+        0.08,
+        0.1
+      ],
+      "shoes": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "finish": "leather",
+      "accessories": [
+        "wide_hat",
+        "shades",
+        "cross_pendant",
+        "studded_belt",
+        "wrist_cuffs",
+        "rings"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "duster",
+        "bottom": "stacked",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "leather",
+        "bottom": "leather"
+      },
+      "pattern": "studs_all",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black ribbed turtleneck, folded twice at the throat",
+        "outer": "gloss black ankle duster, coffin tacks set edge to edge",
+        "bottom": "oxblood leather trousers stacked deep over the boot",
+        "shoes": "black square-toe harness boots, ring at the ankle",
+        "accessories": "black preacher hat, round shades, cross, studded belt, cuffs"
+      }
+    },
+    {
+      "id": "sl_bone_throne",
+      "name": "Bone Throne",
+      "collection": "STUDDED LEATHER",
+      "rarity": 3,
+      "price": 3900,
+      "story": "Rules Five Points from 4:12AM to dawn, from a throne built out of everyone who laughed at the jacket.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "bottom": [
+        0.1,
+        0.09,
+        0.09
+      ],
+      "shoes": [
+        0.84,
+        0.8,
+        0.7
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.66,
+        0.62,
+        0.54
+      ],
+      "finish": "leather",
+      "accessories": [
+        "spikes",
+        "studs",
+        "spiked_collar",
+        "studded_belt",
+        "wrist_cuffs",
+        "rings"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "blazer",
+        "bottom": "flare",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "leather",
+        "bottom": "leather"
+      },
+      "pattern": "snakeskin",
+      "patternOn": "all",
+      "layers": {
+        "top": "black fishnet mesh, worn bare under the jacket",
+        "outer": "bone python blazer, gold cone spikes, studded lapels",
+        "bottom": "black python flares, bone-grey scales to the floor",
+        "shoes": "bone pointed boots with gold-capped toes",
+        "accessories": "spiked collar, studded belt, gold cuffs, rings"
+      }
+    },
+    {
+      "id": "sl_perimeter_slipstream",
+      "name": "Perimeter Slipstream",
+      "collection": "STUDDED LEATHER",
+      "rarity": 2,
+      "price": 1400,
+      "story": "Lapped the whole Perimeter flat out, horde in his slipstream. The lap record stands. Nobody's left to try.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.88,
+        0.85,
+        0.78
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.72,
+        0.1,
+        0.09
+      ],
+      "finish": "leather",
+      "accessories": [
+        "visor_shades",
+        "studs",
+        "gloves",
+        "knee_pads"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "biker",
+        "bottom": "skinny",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "leather"
+      },
+      "pattern": "stripes",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black waffle thermal, thumbholes chewed through",
+        "outer": "cream racing leathers, red panels down the arms and sides",
+        "bottom": "black leather moto pants, ribbed accordion knees",
+        "shoes": "white racing boots scuffed grey at the shift toe",
+        "accessories": "mirror visor, studded armour, perforated gloves, knee sliders"
+      },
+      "stripe": "side"
+    },
+    {
+      "id": "sl_sweet_tea_baron",
+      "name": "Sweet Tea Baron",
+      "collection": "STUDDED LEATHER",
+      "rarity": 2,
+      "price": 1100,
+      "story": "Last man left in Ansley Park. Still rings for sweet tea on the porch, even though the butler bites.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.27,
+        0.16,
+        0.1
+      ],
+      "bottom": [
+        0.8,
+        0.75,
+        0.64
+      ],
+      "shoes": [
+        0.24,
+        0.14,
+        0.09
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.86,
+        0.8,
+        0.68
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "spikes",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "shearling",
+        "bottom": "bootcut",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "leather",
+        "bottom": "suede"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black merino turtleneck, high and tight",
+        "outer": "chocolate shearling, cream fleece collar, cone-spiked yoke",
+        "bottom": "ecru suede bootcuts with a pressed crease",
+        "shoes": "chocolate square-toe boots on a stacked heel",
+        "accessories": "black aviators, shoulder cones, gold belt chain, signets"
+      }
+    },
+    {
+      "id": "sl_last_mural",
+      "name": "Last Mural",
+      "collection": "STUDDED LEATHER",
+      "rarity": 2,
+      "price": 1650,
+      "story": "Painted the city burning on a Reynoldstown wall a week before it burned. Still wears the paint. Won't say how he knew.",
+      "top": [
+        0.2,
+        0.2,
+        0.21
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.42,
+        0.42,
+        0.44
+      ],
+      "shoes": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.9,
+        0.44,
+        0.12
+      ],
+      "finish": "leather",
+      "accessories": [
+        "durag",
+        "studs",
+        "double_chain",
+        "rings",
+        "sling_bag"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "biker",
+        "bottom": "baggy",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "painted",
+      "patternOn": "all",
+      "layers": {
+        "top": "charcoal hoodie, drawcords cut, paint-flecked",
+        "outer": "studded black biker, spattered in fire-orange mural paint",
+        "bottom": "baggy grey-wash denim, spattered fire-orange to the hem",
+        "shoes": "black high-tops, soles worn glassy on the pedals",
+        "accessories": "orange silk durag, studs, two curb chains, rings, sling bag"
+      }
+    },
+    {
+      "id": "sl_door_policy",
+      "name": "Door Policy",
+      "collection": "STUDDED LEATHER",
+      "rarity": 2,
+      "price": 1250,
+      "story": "The velvet rope's still up in Buckhead Village. He works the door. The horde never makes the list.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.62,
+        0.52,
+        0.72
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.66,
+        0.52,
+        0.24
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.12,
+        0.09,
+        0.07
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "fur_collar",
+        "studs",
+        "chain",
+        "studded_belt"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "coat",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "leather",
+        "bottom": "leather"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black satin shirt, collar spread wide",
+        "outer": "knee-length lavender leather coat, gold-studded lapels",
+        "bottom": "black leather flares long enough to sweep the floor",
+        "shoes": "gold metallic platform boots under the flare",
+        "accessories": "gold aviators, black fox collar, rope chain, studded belt"
+      }
+    },
+    {
+      "id": "sl_tens_across_the_board",
+      "name": "Tens Across the Board",
+      "collection": "STUDDED LEATHER",
+      "rarity": 1,
+      "price": 800,
+      "story": "Walked executive realness at the last ball on the Westside. Tens across the board, from judges who'd already turned.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.14,
+        0.24,
+        0.62
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.14,
+        0.24,
+        0.62
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.62,
+        0.62,
+        0.66
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "studs",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "blazer",
+        "bottom": "skinny",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "patent",
+        "bottom": "leather"
+      },
+      "pattern": "stripes",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black satin shirt buttoned to the throat, no tie",
+        "outer": "cobalt patent blazer, sharp shoulders, studded peak lapels",
+        "bottom": "black leather cigarette trousers, grey pinstripe",
+        "shoes": "cobalt patent pointed boots, Cuban heel",
+        "accessories": "narrow shades, studded lapels, fine chain, a ring per finger"
+      },
+      "stripe": "chalk"
+    },
+    {
+      "id": "sl_little_five_rumble",
+      "name": "Little Five Rumble",
+      "collection": "STUDDED LEATHER",
+      "rarity": 1,
+      "price": 700,
+      "story": "Mods versus rockers at 3AM in Little Five. Mod parka, rocker studs. The horde ate the referee.",
+      "top": [
+        0.86,
+        0.85,
+        0.8
+      ],
+      "outer": [
+        0.3,
+        0.32,
+        0.18
+      ],
+      "bottom": [
+        0.16,
+        0.2,
+        0.32
+      ],
+      "shoes": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.8,
+        0.77,
+        0.7
+      ],
+      "finish": "leather",
+      "accessories": [
+        "goggles",
+        "studs",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "jersey",
+        "outer": "parka",
+        "bottom": "stacked",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "white pique polo, buttoned up under the zip",
+        "outer": "olive leather fishtail parka, fur ruff, studded yoke",
+        "bottom": "raw indigo selvedge, cuffs stacked over the boot",
+        "shoes": "black engineer boots, buckled at the shin",
+        "accessories": "scooter goggles, studded yoke, wallet chain, rings"
+      }
+    },
+    {
+      "id": "sl_spent_brass",
+      "name": "Spent Brass",
+      "collection": "STUDDED LEATHER",
+      "rarity": 1,
+      "price": 650,
+      "story": "Bullet belts, zero bullets. He kept the spent brass because it rattles like applause.",
+      "top": [
+        0.3,
+        0.29,
+        0.28
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.28,
+        0.29,
+        0.18
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.8,
+        0.62,
+        0.28
+      ],
+      "trim": [
+        0.32,
+        0.3,
+        0.28
+      ],
+      "finish": "leather",
+      "accessories": [
+        "headphones",
+        "studs",
+        "bullet_belt",
+        "fingerless_gloves",
+        "rings"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "bomber",
+        "bottom": "cargo",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "distressed",
+      "patternOn": "outer",
+      "layers": {
+        "top": "washed ash longsleeve, cuffs thumbed thin",
+        "outer": "black leather bomber, studded shoulders, elbows scuffed raw",
+        "bottom": "olive-drab waxed cargos, pockets heavy with brass",
+        "shoes": "black fourteen-eyelet combat boots",
+        "accessories": "cracked headphones, empty brass bullet belt, mitts, rings"
+      }
+    },
+    {
+      "id": "sl_plus_one",
+      "name": "Plus One",
+      "collection": "STUDDED LEATHER",
+      "rarity": 1,
+      "price": 600,
+      "story": "Sold studded leather armour, plus one, at the Fairburn ren faire for fifteen summers. Turns out it works.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.55,
+        0.34,
+        0.16
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.38,
+        0.22,
+        0.11
+      ],
+      "accent": [
+        0.8,
+        0.62,
+        0.28
+      ],
+      "trim": [
+        0.8,
+        0.62,
+        0.28
+      ],
+      "finish": "leather",
+      "accessories": [
+        "hood_up",
+        "gloves",
+        "wrist_cuffs",
+        "chain"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "vest",
+        "bottom": "stacked",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "studs_all",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black hoodie, hood up under the armour like a coif",
+        "outer": "saddle-tan brigandine vest, brass rivets nose to tail",
+        "bottom": "black jeans stacked over the boots",
+        "shoes": "tall brown riding boots, buckled at the calf",
+        "accessories": "hood up, leather gauntlets, brass bracers, rope chain"
+      }
+    },
+    {
+      "id": "sl_cone_zone",
+      "name": "Cone Zone",
+      "collection": "STUDDED LEATHER",
+      "rarity": 1,
+      "price": 550,
+      "story": "Chrome cone spikes on both shoulders. In Zone 6 the horde tried hugging him exactly once.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.9,
+        0.89,
+        0.86
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "accent": [
+        0.84,
+        0.86,
+        0.9
+      ],
+      "trim": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "finish": "leather",
+      "accessories": [
+        "visor_shades",
+        "spikes",
+        "wrist_cuffs",
+        "chain"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "cropped",
+        "bottom": "parachute",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "nylon"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black ribbed tank",
+        "outer": "boxy white leather crop, chrome cones on both shoulders",
+        "bottom": "black nylon parachute pants, zipped at the knee",
+        "shoes": "white leather high-tops laced to the shin",
+        "accessories": "mirror visor, shoulder cones, chrome cuffs, ball chain"
+      }
+    },
+    {
+      "id": "sl_solid_sterling",
+      "name": "Solid Sterling",
+      "collection": "STUDDED LEATHER",
+      "rarity": 1,
+      "price": 450,
+      "story": "His grandfather's charro suit, every button real sterling. In Doraville the vampires give him the whole sidewalk.",
+      "top": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.36,
+        0.34,
+        0.33
+      ],
+      "shoes": [
+        0.5,
+        0.33,
+        0.18
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.9,
+        0.9,
+        0.92
+      ],
+      "finish": "leather",
+      "accessories": [
+        "wide_hat",
+        "studs",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "cropped",
+        "bottom": "bootcut",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "suede"
+      },
+      "pattern": "stripes",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "white pleated dress shirt, buttoned to the throat",
+        "outer": "short black charro jacket, sterling studs down the front",
+        "bottom": "dove-grey suede charro trousers, a silver seam down each leg",
+        "shoes": "tan pointed botines, silver-tipped toes",
+        "accessories": "pale grey felt sombrero, sterling studs, rings, tooled belt"
+      },
+      "stripe": "side"
+    },
+    {
+      "id": "sl_heel_turn",
+      "name": "Heel Turn",
+      "collection": "STUDDED LEATHER",
+      "rarity": 0,
+      "price": 350,
+      "story": "Twenty years the heel on Saturday-night TV wrestling. The horde boos on cue. Now he's finally allowed to hit back.",
+      "top": [
+        0.36,
+        0.14,
+        0.48
+      ],
+      "outer": null,
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.36,
+        0.14,
+        0.48
+      ],
+      "finish": "leather",
+      "accessories": [
+        "balaclava",
+        "spikes",
+        "wrist_cuffs",
+        "belt"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "none",
+        "bottom": "shorts",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "leather"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "purple wrestling singlet, straps cut wide",
+        "outer": null,
+        "bottom": "black leather trunks over purple tights",
+        "shoes": "white lace-up wrestling boots to the shin",
+        "accessories": "purple mask, gold cone spikes, gold cuffs, gold-buckle belt"
+      }
+    },
+    {
+      "id": "sl_cabbagetown_tartan",
+      "name": "Cabbagetown Tartan",
+      "collection": "STUDDED LEATHER",
+      "rarity": 0,
+      "price": 300,
+      "story": "Great-grandma wove this tartan in the Cabbagetown mill. He added the bondage straps. She'd have added the spikes.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.8,
+        0.64,
+        0.14
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "leather",
+      "accessories": [
+        "spiked_collar",
+        "studs",
+        "safety_pins",
+        "studded_belt",
+        "leg_straps",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "vest",
+        "bottom": "kilt",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "wool"
+      },
+      "pattern": "plaid",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black tee, sleeves razored short",
+        "outer": "black hide vest, pyramid studs at the shoulders",
+        "bottom": "yellow tartan bondage kilt over mustard trousers",
+        "shoes": "black creepers on a triple crepe sole",
+        "accessories": "spiked collar, safety pins, studded belt, kilt straps, mitts"
+      }
+    },
+    {
+      "id": "sl_tuck_and_roll",
+      "name": "Tuck and Roll",
+      "collection": "STUDDED LEATHER",
+      "rarity": 0,
+      "price": 300,
+      "story": "Cut from the back seat of a candy-painted donk on Bouldercrest Road. When the horde lunges, he tucks and rolls.",
+      "top": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "outer": [
+        0.08,
+        0.52,
+        0.56
+      ],
+      "bottom": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.9,
+        0.86,
+        0.76
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "studs",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "biker",
+        "bottom": "stacked",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white tee, collar stretched",
+        "outer": "candy-teal upholstery leather biker, cream diamond tuck",
+        "bottom": "cream jeans stacked over the tongue, like the piping",
+        "shoes": "black leather high-tops, laces pulled tight",
+        "accessories": "tinted shades, chrome button studs, rope chain, rings"
+      }
+    },
+    {
+      "id": "sl_gold_fronts",
+      "name": "Gold Fronts",
+      "collection": "STUDDED LEATHER",
+      "rarity": 0,
+      "price": 250,
+      "story": "Made gold grills at a mall kiosk in East Point. Business boomed when the vampires needed fronts to hide the fangs.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.08,
+        0.36,
+        0.24
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.72,
+        0.56,
+        0.32
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "studs",
+        "double_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "bomber",
+        "bottom": "baggy",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black hoodie under the bomber",
+        "outer": "emerald leather bomber, gold studs down the zip",
+        "bottom": "baggy black denim, hems dragging",
+        "shoes": "wheat nubuck work boots, laces loose",
+        "accessories": "gold-tint shades, gold studs, two rope chains, rings"
+      }
+    },
+    {
+      "id": "sl_one_hit_wonder",
+      "name": "One-Hit Wonder",
+      "collection": "STUDDED LEATHER",
+      "rarity": 0,
+      "price": 250,
+      "story": "Outerscope signed her for one single and dropped her the night the city fell. The horde still knows every word.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.86,
+        0.36,
+        0.56
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.84,
+        0.4,
+        0.58
+      ],
+      "accent": [
+        0.84,
+        0.86,
+        0.9
+      ],
+      "trim": [
+        0.9,
+        0.88,
+        0.86
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "spikes",
+        "choker",
+        "rings"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "biker",
+        "bottom": "skinny",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "patent",
+        "bottom": "patent"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black fishnet mesh, sleeves to the knuckle",
+        "outer": "bubblegum patent biker, chrome cones on the shoulders",
+        "bottom": "black patent skinnies, shining like wet paint",
+        "shoes": "pink patent platform boots, five-inch stack",
+        "accessories": "pop-star shades, chrome cones, O-ring choker, rings"
+      }
+    },
+    {
+      "id": "sl_walk_ins_welcome",
+      "name": "Walk-Ins Welcome",
+      "collection": "STUDDED LEATHER",
+      "rarity": 0,
+      "price": 200,
+      "story": "Still cutting fades at 3AM in a Vine City barbershop. Walk-ins welcome. The straight razor decides how welcome.",
+      "top": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "outer": [
+        0.4,
+        0.07,
+        0.1
+      ],
+      "bottom": [
+        0.14,
+        0.18,
+        0.3
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "finish": "leather",
+      "accessories": [
+        "studs",
+        "studded_belt",
+        "holster",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "cropped",
+        "bottom": "stacked",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "white tee, sleeves rolled twice",
+        "outer": "short oxblood leather jacket, studded down the front",
+        "bottom": "indigo jeans stacked over the creepers",
+        "shoes": "black suede creepers on a double crepe sole",
+        "accessories": "studded belt, straight-razor holster, wallet chain, rings"
+      }
+    },
+    {
+      "id": "sl_hood_ornament",
+      "name": "Hood Ornament",
+      "collection": "STUDDED LEATHER",
+      "rarity": 0,
+      "price": 200,
+      "story": "The horde caught him by the hood in a Peoplestown alley. He studded it that night. Now the hood bites back.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.3,
+        0.31,
+        0.33
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.7,
+        0.7,
+        0.68
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.62,
+        0.62,
+        0.64
+      ],
+      "finish": "leather",
+      "accessories": [
+        "hood_up",
+        "bandana",
+        "studs",
+        "fingerless_gloves",
+        "knee_pads"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "zip_hoodie",
+        "bottom": "shorts",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "leather"
+      },
+      "pattern": "cobweb",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black racerback tank",
+        "outer": "gunmetal leather zip hoodie, studded hood seam, silver cobweb",
+        "bottom": "black leather long shorts over pale grey tights",
+        "shoes": "grey trail runners, laces swapped for cord",
+        "accessories": "hood up, pale grey bandana, cut-finger gloves, knee pads"
+      }
+    },
+    {
+      "id": "sl_thirty_years_of_thursdays",
+      "name": "Thirty Years of Thursdays",
+      "collection": "STUDDED LEATHER",
+      "rarity": 0,
+      "price": 150,
+      "story": "The leather bar off Tenth Street burned the first week. Thursday didn't. He still dresses for it, harness and all.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": null,
+      "bottom": [
+        0.5,
+        0.58,
+        0.7
+      ],
+      "shoes": [
+        0.36,
+        0.08,
+        0.1
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "finish": "leather",
+      "accessories": [
+        "cap",
+        "harness",
+        "spiked_collar",
+        "wrist_cuffs",
+        "studded_belt"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "none",
+        "bottom": "bootcut",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "leather",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black leather tank, cut close",
+        "outer": null,
+        "bottom": "faded blue bootcut jeans, worn white at the knee",
+        "shoes": "oxblood engineer boots, buckled at the shin",
+        "accessories": "leather cap, chest harness, spiked collar, cuffs, studded belt"
+      }
+    }
+  ]
+}

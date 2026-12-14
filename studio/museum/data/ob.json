@@ -1,0 +1,1320 @@
+{
+  "wing": {
+    "id": "ob",
+    "name": "OPIUM BLACK",
+    "subtitle": "The house style: gloss, matte and washed black",
+    "note": "Before the fires, black was a mood. After, it became camouflage, armour and religion: gloss leather over washed denim, silver crosses catching the burning Atlanta skyline at 3AM. Every fit in this wing is the house style carried to the end of the world.",
+    "palette": [
+      [
+        0.07,
+        0.07,
+        0.08
+      ],
+      [
+        0.8,
+        0.82,
+        0.86
+      ],
+      [
+        0.22,
+        0.22,
+        0.24
+      ],
+      [
+        0.45,
+        0.05,
+        0.07
+      ],
+      [
+        0.88,
+        0.85,
+        0.78
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "ob_saint_of_sweet_auburn",
+      "name": "Saint of Sweet Auburn",
+      "collection": "OPIUM BLACK",
+      "rarity": 3,
+      "price": 4200,
+      "story": "At 3AM he walked out of his own wake on Auburn Avenue. The horde knelt. Nobody has asked him how.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.06,
+        0.06,
+        0.07
+      ],
+      "bottom": [
+        0.18,
+        0.18,
+        0.19
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "trim": [
+        0.78,
+        0.8,
+        0.84
+      ],
+      "finish": "leather",
+      "accessories": [
+        "crown_thorns",
+        "shades",
+        "rosary",
+        "rings",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "duster",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "patent",
+        "bottom": "leather"
+      },
+      "pattern": "crosses",
+      "patternOn": "outer",
+      "layers": {
+        "top": "sheer black mesh longsleeve",
+        "outer": "ankle-length patent duster, hand-set silver crosses",
+        "bottom": "washed black leather flares, split at the hem",
+        "shoes": "triple-sole platform boots, silver straps",
+        "accessories": "silver-wire crown of thorns, oval shades, rosary, rings, belt chain"
+      }
+    },
+    {
+      "id": "ob_gilded_hearse",
+      "name": "Gilded Hearse",
+      "collection": "OPIUM BLACK",
+      "rarity": 3,
+      "price": 4800,
+      "story": "Drives the last gold-trimmed hearse from Vine City to Westview every night. The suit matches the car. So will you.",
+      "top": [
+        0.08,
+        0.07,
+        0.07
+      ],
+      "outer": [
+        0.09,
+        0.07,
+        0.07
+      ],
+      "bottom": [
+        0.19,
+        0.16,
+        0.11
+      ],
+      "shoes": [
+        0.6,
+        0.46,
+        0.18
+      ],
+      "accent": [
+        0.86,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.84,
+        0.66,
+        0.29
+      ],
+      "finish": "leather",
+      "accessories": [
+        "wide_hat",
+        "shades",
+        "gloves",
+        "double_chain",
+        "cross_pendant",
+        "rings"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "blazer",
+        "bottom": "bootcut",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "velvet",
+        "bottom": "leather"
+      },
+      "pattern": "snakeskin",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "fine black cashmere turtleneck",
+        "outer": "black velvet blazer, gold buttons, sharp shoulder",
+        "bottom": "bronze-black leather bootcuts, gold-foiled python",
+        "shoes": "burnished gold pointed boots",
+        "accessories": "wide black brim, gold-rim shades, driving gloves, gold chains, cross"
+      }
+    },
+    {
+      "id": "ob_spire_coat_check",
+      "name": "Spire Coat Check",
+      "collection": "OPIUM BLACK",
+      "rarity": 2,
+      "price": 1500,
+      "story": "The brokers fled Peachtree Spire first and left their trenches at coat check. Scrip is the only market now.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "shoes": [
+        0.42,
+        0.07,
+        0.09
+      ],
+      "accent": [
+        0.42,
+        0.44,
+        0.47
+      ],
+      "trim": [
+        0.4,
+        0.05,
+        0.08
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "gloves",
+        "lock_pendant",
+        "sling_bag"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "trench",
+        "bottom": "skinny",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "leather",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black silk shirt, buttoned to the throat",
+        "outer": "belted double-breasted leather trench, gunmetal buckle",
+        "bottom": "charcoal waxed denim, razor-slim",
+        "shoes": "polished oxblood square-toe boots",
+        "accessories": "narrow shades, oxblood gloves, gunmetal padlock, oxblood sling"
+      }
+    },
+    {
+      "id": "ob_bone_collar",
+      "name": "Bone Collar",
+      "collection": "OPIUM BLACK",
+      "rarity": 2,
+      "price": 1150,
+      "story": "Fleece off a Midtown doorman who held the door too long. Bone-white so the crew can find you in the smoke.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.09,
+        0.08,
+        0.08
+      ],
+      "bottom": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "shoes": [
+        0.86,
+        0.83,
+        0.74
+      ],
+      "accent": [
+        0.88,
+        0.85,
+        0.78
+      ],
+      "trim": [
+        0.9,
+        0.86,
+        0.68
+      ],
+      "finish": "fur",
+      "accessories": [
+        "beanie",
+        "shades",
+        "chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "shearling",
+        "bottom": "stacked",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "suede",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "washed black hoodie, hood down",
+        "outer": "black suede shearling, bone fleece collar and cuffs",
+        "bottom": "ash-washed black denim, stacked to the shin",
+        "shoes": "bone-white combat boots",
+        "accessories": "bone ribbed beanie, square shades, bone-white chain, rings"
+      }
+    },
+    {
+      "id": "ob_widow_of_little_five",
+      "name": "Widow of Little Five",
+      "collection": "OPIUM BLACK",
+      "rarity": 2,
+      "price": 1350,
+      "story": "A silver web stitched over one shoulder. Every messenger who wore it before you is still caught in it.",
+      "top": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.72,
+        0.08,
+        0.1
+      ],
+      "trim": [
+        0.78,
+        0.8,
+        0.84
+      ],
+      "finish": "leather",
+      "accessories": [
+        "veil",
+        "choker",
+        "wrist_cuffs",
+        "studded_belt"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "biker",
+        "bottom": "kilt",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "wool"
+      },
+      "pattern": "cobweb",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black longsleeve, cut long past the hips",
+        "outer": "asymmetric biker, silver cobweb over the shoulder",
+        "bottom": "charcoal wool kilt wrapped over leather pants",
+        "shoes": "lace-up platform boots, hourglass-red straps",
+        "accessories": "silver net veil, choker, hourglass-red cuffs, studded belt"
+      }
+    },
+    {
+      "id": "ob_five_points_eclipse",
+      "name": "Five Points Eclipse",
+      "collection": "OPIUM BLACK",
+      "rarity": 2,
+      "price": 1800,
+      "story": "Gold lining, collar up like a corona. One turn of the cape on the Five Points platform and every fire goes dark.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.06,
+        0.06,
+        0.07
+      ],
+      "bottom": [
+        0.26,
+        0.06,
+        0.08
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.86,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.8,
+        0.58,
+        0.2
+      ],
+      "finish": "latex",
+      "accessories": [
+        "visor_shades",
+        "cape_clasp",
+        "harness",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "cape",
+        "bottom": "drop_crotch",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "patent",
+        "bottom": "velvet"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "ribbed black tank",
+        "outer": "high-collar vinyl cape, gold satin lining",
+        "bottom": "oxblood velvet drop-crotch, low and heavy",
+        "shoes": "steel-shank combat boots",
+        "accessories": "visor shades, gold clasp, harness, fingerless mitts"
+      }
+    },
+    {
+      "id": "ob_porch_light",
+      "name": "Porch Light",
+      "collection": "OPIUM BLACK",
+      "rarity": 1,
+      "price": 650,
+      "story": "Hood up, coat open, shades on. Still delivering to Kirkwood porches where the light's on and nobody answers.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "shoes": [
+        0.38,
+        0.37,
+        0.36
+      ],
+      "accent": [
+        0.9,
+        0.6,
+        0.22
+      ],
+      "trim": [
+        0.58,
+        0.58,
+        0.6
+      ],
+      "finish": "denim",
+      "accessories": [
+        "hood_up",
+        "shades",
+        "cross_pendant",
+        "sling_bag"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "coat",
+        "bottom": "flare",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "wool",
+        "bottom": "denim"
+      },
+      "pattern": "bleached",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "heavyweight black hoodie, hood up",
+        "outer": "knee-length black wool coat, worn open",
+        "bottom": "faded black flares, bleach-spattered",
+        "shoes": "ash-grey creepers",
+        "accessories": "hood up, amber-rim shades, amber cross, grey sling"
+      }
+    },
+    {
+      "id": "ob_measure_twice",
+      "name": "Measure Twice",
+      "collection": "OPIUM BLACK",
+      "rarity": 1,
+      "price": 600,
+      "story": "Last tailor on Broad Street, cutting capes for vampires by candlelight. Measures twice. Stakes once.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.15,
+        0.15,
+        0.16
+      ],
+      "shoes": [
+        0.42,
+        0.07,
+        0.09
+      ],
+      "accent": [
+        0.72,
+        0.58,
+        0.3
+      ],
+      "trim": [
+        0.86,
+        0.82,
+        0.7
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "safety_pins",
+        "rings",
+        "wrist_cuffs",
+        "chain"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "cropped",
+        "bottom": "baggy",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "wool",
+        "bottom": "wool"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black poplin shirt, buttoned up",
+        "outer": "half-made cropped jacket, still in white basting",
+        "bottom": "charcoal wool trousers, pleated and wide",
+        "shoes": "oxblood creepers on a gum sole",
+        "accessories": "brass pins at the chest, brass rings, cuff, chain"
+      }
+    },
+    {
+      "id": "ob_ghost_bike",
+      "name": "Ghost Bike",
+      "collection": "OPIUM BLACK",
+      "rarity": 1,
+      "price": 450,
+      "story": "Painted her bike bone-white like the memorials chained up along Ponce. Even the horde leaves a ghost bike alone.",
+      "top": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "shoes": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "accent": [
+        0.88,
+        0.85,
+        0.78
+      ],
+      "trim": [
+        0.86,
+        0.83,
+        0.74
+      ],
+      "finish": "denim",
+      "accessories": [
+        "cap",
+        "chain",
+        "sling_bag",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "trucker",
+        "bottom": "cargo",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "waxed_denim",
+        "bottom": "canvas"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black waffle thermal",
+        "outer": "coated black denim trucker, gloss as wet asphalt",
+        "bottom": "black canvas cargos, bellows pockets",
+        "shoes": "white low sneakers",
+        "accessories": "black cycling cap, bone-white chain, messenger sling, mitts"
+      }
+    },
+    {
+      "id": "ob_bankhead_bonfire",
+      "name": "Bankhead Bonfire",
+      "collection": "OPIUM BLACK",
+      "rarity": 1,
+      "price": 700,
+      "story": "Hotlanta finally earned the name. Down on Bankhead, he just dressed for the neighbourhood.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.72,
+        0.42,
+        0.26
+      ],
+      "trim": [
+        0.9,
+        0.36,
+        0.1
+      ],
+      "finish": "leather",
+      "accessories": [
+        "bandana",
+        "double_chain",
+        "studs",
+        "rings"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "cropped",
+        "bottom": "stacked",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "leather"
+      },
+      "pattern": "flames",
+      "patternOn": "outer",
+      "layers": {
+        "top": "ribbed black tank",
+        "outer": "boxy cropped leather, flames licking up from the hem",
+        "bottom": "washed black leather pants, stacked at the boot",
+        "shoes": "pointed elastic-side boots",
+        "accessories": "flame-orange bandana over the face, copper chains, studs, rings"
+      }
+    },
+    {
+      "id": "ob_360_deal",
+      "name": "360 Deal",
+      "collection": "OPIUM BLACK",
+      "rarity": 1,
+      "price": 750,
+      "story": "Signed a 360 deal in blood the week before the fall. The label owns his masters, his publishing and his nights.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.08,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.86,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.86,
+        0.68,
+        0.3
+      ],
+      "finish": "fur",
+      "accessories": [
+        "shades",
+        "double_chain",
+        "lock_pendant",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "fur_coat",
+        "bottom": "drop_crotch",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "fur",
+        "bottom": "leather"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "boxy black tee",
+        "outer": "knee-length black fox, label-issued",
+        "bottom": "washed black leather drop-crotch",
+        "shoes": "black platform boots, gold straps",
+        "accessories": "black shades, two gold chains, gold padlock, rings"
+      }
+    },
+    {
+      "id": "ob_mourning_press",
+      "name": "Mourning Press",
+      "collection": "OPIUM BLACK",
+      "rarity": 1,
+      "price": 800,
+      "story": "Carried six messengers down Memorial Drive this month. Keeps the vest pressed for the seventh.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.15,
+        0.15,
+        0.16
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.42,
+        0.44,
+        0.47
+      ],
+      "trim": [
+        0.32,
+        0.32,
+        0.34
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "gloves",
+        "rosary"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "vest",
+        "bottom": "bootcut",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "lace",
+        "outer": "leather",
+        "bottom": "wool"
+      },
+      "pattern": "lace",
+      "patternOn": "top",
+      "layers": {
+        "top": "black lace shirt, buttoned high",
+        "outer": "fitted black leather waistcoat",
+        "bottom": "charcoal wool bootcuts, pressed crease",
+        "shoes": "black square-toe boots, buffed to a shine",
+        "accessories": "funeral shades, black gloves, gunmetal rosary"
+      }
+    },
+    {
+      "id": "ob_moth_hours",
+      "name": "Moth Hours",
+      "collection": "OPIUM BLACK",
+      "rarity": 0,
+      "price": 300,
+      "story": "The moths got to the closet before the horde got to the building. Holes in all the right places.",
+      "top": [
+        0.14,
+        0.14,
+        0.15
+      ],
+      "outer": null,
+      "bottom": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "shoes": [
+        0.86,
+        0.83,
+        0.74
+      ],
+      "accent": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "knit",
+      "accessories": [
+        "ski_mask",
+        "shades",
+        "chain"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "none",
+        "bottom": "stacked",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "mohair",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "distressed",
+      "patternOn": "top",
+      "layers": {
+        "top": "moth-eaten washed-black mohair, ladder runs",
+        "outer": null,
+        "bottom": "jet black denim, stacked at the ankle",
+        "shoes": "cracked bone-white high-tops",
+        "accessories": "hand-knit ski mask, shades over it, one chain"
+      }
+    },
+    {
+      "id": "ob_fit_check",
+      "name": "Fit Check",
+      "collection": "OPIUM BLACK",
+      "rarity": 0,
+      "price": 250,
+      "story": "Shoots a fit check in a dead shop window every night before dawn. No signal since March. The drafts are immaculate.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "shoes": [
+        0.6,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "trim": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "double_chain",
+        "cross_pendant",
+        "rings"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "biker",
+        "bottom": "bootcut",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "sheer black mesh top",
+        "outer": "black leather biker, silver zips",
+        "bottom": "washed black denim bootcuts",
+        "shoes": "red high-tops, the only colour he owns",
+        "accessories": "night shades, two chains, cross, rings"
+      }
+    },
+    {
+      "id": "ob_four_blacks",
+      "name": "Four Blacks",
+      "collection": "OPIUM BLACK",
+      "rarity": 0,
+      "price": 150,
+      "story": "Blue-black, plum-black, brown-black, bottle-green. By firelight none of it matches. In the dark, all of it does.",
+      "top": [
+        0.11,
+        0.07,
+        0.12
+      ],
+      "outer": [
+        0.07,
+        0.08,
+        0.12
+      ],
+      "bottom": [
+        0.21,
+        0.17,
+        0.13
+      ],
+      "shoes": [
+        0.07,
+        0.12,
+        0.09
+      ],
+      "accent": [
+        0.72,
+        0.58,
+        0.3
+      ],
+      "trim": [
+        0.72,
+        0.58,
+        0.3
+      ],
+      "finish": "denim",
+      "accessories": [
+        "beanie",
+        "safety_pins",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "trucker",
+        "bottom": "skinny",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "plum-black hoodie",
+        "outer": "blue-black denim trucker, buttoned to the collar",
+        "bottom": "brown-black skinny denim",
+        "shoes": "bottle-green-black high-tops",
+        "accessories": "blue-black beanie, brass safety pins, brass wallet chain"
+      }
+    },
+    {
+      "id": "ob_drip",
+      "name": "Drip",
+      "collection": "OPIUM BLACK",
+      "rarity": 0,
+      "price": 300,
+      "story": "Learned on Moreland that blood slides off patent and soaks into suede. Went gloss head to toe. That's drip.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.06,
+        0.06,
+        0.07
+      ],
+      "bottom": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "shoes": [
+        0.62,
+        0.64,
+        0.68
+      ],
+      "accent": [
+        0.9,
+        0.9,
+        0.92
+      ],
+      "trim": [
+        0.9,
+        0.9,
+        0.92
+      ],
+      "finish": "latex",
+      "accessories": [
+        "visor_shades",
+        "choker",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "bomber",
+        "bottom": "flare",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "latex",
+        "outer": "patent",
+        "bottom": "latex"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black latex turtleneck",
+        "outer": "gloss patent bomber, ribbed cuffs",
+        "bottom": "black latex flares, swallowing the boots",
+        "shoes": "chrome square-toe boots",
+        "accessories": "visor shades, choker, chrome rings, belt"
+      }
+    },
+    {
+      "id": "ob_ashfall",
+      "name": "Ashfall",
+      "collection": "OPIUM BLACK",
+      "rarity": 0,
+      "price": 200,
+      "story": "It started snowing in November. Then it got warmer and kept falling. That isn't snow.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.14,
+        0.14,
+        0.15
+      ],
+      "bottom": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "shoes": [
+        0.38,
+        0.37,
+        0.36
+      ],
+      "accent": [
+        0.42,
+        0.44,
+        0.47
+      ],
+      "trim": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "finish": "denim",
+      "accessories": [
+        "bucket_hat",
+        "respirator",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "vest",
+        "bottom": "cargo",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "denim",
+        "bottom": "nylon"
+      },
+      "pattern": "bleached",
+      "patternOn": "outer",
+      "layers": {
+        "top": "charcoal thermal, ash in the weave",
+        "outer": "black denim vest, blotched grey with ash",
+        "bottom": "black ripstop cargos",
+        "shoes": "combat boots gone grey with ash",
+        "accessories": "ash-grey bucket hat, respirator, fingerless gloves"
+      }
+    },
+    {
+      "id": "ob_high_noon_at_3am",
+      "name": "High Noon at 3AM",
+      "collection": "OPIUM BLACK",
+      "rarity": 0,
+      "price": 250,
+      "story": "The shades stay on. With Midtown burning end to end, it's brighter out here than noon ever was.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "shoes": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "accent": [
+        0.92,
+        0.5,
+        0.15
+      ],
+      "trim": [
+        0.92,
+        0.5,
+        0.15
+      ],
+      "finish": "leather",
+      "accessories": [
+        "visor_shades",
+        "durag"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "biker",
+        "bottom": "parachute",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "nylon"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black longsleeve",
+        "outer": "black leather biker, zips catching the fire",
+        "bottom": "black parachute pants, toggled at the ankle",
+        "shoes": "white low sneakers",
+        "accessories": "black visor shades with fire-orange rims, black durag"
+      }
+    },
+    {
+      "id": "ob_second_skin",
+      "name": "Second Skin",
+      "collection": "OPIUM BLACK",
+      "rarity": 0,
+      "price": 200,
+      "story": "Leather shirt, leather jeans, leather gloves in an Atlanta August. Teeth slide right off. He stopped sweating in June.",
+      "top": [
+        0.06,
+        0.06,
+        0.07
+      ],
+      "outer": null,
+      "bottom": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "shoes": [
+        0.42,
+        0.07,
+        0.09
+      ],
+      "accent": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "trim": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "finish": "leather",
+      "accessories": [
+        "gloves",
+        "belt",
+        "chain"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "none",
+        "bottom": "skinny",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "leather",
+        "outer": null,
+        "bottom": "leather"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "gloss black leather shirt, snapped to the collar",
+        "outer": null,
+        "bottom": "matte black leather jeans, tucked into the boots",
+        "shoes": "oxblood moto boots, silver buckles",
+        "accessories": "oxblood leather gloves, leather belt, silver chain"
+      }
+    },
+    {
+      "id": "ob_release_day",
+      "name": "Release Day",
+      "collection": "OPIUM BLACK",
+      "rarity": 0,
+      "price": 350,
+      "story": "The line for the last sneaker drop on Peachtree never moved. Nobody in it was breathing. She walked to the front.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": null,
+      "bottom": [
+        0.19,
+        0.19,
+        0.21
+      ],
+      "shoes": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "accent": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "trim": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "cap",
+        "chain",
+        "backpack"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "none",
+        "bottom": "drop_crotch",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": null,
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "boxy black tee",
+        "outer": null,
+        "bottom": "washed black drop-crotch denim, slim at the ankle",
+        "shoes": "white high-tops, unworn till tonight",
+        "accessories": "black cap, silver chain, backpack"
+      }
+    }
+  ]
+}

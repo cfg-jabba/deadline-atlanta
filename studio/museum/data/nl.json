@@ -1,0 +1,1334 @@
+{
+  "wing": {
+    "id": "nl",
+    "name": "NIGHT LORD",
+    "subtitle": "Velvet, lace and blood. Couture for the long night.",
+    "note": "The court that keeps The Count's hours, from his velvet boardroom above Peachtree down to the mausoleums of Oakland. Velvet suits and frock coats, capes with standing collars, crimson satin linings, lace at the throat and silver crosses worn as a private joke. In a city that ends every night at dawn, the Night Lords are the only ones planning to outlive it.",
+    "palette": [
+      [
+        0.07,
+        0.06,
+        0.07
+      ],
+      [
+        0.62,
+        0.05,
+        0.09
+      ],
+      [
+        0.86,
+        0.83,
+        0.76
+      ],
+      [
+        0.34,
+        0.07,
+        0.09
+      ],
+      [
+        0.8,
+        0.82,
+        0.86
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "nl_count_of_clearance",
+      "name": "Count of Clearance",
+      "collection": "NIGHT LORD",
+      "rarity": 0,
+      "price": 150,
+      "story": "Bought the cape and the BITE ME tee at a Halloween pop-up in Tucker. Somebody read the shirt.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.46,
+        0.53,
+        0.62
+      ],
+      "shoes": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.62,
+        0.05,
+        0.09
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "cape_clasp",
+        "rings",
+        "shades"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "cape",
+        "bottom": "baggy",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "satin",
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "layers": {
+        "top": "black costume tee, BITE ME over a thorned heart",
+        "outer": "pop-up shop satin cape, red lining, stiff paper collar",
+        "bottom": "light-wash baggy jeans, frayed where they drag",
+        "shoes": "beat white high-tops, laces never tied",
+        "accessories": "plastic gold bat clasp, costume rings, drugstore shades"
+      },
+      "print": "BITE ME",
+      "motif": "heart"
+    },
+    {
+      "id": "nl_o_negative_express",
+      "name": "O-Negative Express",
+      "collection": "NIGHT LORD",
+      "rarity": 0,
+      "price": 300,
+      "story": "Runs chilled O-negative to The Count's table in white velvet. One spill and he's the next delivery.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "bottom": [
+        0.3,
+        0.3,
+        0.32
+      ],
+      "shoes": [
+        0.58,
+        0.06,
+        0.1
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.64,
+        0.05,
+        0.09
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "sling_bag",
+        "fingerless_gloves",
+        "cross_pendant",
+        "shades"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "trucker",
+        "bottom": "stacked",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "velvet",
+        "bottom": "denim"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black ribbed turtleneck",
+        "outer": "white velvet trucker jacket, blood-red topstitching",
+        "bottom": "washed charcoal denim, stacked over the boot",
+        "shoes": "blood-red patent combat boots",
+        "accessories": "insulated blood-bag sling, riding mitts, silver cross, shades"
+      }
+    },
+    {
+      "id": "nl_sunday_worst",
+      "name": "Sunday Worst",
+      "collection": "NIGHT LORD",
+      "rarity": 0,
+      "price": 200,
+      "story": "Nobody claimed this choir robe at a Lithonia dry cleaner, so he sewed crosses on it. Vampires laugh too hard to bite.",
+      "top": [
+        0.86,
+        0.85,
+        0.82
+      ],
+      "outer": [
+        0.13,
+        0.2,
+        0.52
+      ],
+      "bottom": [
+        0.4,
+        0.39,
+        0.4
+      ],
+      "shoes": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.85,
+        0.7,
+        0.34
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "wide_hat",
+        "gloves",
+        "cross_pendant",
+        "safety_pins"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "duster",
+        "bottom": "drop_crotch",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "satin",
+        "bottom": "wool"
+      },
+      "pattern": "crosses",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white church shirt, buttoned to the throat",
+        "outer": "royal-blue satin choir robe, gold crosses sewn all over",
+        "bottom": "ash wool drop-crotch trousers",
+        "shoes": "black creepers on a fat crepe sole",
+        "accessories": "blue church hat to match, black gloves, gold cross, pins"
+      }
+    },
+    {
+      "id": "nl_english_avenue_elegy",
+      "name": "English Avenue Elegy",
+      "collection": "NIGHT LORD",
+      "rarity": 0,
+      "price": 250,
+      "story": "Reads poems to the horde at a dead bus stop on English Avenue. They never clap, but they never leave early.",
+      "top": [
+        0.86,
+        0.83,
+        0.76
+      ],
+      "outer": null,
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.36,
+        0.07,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.09,
+        0.08,
+        0.09
+      ],
+      "finish": "mesh",
+      "accessories": [
+        "choker",
+        "wrist_cuffs",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "none",
+        "bottom": "skinny",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "lace",
+        "outer": null,
+        "bottom": "leather"
+      },
+      "pattern": "lace",
+      "patternOn": "top",
+      "layers": {
+        "top": "bone poet shirt under black lace, ruffled jabot",
+        "outer": null,
+        "bottom": "black leather skinnies, waxed to a dull shine",
+        "shoes": "oxblood pointed boots, side zips",
+        "accessories": "velvet choker, lace wrist cuffs, rings, plain black belt"
+      }
+    },
+    {
+      "id": "nl_thirst_trap",
+      "name": "Thirst Trap",
+      "collection": "NIGHT LORD",
+      "rarity": 0,
+      "price": 300,
+      "story": "Waits in the doorway of a dead Castleberry Hill lounge in sheer black lace and red latex. The thirst is mutual.",
+      "top": [
+        0.74,
+        0.56,
+        0.5
+      ],
+      "outer": [
+        0.6,
+        0.06,
+        0.16
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.6,
+        0.06,
+        0.16
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.09,
+        0.08,
+        0.09
+      ],
+      "finish": "latex",
+      "accessories": [
+        "choker",
+        "harness",
+        "rings",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "vest",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "lace",
+        "outer": "latex",
+        "bottom": "latex"
+      },
+      "pattern": "lace",
+      "patternOn": "top",
+      "layers": {
+        "top": "black lace bodysuit over a nude lining, high neck",
+        "outer": "blood-red latex vest, zipped to the collarbone",
+        "bottom": "black latex flares, floor length",
+        "shoes": "blood-red patent platform boots",
+        "accessories": "black velvet choker, strap harness, rings, belt chain"
+      }
+    },
+    {
+      "id": "nl_five_percent_tint",
+      "name": "Five Percent Tint",
+      "collection": "NIGHT LORD",
+      "rarity": 0,
+      "price": 250,
+      "story": "Drives the court around by day in a church van, every window painted black. Five percent tint, zero percent sun.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.56,
+        0.56,
+        0.58
+      ],
+      "bottom": [
+        0.2,
+        0.2,
+        0.22
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "cap",
+        "shades",
+        "gloves",
+        "chain"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "blazer",
+        "bottom": "bootcut",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "velvet",
+        "bottom": "wool"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black ribbed turtleneck",
+        "outer": "dove-grey velvet livery jacket, one button",
+        "bottom": "charcoal wool bootcuts, pressed",
+        "shoes": "black patent high-tops, toes worn on the pedals",
+        "accessories": "black driver's cap, wraparound shades, driving gloves, chain"
+      }
+    },
+    {
+      "id": "nl_westview_outrider",
+      "name": "Westview Outrider",
+      "collection": "NIGHT LORD",
+      "rarity": 0,
+      "price": 200,
+      "story": "Rides Westview after midnight, stake driver on the hip, counting the graves that came up empty.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.34,
+        0.07,
+        0.09
+      ],
+      "bottom": [
+        0.58,
+        0.58,
+        0.6
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.8,
+        0.8,
+        0.78
+      ],
+      "finish": "leather",
+      "accessories": [
+        "bandana",
+        "gloves",
+        "holster",
+        "bullet_belt",
+        "cross_pendant"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "biker",
+        "bottom": "stacked",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "patent",
+        "bottom": "denim"
+      },
+      "pattern": "bleached",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black waffle thermal",
+        "outer": "oxblood patent biker, cracked pale at the elbows",
+        "bottom": "bleach-spotted grey denim, stacked over the boot",
+        "shoes": "black buckled moto boots",
+        "accessories": "red bandana, riding gloves, stake holster, silver rounds"
+      }
+    },
+    {
+      "id": "nl_frostbite",
+      "name": "Frostbite",
+      "collection": "NIGHT LORD",
+      "rarity": 0,
+      "price": 350,
+      "story": "Rode out the day in the walk-in freezer of a wing spot in East Point. Whatever bit him in there wasn't the frost.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.62,
+        0.66,
+        0.72
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "shoes": [
+        0.82,
+        0.85,
+        0.88
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.6,
+        0.06,
+        0.1
+      ],
+      "finish": "fur",
+      "accessories": [
+        "ski_mask",
+        "shades",
+        "gloves",
+        "chain"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "shearling",
+        "bottom": "bootcut",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "suede",
+        "bottom": "velvet"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black ribbed fisherman knit",
+        "outer": "frost-grey suede shearling, crimson fur collar and cuffs",
+        "bottom": "black velvet bootcuts, frost in the pile",
+        "shoes": "frost-white patent combat boots",
+        "accessories": "crimson ski mask, small oval shades, leather gloves, chain"
+      }
+    },
+    {
+      "id": "nl_cabbagetown_belfry",
+      "name": "Cabbagetown Belfry",
+      "collection": "NIGHT LORD",
+      "rarity": 1,
+      "price": 550,
+      "story": "Sleeps in an old Cabbagetown steeple with headphones on. The noon bells still find him.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.32,
+        0.31,
+        0.32
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.42,
+        0.3,
+        0.18
+      ],
+      "accent": [
+        0.7,
+        0.5,
+        0.26
+      ],
+      "trim": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "finish": "knit",
+      "accessories": [
+        "headphones",
+        "cape_clasp",
+        "rosary",
+        "belt"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "cape",
+        "bottom": "kilt",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "wool",
+        "bottom": "wool"
+      },
+      "pattern": "cobweb",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black longsleeve, cuffs chewed thin",
+        "outer": "dust-grey wool bell cape, silver cobweb over the shoulders",
+        "bottom": "black wool apron-kilt over narrow trousers",
+        "shoes": "tan lace-up boots, laces swapped for bell rope",
+        "accessories": "over-ear headphones, bronze cape clasp, rosary, rope belt"
+      }
+    },
+    {
+      "id": "nl_velvet_curfew",
+      "name": "Velvet Curfew",
+      "collection": "NIGHT LORD",
+      "rarity": 1,
+      "price": 800,
+      "story": "Curfew is sunrise. In three hundred years of service he has never once been home early.",
+      "top": [
+        0.1,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.08,
+        0.07,
+        0.08
+      ],
+      "bottom": [
+        0.84,
+        0.8,
+        0.7
+      ],
+      "shoes": [
+        0.36,
+        0.07,
+        0.09
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.82,
+        0.64,
+        0.28
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "shades",
+        "double_chain",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "coat",
+        "bottom": "flare",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "velvet",
+        "bottom": "wool"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black satin shirt, long collar points",
+        "outer": "black velvet hussar frock coat, gold braid frogging",
+        "bottom": "cream wool flares, pressed knife-sharp",
+        "shoes": "oxblood square-toe riding boots, high shine",
+        "accessories": "round black shades, two gold chains, rings, sabre belt"
+      }
+    },
+    {
+      "id": "nl_house_red",
+      "name": "House Red",
+      "collection": "NIGHT LORD",
+      "rarity": 1,
+      "price": 400,
+      "story": "The Count's sommelier. Tonight's pour is AB-negative from a Decatur donor: notes of iron, panic and sweet tea.",
+      "top": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "outer": [
+        0.4,
+        0.06,
+        0.12
+      ],
+      "bottom": [
+        0.1,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.42,
+        0.42,
+        0.44
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.1,
+        0.09,
+        0.1
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "chain",
+        "rings",
+        "gloves"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "vest",
+        "bottom": "kilt",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "satin",
+        "bottom": "wool"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "bone dress shirt, sleeves held up with garters",
+        "outer": "wine-red satin waistcoat, cut close",
+        "bottom": "floor-length black sommelier's apron over trousers",
+        "shoes": "grey suede square-toe boots",
+        "accessories": "silver tasting cup on a chain, rings, black serving gloves"
+      }
+    },
+    {
+      "id": "nl_druid_hills_supper",
+      "name": "Druid Hills Supper",
+      "collection": "NIGHT LORD",
+      "rarity": 1,
+      "price": 650,
+      "story": "Still dresses for dinner in Druid Hills. Always the guest, never the meal.",
+      "top": [
+        0.86,
+        0.83,
+        0.76
+      ],
+      "outer": [
+        0.1,
+        0.27,
+        0.18
+      ],
+      "bottom": [
+        0.22,
+        0.22,
+        0.24
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "gloves",
+        "rings",
+        "cross_pendant"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "blazer",
+        "bottom": "bootcut",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "velvet",
+        "bottom": "wool"
+      },
+      "pattern": "stripes",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "bone cashmere turtleneck",
+        "outer": "bottle-green velvet smoking jacket, black satin shawl lapel",
+        "bottom": "charcoal tux bootcuts, black satin side stripe",
+        "shoes": "black patent square-toe boots",
+        "accessories": "black kid gloves, gold signet rings, tiny gold cross"
+      }
+    },
+    {
+      "id": "nl_violet_hour",
+      "name": "Violet Hour",
+      "collection": "NIGHT LORD",
+      "rarity": 1,
+      "price": 600,
+      "story": "Named for the ten minutes the sky over Stone Mountain turns violet before dawn. Minute eleven is for the living.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.34,
+        0.14,
+        0.38
+      ],
+      "bottom": [
+        0.3,
+        0.29,
+        0.32
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.1,
+        0.09,
+        0.11
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "visor_shades",
+        "harness",
+        "choker",
+        "rings"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "duster",
+        "bottom": "skinny",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "velvet",
+        "bottom": "leather"
+      },
+      "pattern": "snakeskin",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "sheer black mesh turtleneck",
+        "outer": "violet velvet ankle coat, cut to swing",
+        "bottom": "gunmetal python-embossed leather skinnies",
+        "shoes": "black creepers, double crepe sole",
+        "accessories": "wrap visor shades, leather corset harness, choker, rings"
+      }
+    },
+    {
+      "id": "nl_casket_quilt",
+      "name": "Casket Quilt",
+      "collection": "NIGHT LORD",
+      "rarity": 1,
+      "price": 700,
+      "story": "A vampire must rest in his own coffin, so he had its lining cut into a coat. Home is wherever dawn catches him.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.8,
+        0.6,
+        0.62
+      ],
+      "bottom": [
+        0.3,
+        0.11,
+        0.08
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.55,
+        0.3,
+        0.34
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "cross_pendant",
+        "rings",
+        "choker"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "coat",
+        "bottom": "stacked",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "satin",
+        "bottom": "velvet"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black ribbed turtleneck",
+        "outer": "blush satin coffin lining cut as a coat, button-tufted",
+        "bottom": "mahogany velvet trousers, stacked at the ankle",
+        "shoes": "black patent creepers",
+        "accessories": "silver cross, rings, black ribbon choker"
+      }
+    },
+    {
+      "id": "nl_crimson_nova",
+      "name": "Crimson Nova",
+      "collection": "NIGHT LORD",
+      "rarity": 2,
+      "price": 1650,
+      "story": "At 4AM she set off a crimson nova over the Downtown Connector. For one second every dead billboard lit red.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.62,
+        0.05,
+        0.09
+      ],
+      "bottom": [
+        0.86,
+        0.8,
+        0.66
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.62,
+        0.05,
+        0.09
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "cape_clasp",
+        "wrist_cuffs",
+        "leg_straps",
+        "studded_belt"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "cape",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "satin",
+        "bottom": "satin"
+      },
+      "pattern": "flames",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black mesh longline top",
+        "outer": "floor-sweeping crimson satin cape, wired standing collar",
+        "bottom": "champagne satin flares, crimson flames at the hem",
+        "shoes": "black patent platform boots",
+        "accessories": "silver cape chain, wrist cuffs, leg straps, studded belt"
+      }
+    },
+    {
+      "id": "nl_mausoleum_key",
+      "name": "Mausoleum Key",
+      "collection": "NIGHT LORD",
+      "rarity": 2,
+      "price": 1200,
+      "story": "Oakland Cemetery still locks at dusk. She has the only key, and the horde has learned to wait.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.48,
+        0.07,
+        0.1
+      ],
+      "bottom": [
+        0.46,
+        0.45,
+        0.44
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.08,
+        0.07,
+        0.08
+      ],
+      "finish": "knit",
+      "accessories": [
+        "lock_pendant",
+        "cape_clasp",
+        "gloves",
+        "rings"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "cape",
+        "bottom": "bootcut",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "wool",
+        "bottom": "wool"
+      },
+      "pattern": "plaid",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black cable-knit sweater, high ribbed neck",
+        "outer": "blood-red tartan cape, black overcheck, double shoulder tier",
+        "bottom": "ash flannel bootcut trousers",
+        "shoes": "black square-toe riding boots",
+        "accessories": "iron cemetery gate key on a chain, cape clasp, gloves, rings"
+      }
+    },
+    {
+      "id": "nl_borrowed_reflection",
+      "name": "Borrowed Reflection",
+      "collection": "NIGHT LORD",
+      "rarity": 2,
+      "price": 1450,
+      "story": "Vampires cast no reflection, so he wears one. The horde sees itself coming and hesitates.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.78,
+        0.8,
+        0.84
+      ],
+      "bottom": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "shoes": [
+        0.62,
+        0.05,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.62,
+        0.05,
+        0.09
+      ],
+      "finish": "latex",
+      "accessories": [
+        "shades",
+        "chain",
+        "wrist_cuffs",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "cropped",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "latex",
+        "outer": "patent",
+        "bottom": "latex"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black latex tank",
+        "outer": "boxy cropped jacket in mirror-silver patent, red lining",
+        "bottom": "black latex flares, floor length",
+        "shoes": "blood-red patent platform boots",
+        "accessories": "mirrored shades, silver chain, wrist cuffs, belt chain"
+      }
+    },
+    {
+      "id": "nl_buckhead_black_widow",
+      "name": "Buckhead Black Widow",
+      "collection": "NIGHT LORD",
+      "rarity": 2,
+      "price": 950,
+      "story": "Married well in Buckhead four times and buried all four husbands. Number five bit first.",
+      "top": [
+        0.3,
+        0.29,
+        0.3
+      ],
+      "outer": [
+        0.06,
+        0.06,
+        0.07
+      ],
+      "bottom": [
+        0.5,
+        0.49,
+        0.5
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "finish": "leather",
+      "accessories": [
+        "wide_hat",
+        "choker",
+        "gloves",
+        "belt"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "trench",
+        "bottom": "skinny",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "lace",
+        "outer": "patent",
+        "bottom": "wool"
+      },
+      "pattern": "lace",
+      "patternOn": "top",
+      "layers": {
+        "top": "black lace turtleneck over grey silk",
+        "outer": "belted black patent trench, double-breasted, gold buttons",
+        "bottom": "dove-grey wool cigarette trousers",
+        "shoes": "black patent pointed boots",
+        "accessories": "wide-brim mourning hat, jet choker, opera gloves"
+      }
+    },
+    {
+      "id": "nl_sire_of_the_bridge",
+      "name": "Sire of the Bridge",
+      "collection": "NIGHT LORD",
+      "rarity": 3,
+      "price": 4800,
+      "story": "The Count signed the first messenger in blood on the Jackson Street Bridge. Every runner since is his grandchild.",
+      "top": [
+        0.86,
+        0.83,
+        0.76
+      ],
+      "outer": [
+        0.07,
+        0.06,
+        0.07
+      ],
+      "bottom": [
+        0.6,
+        0.05,
+        0.09
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.82,
+        0.84,
+        0.88
+      ],
+      "trim": [
+        0.78,
+        0.8,
+        0.84
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "crown_thorns",
+        "rosary",
+        "double_chain",
+        "rings",
+        "gloves"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "blazer",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "velvet",
+        "bottom": "velvet"
+      },
+      "pattern": "crosses",
+      "patternOn": "outer",
+      "layers": {
+        "top": "bone satin shirt, buttoned to the throat",
+        "outer": "black velvet dinner jacket sewn with silver crosses",
+        "bottom": "crimson velvet flares pooling over the boot",
+        "shoes": "black velvet platform boots",
+        "accessories": "silver thorn crown, rosary, two silver chains, rings, gloves"
+      }
+    },
+    {
+      "id": "nl_blackout_bride",
+      "name": "Blackout Bride",
+      "collection": "NIGHT LORD",
+      "rarity": 3,
+      "price": 3600,
+      "story": "Said 'I do' under the Fox Theatre's stars the night the grid died. The groom didn't see dawn. She never has to.",
+      "top": [
+        0.1,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.88,
+        0.85,
+        0.8
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.86,
+        0.83,
+        0.78
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.6,
+        0.05,
+        0.09
+      ],
+      "finish": "latex",
+      "accessories": [
+        "veil",
+        "choker",
+        "cross_pendant",
+        "gloves",
+        "rings"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "coat",
+        "bottom": "kilt",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "lace",
+        "outer": "satin",
+        "bottom": "latex"
+      },
+      "pattern": "painted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black lace high-neck bodice",
+        "outer": "ivory satin opera coat, spattered in blood",
+        "bottom": "black latex bridal skirt over latex leggings",
+        "shoes": "bone lace-up pointed boots",
+        "accessories": "blood-soaked bridal veil, choker, silver cross, opera gloves"
+      }
+    }
+  ]
+}

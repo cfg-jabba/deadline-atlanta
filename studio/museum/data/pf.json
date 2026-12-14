@@ -1,0 +1,1337 @@
+{
+  "wing": {
+    "id": "pf",
+    "name": "PUFFER",
+    "subtitle": "Gloss, goose down and the long cold walk to dawn",
+    "note": "The grid died on the coldest night Atlanta had seen since the snow jam, in a city built for summer, and the messengers who lasted were the ones who dressed for the cold. This room is the puffer at every extreme: gloss black to the ankle, liquid gold, glazed silver, bubbles cut short over flared leather and stacked denim, quilted down capes and vests. Every piece here was worth killing the cold for.",
+    "palette": [
+      [
+        0.07,
+        0.06,
+        0.08
+      ],
+      [
+        0.93,
+        0.44,
+        0.12
+      ],
+      [
+        0.84,
+        0.66,
+        0.28
+      ],
+      [
+        0.12,
+        0.2,
+        0.55
+      ],
+      [
+        0.76,
+        0.8,
+        0.85
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "pf_count_down",
+      "name": "Count Down",
+      "collection": "PUFFER",
+      "rarity": 3,
+      "price": 4800,
+      "story": "The Piedmont Park geese were the meanest thing on Lake Clara Meer, horde included. Then the headcount went down.",
+      "top": [
+        0.09,
+        0.08,
+        0.1
+      ],
+      "outer": [
+        0.07,
+        0.06,
+        0.08
+      ],
+      "bottom": [
+        0.84,
+        0.8,
+        0.7
+      ],
+      "shoes": [
+        0.36,
+        0.06,
+        0.09
+      ],
+      "accent": [
+        0.82,
+        0.83,
+        0.87
+      ],
+      "trim": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "finish": "latex",
+      "accessories": [
+        "shades",
+        "fur_collar",
+        "chain",
+        "rosary",
+        "rings",
+        "gloves"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "puffer_long",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "patent",
+        "bottom": "leather"
+      },
+      "pattern": "crosses",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black ribbed turtleneck, zipped away under the collar",
+        "outer": "gloss black patent goose-down coat to the ankle, white crosses all over",
+        "bottom": "bone leather flares, a foot wide at the hem",
+        "shoes": "oxblood patent platform boots, coffin toe",
+        "accessories": "goose-feather ruff, wraparound shades, silver chain, pearl rosary, oxblood gloves"
+      }
+    },
+    {
+      "id": "pf_rated_to_zero",
+      "name": "Rated to Zero",
+      "collection": "PUFFER",
+      "rarity": 3,
+      "price": 3500,
+      "story": "A mummy sleeping bag rated to zero, sleeves sewn on with fishing line. The bank sign on Peachtree reads zero too.",
+      "top": [
+        0.2,
+        0.2,
+        0.22
+      ],
+      "outer": [
+        0.93,
+        0.44,
+        0.12
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.13,
+        0.13,
+        0.15
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "hood_up",
+        "goggles",
+        "chain",
+        "gloves"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "puffer_long",
+        "bottom": "stacked",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "denim"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "charcoal thermal, two layers deep",
+        "outer": "tangerine mummy sleeping bag to the ankle, sleeves sewn on, two-way zip",
+        "bottom": "black denim stacked thick at the ankle",
+        "shoes": "bone platform boots, laces tucked inside",
+        "accessories": "drawcord hood up, amber ski goggles, chain, ski gloves"
+      }
+    },
+    {
+      "id": "pf_engine_company_red",
+      "name": "Engine Company Red",
+      "collection": "PUFFER",
+      "rarity": 2,
+      "price": 1350,
+      "story": "Off a hook in the Auburn Avenue firehouse. The tones still drop for every fire in the city, and he picks one a night.",
+      "top": [
+        0.82,
+        0.79,
+        0.72
+      ],
+      "outer": [
+        0.8,
+        0.12,
+        0.1
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.88,
+        0.86,
+        0.42
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "respirator",
+        "cross_pendant",
+        "holster",
+        "gloves"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "puffer",
+        "bottom": "bootcut",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "leather"
+      },
+      "pattern": "reflective",
+      "patternOn": "outer",
+      "layers": {
+        "top": "bone thermal, cuffs chewed by smoke",
+        "outer": "gloss fire-engine puffer, triple reflective hoops",
+        "bottom": "black leather bootcuts, scorched at the knee",
+        "shoes": "white leather high-tops, soot on the toes",
+        "accessories": "half-face respirator, silver cross, axe holster, gloves"
+      }
+    },
+    {
+      "id": "pf_freezing_rain",
+      "name": "Freezing Rain",
+      "collection": "PUFFER",
+      "rarity": 2,
+      "price": 1150,
+      "story": "The ice storm glazed every pine in Ormewood. Limbs fell all night like gunfire, and the horde ran toward the noise.",
+      "top": [
+        0.16,
+        0.28,
+        0.2
+      ],
+      "outer": [
+        0.76,
+        0.8,
+        0.85
+      ],
+      "bottom": [
+        0.15,
+        0.27,
+        0.18
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.58,
+        0.8,
+        0.92
+      ],
+      "trim": [
+        0.58,
+        0.8,
+        0.92
+      ],
+      "finish": "latex",
+      "accessories": [
+        "visor_shades",
+        "chain",
+        "rings",
+        "gloves"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "puffer_long",
+        "bottom": "cargo",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "latex",
+        "bottom": "canvas"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "pine-green ribbed turtleneck",
+        "outer": "silver latex puffer to the shin, glazed like an iced branch",
+        "bottom": "pine canvas cargos tucked into the boots",
+        "shoes": "black moto boots, buckles iced shut",
+        "accessories": "ice-blue visor, silver chain, rings, insulated gloves"
+      }
+    },
+    {
+      "id": "pf_bread_and_milk",
+      "name": "Bread and Milk",
+      "collection": "PUFFER",
+      "rarity": 2,
+      "price": 1600,
+      "story": "Panic-bought at the first flake with the bread and milk. The first thing that bit him choked on a mouthful of down.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "bottom": [
+        0.22,
+        0.22,
+        0.24
+      ],
+      "shoes": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "accent": [
+        0.86,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "ski_mask",
+        "double_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "puffer",
+        "bottom": "drop_crotch",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "wool"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black heavyweight hoodie, drawcords cut off",
+        "outer": "monster white puffer, black saddle-stitch round every edge",
+        "bottom": "charcoal wool drop-crotch trousers, cuffed tight",
+        "shoes": "white leather tall high-tops, laces stripped",
+        "accessories": "black ski mask, two gold rope chains, gold rings"
+      }
+    },
+    {
+      "id": "pf_gold_dome_heist",
+      "name": "Gold Dome Heist",
+      "collection": "PUFFER",
+      "rarity": 2,
+      "price": 1800,
+      "story": "Peeled the gold leaf off the Capitol dome one ladder at a time. Dahlonega gold, and he wears every flake of it.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.84,
+        0.66,
+        0.28
+      ],
+      "bottom": [
+        0.12,
+        0.11,
+        0.1
+      ],
+      "shoes": [
+        0.78,
+        0.6,
+        0.25
+      ],
+      "accent": [
+        0.88,
+        0.7,
+        0.32
+      ],
+      "trim": [
+        0.36,
+        0.34,
+        0.3
+      ],
+      "finish": "latex",
+      "accessories": [
+        "durag",
+        "shades",
+        "chain",
+        "rings",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "puffer",
+        "bottom": "skinny",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "patent",
+        "bottom": "leather"
+      },
+      "pattern": "snakeskin",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black ribbed tank, nothing else needed",
+        "outer": "liquid-gold patent bubble puffer, zipped to the chin",
+        "bottom": "black python-embossed leather skinnies",
+        "shoes": "gold patent square-toe boots",
+        "accessories": "smoke silk durag, gold shades, rope chain, cuffs, rings"
+      }
+    },
+    {
+      "id": "pf_big_cat_boulevard",
+      "name": "Big Cat Boulevard",
+      "collection": "PUFFER",
+      "rarity": 1,
+      "price": 750,
+      "story": "The big cats walked out of the Grant Park zoo in week one. She kept the print. The cats kept Boulevard.",
+      "top": [
+        0.1,
+        0.09,
+        0.09
+      ],
+      "outer": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "bottom": [
+        0.3,
+        0.3,
+        0.32
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "wide_hat",
+        "choker",
+        "rings",
+        "gloves"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "puffer_long",
+        "bottom": "parachute",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "velvet",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "leopard",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black velvet longsleeve, slashed at the collarbone",
+        "outer": "snow-leopard gloss puffer to the ankle, collar up",
+        "bottom": "charcoal parachute pants, toggles cinched at the shin",
+        "shoes": "black suede square-toe boots",
+        "accessories": "black wide-brim hat, velvet choker, silver rings, black gloves"
+      }
+    },
+    {
+      "id": "pf_pawn_ticket",
+      "name": "Pawn Ticket",
+      "collection": "PUFFER",
+      "rarity": 1,
+      "price": 650,
+      "story": "Pawned his chain on Campbellton Road for this coat the first cold night. The chain was prettier. The coat is warmer.",
+      "top": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "outer": [
+        0.4,
+        0.09,
+        0.11
+      ],
+      "bottom": [
+        0.56,
+        0.64,
+        0.74
+      ],
+      "shoes": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "accent": [
+        0.72,
+        0.58,
+        0.3
+      ],
+      "trim": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "finish": "leather",
+      "accessories": [
+        "beanie",
+        "gloves"
+      ],
+      "cut": {
+        "top": "thermal",
+        "outer": "puffer",
+        "bottom": "stacked",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "bone thermal, nothing round the neck",
+        "outer": "oxblood leather bubble puffer, pawn-shop mint",
+        "bottom": "light-wash denim stacked over the shoe",
+        "shoes": "white leather low sneakers, creased once",
+        "accessories": "black watch cap, work gloves"
+      }
+    },
+    {
+      "id": "pf_green_light",
+      "name": "Green Light",
+      "collection": "PUFFER",
+      "rarity": 1,
+      "price": 450,
+      "story": "A traffic light on Cleveland Avenue froze on green in the cold. She took it as permission and hasn't stopped since.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.62,
+        0.9,
+        0.18
+      ],
+      "bottom": [
+        0.11,
+        0.11,
+        0.12
+      ],
+      "shoes": [
+        0.42,
+        0.43,
+        0.42
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "visor_shades",
+        "studded_belt",
+        "chain",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "puffer",
+        "bottom": "stacked",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "waxed_denim"
+      },
+      "pattern": "stripes",
+      "patternOn": "outer",
+      "stripe": "racing",
+      "layers": {
+        "top": "black tee, collar stretched out",
+        "outer": "acid-green gloss puffer, twin black racing stripes",
+        "bottom": "waxed black denim, stacked thick over the boot",
+        "shoes": "grey rubber combat boots, laces wrapped twice",
+        "accessories": "wraparound visor, studded belt, chain, fingerless gloves"
+      }
+    },
+    {
+      "id": "pf_iced_out",
+      "name": "Iced Out",
+      "collection": "PUFFER",
+      "rarity": 1,
+      "price": 550,
+      "story": "Every rhinestone in a Riverdale beauty supply, glued on. Coldest night on record, and the weather matches the jewelry.",
+      "top": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "outer": [
+        0.12,
+        0.2,
+        0.55
+      ],
+      "bottom": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.84,
+        0.86,
+        0.9
+      ],
+      "trim": [
+        0.84,
+        0.86,
+        0.9
+      ],
+      "finish": "latex",
+      "accessories": [
+        "shades",
+        "double_chain",
+        "rings",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "puffer_long",
+        "bottom": "bootcut",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "latex",
+        "bottom": "denim"
+      },
+      "pattern": "studs_all",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white tee, pressed flat",
+        "outer": "sapphire gloss puffer to the shin, rhinestones glued over every inch",
+        "bottom": "white denim bootcuts, creased sharp",
+        "shoes": "black patent pointed boots",
+        "accessories": "diamond-cut shades, two iced chains, rings, iced cuffs"
+      }
+    },
+    {
+      "id": "pf_feather_trail",
+      "name": "Feather Trail",
+      "collection": "PUFFER",
+      "rarity": 1,
+      "price": 600,
+      "story": "Torn on a jackknifed rig in the snow jam. Leaks down with every step, and the horde follows the snow.",
+      "top": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "outer": [
+        0.1,
+        0.12,
+        0.25
+      ],
+      "bottom": [
+        0.5,
+        0.51,
+        0.54
+      ],
+      "shoes": [
+        0.86,
+        0.84,
+        0.8
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.92,
+        0.92,
+        0.9
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "shades",
+        "scarf",
+        "safety_pins",
+        "rings"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "puffer",
+        "bottom": "skinny",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "nylon",
+        "bottom": "denim"
+      },
+      "pattern": "distressed",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white satin shirt, untucked, top three buttons gone",
+        "outer": "midnight gloss puffer, slashed open, bleeding down",
+        "bottom": "bleached grey skinny denim, blown-out knees",
+        "shoes": "bone pointed boots, heels worn to a slant",
+        "accessories": "cat-eye shades, white knit scarf, safety pins, rings"
+      }
+    },
+    {
+      "id": "pf_never_closes",
+      "name": "Never Closes",
+      "collection": "PUFFER",
+      "rarity": 1,
+      "price": 800,
+      "story": "Ran the waffle counter on Fulton Industrial through ice storms and tornadoes. Tonight he locked up, and the city knew.",
+      "top": [
+        0.88,
+        0.72,
+        0.16
+      ],
+      "outer": [
+        0.7,
+        0.46,
+        0.18
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.86,
+        0.86,
+        0.84
+      ],
+      "accent": [
+        0.82,
+        0.83,
+        0.87
+      ],
+      "trim": [
+        0.3,
+        0.16,
+        0.07
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "cap",
+        "lanyard",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "vest",
+        "bottom": "kilt",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "nylon",
+        "bottom": "cotton"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "mustard knit sweater, sleeves shoved to the elbow",
+        "outer": "toasted-brown down vest, quilted deep as a waffle iron",
+        "bottom": "black short-order apron over black work pants",
+        "shoes": "white non-slip runners, grease-proof",
+        "accessories": "syrup-brown crew cap, name tag on a cord, fingerless gloves"
+      }
+    },
+    {
+      "id": "pf_wardrobe",
+      "name": "Wardrobe",
+      "collection": "PUFFER",
+      "rarity": 0,
+      "price": 250,
+      "story": "Shot a rap video in the Gulch the night it all fell. Nobody ever called wrap, so the cape never went back to wardrobe.",
+      "top": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "outer": [
+        0.12,
+        0.42,
+        0.26
+      ],
+      "bottom": [
+        0.09,
+        0.08,
+        0.1
+      ],
+      "shoes": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "accent": [
+        0.86,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.8,
+        0.62,
+        0.26
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "shades",
+        "double_chain",
+        "rings",
+        "cape_clasp"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "cape",
+        "bottom": "flare",
+        "shoes": "hightop"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "leather"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white ribbed tank",
+        "outer": "money-green quilted down cape, gold satin lining",
+        "bottom": "black leather flares, floor-length",
+        "shoes": "white leather high-tops",
+        "accessories": "gold shades, two gold chains, rings, gold cape clasp"
+      }
+    },
+    {
+      "id": "pf_cookie_sheet",
+      "name": "Cookie Sheet",
+      "collection": "PUFFER",
+      "rarity": 0,
+      "price": 200,
+      "story": "Nobody in Atlanta owns a sled. She rode a cookie sheet down Virginia Avenue at 3AM with the horde tumbling after her.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.44,
+        0.14,
+        0.6
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "accent": [
+        0.72,
+        0.74,
+        0.78
+      ],
+      "trim": [
+        0.94,
+        0.8,
+        0.2
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "beanie",
+        "goggles",
+        "gloves",
+        "chain"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "puffer",
+        "bottom": "flare",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black hoodie, hood stuffed down the collar",
+        "outer": "grape gloss bubble puffer, zipped to the chin",
+        "bottom": "black denim flares, soaked at the hem",
+        "shoes": "white moto boots, buckles frozen",
+        "accessories": "yellow pom beanie, ski goggles, black mittens, chain"
+      }
+    },
+    {
+      "id": "pf_first_light_burn",
+      "name": "First Light Burn",
+      "collection": "PUFFER",
+      "rarity": 0,
+      "price": 300,
+      "story": "Its last owner stood in the dawn three seconds too long. The coat only bleached. He went up like a match.",
+      "top": [
+        0.13,
+        0.12,
+        0.12
+      ],
+      "outer": [
+        0.11,
+        0.1,
+        0.1
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.82,
+        0.78,
+        0.7
+      ],
+      "accent": [
+        0.82,
+        0.83,
+        0.87
+      ],
+      "trim": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "balaclava",
+        "visor_shades",
+        "gloves"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "puffer",
+        "bottom": "bootcut",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "canvas",
+        "bottom": "denim"
+      },
+      "pattern": "bleached",
+      "patternOn": "all",
+      "layers": {
+        "top": "washed-black longsleeve, sleeves past the knuckles",
+        "outer": "black canvas puffer, blotched pale where the dawn hit",
+        "bottom": "black bootcut denim, bleached pale at the knee",
+        "shoes": "bone combat boots, cracked from the cold",
+        "accessories": "black balaclava, wraparound visor, leather gloves"
+      }
+    },
+    {
+      "id": "pf_gas_main",
+      "name": "Gas Main",
+      "collection": "PUFFER",
+      "rarity": 0,
+      "price": 350,
+      "story": "The gas mains under Midtown blew the same night. She wore the blue part of the fire.",
+      "top": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "outer": [
+        0.36,
+        0.66,
+        0.94
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.12,
+        0.36,
+        0.88
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "bandana",
+        "chain",
+        "backpack",
+        "knee_pads"
+      ],
+      "cut": {
+        "top": "jersey",
+        "outer": "puffer",
+        "bottom": "shorts",
+        "shoes": "runner"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "flames",
+      "patternOn": "outer",
+      "layers": {
+        "top": "white mesh hockey jersey, number torn off",
+        "outer": "pilot-light blue puffer, cobalt flames up the hem",
+        "bottom": "black long shorts over cobalt leggings",
+        "shoes": "ice-white runners, soles gone yellow",
+        "accessories": "cobalt bandana, box chain, backpack, knee pads"
+      }
+    },
+    {
+      "id": "pf_peach_drop",
+      "name": "Peach Drop",
+      "collection": "PUFFER",
+      "rarity": 0,
+      "price": 150,
+      "story": "At midnight the peach dropped at Underground. Half the crowd was biting before it landed, and she danced her way out.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.95,
+        0.64,
+        0.48
+      ],
+      "bottom": [
+        0.09,
+        0.08,
+        0.1
+      ],
+      "shoes": [
+        0.74,
+        0.76,
+        0.8
+      ],
+      "accent": [
+        0.86,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.55,
+        0.3,
+        0.12
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "shades",
+        "cape_clasp",
+        "choker",
+        "rings"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "cape",
+        "bottom": "skinny",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "satin",
+        "outer": "nylon",
+        "bottom": "latex"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black satin cami",
+        "outer": "peach quilted down cape, bronze satin lining",
+        "bottom": "black latex skinnies",
+        "shoes": "silver pointed boots, kitten heel",
+        "accessories": "party shades, gold clasp chain, velvet choker, rings"
+      }
+    },
+    {
+      "id": "pf_boba_bouncer",
+      "name": "Boba Bouncer",
+      "collection": "PUFFER",
+      "rarity": 0,
+      "price": 200,
+      "story": "The last boba counter in Chamblee still opens at midnight. She's its only customer and its muscle.",
+      "top": [
+        0.9,
+        0.88,
+        0.86
+      ],
+      "outer": [
+        0.96,
+        0.68,
+        0.76
+      ],
+      "bottom": [
+        0.1,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.88,
+        0.86,
+        0.84
+      ],
+      "accent": [
+        0.82,
+        0.83,
+        0.87
+      ],
+      "trim": [
+        0.88,
+        0.22,
+        0.52
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "bucket_hat",
+        "choker",
+        "patches",
+        "rings"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "puffer",
+        "bottom": "shorts",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "wool"
+      },
+      "pattern": "plaid",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "white ribbed baby tee",
+        "outer": "strawberry-milk gloss bubble puffer, zipped to the chin",
+        "bottom": "black plaid long shorts over hot-pink leggings",
+        "shoes": "white platform boots, five-inch sole",
+        "accessories": "fuzzy pink bucket hat, black choker, sticker patches, rings"
+      }
+    },
+    {
+      "id": "pf_packing_heat",
+      "name": "Packing Heat",
+      "collection": "PUFFER",
+      "rarity": 0,
+      "price": 300,
+      "story": "No gun, no bullets, no scrip. It's twelve degrees on Old National, and the only heat he's packing is goose down.",
+      "top": [
+        0.48,
+        0.48,
+        0.5
+      ],
+      "outer": [
+        0.3,
+        0.32,
+        0.18
+      ],
+      "bottom": [
+        0.14,
+        0.18,
+        0.3
+      ],
+      "shoes": [
+        0.7,
+        0.54,
+        0.3
+      ],
+      "accent": [
+        0.86,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "cap",
+        "chain",
+        "gloves"
+      ],
+      "cut": {
+        "top": "hoodie",
+        "outer": "vest",
+        "bottom": "baggy",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "denim"
+      },
+      "pattern": "quilted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "heather-grey hoodie, hood down",
+        "outer": "olive down vest, quilted tight, zipped to the throat",
+        "bottom": "dark indigo baggy denim, cuffed once",
+        "shoes": "wheat work boots, laces loose",
+        "accessories": "black fitted cap, gold chain, leather gloves"
+      }
+    },
+    {
+      "id": "pf_storm_team",
+      "name": "Storm Team",
+      "collection": "PUFFER",
+      "rarity": 0,
+      "price": 250,
+      "story": "Every winter the storm team promised snow and Atlanta got a dusting. Tonight they got their blizzard, live, to nobody.",
+      "top": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "outer": [
+        0.1,
+        0.55,
+        0.6
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.88,
+        0.88,
+        0.86
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.92,
+        0.92,
+        0.9
+      ],
+      "finish": "nylon",
+      "accessories": [
+        "headphones",
+        "chain",
+        "gloves"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "puffer_long",
+        "bottom": "drop_crotch",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "nylon",
+        "bottom": "nylon"
+      },
+      "pattern": "graphic",
+      "patternOn": "outer",
+      "print": "STORM TEAM",
+      "print2": "LIVE ALL NIGHT",
+      "motif": "none",
+      "layers": {
+        "top": "white dress shirt, still starched",
+        "outer": "teal station puffer to the knee, printed STORM TEAM, LIVE ALL NIGHT",
+        "bottom": "black nylon drop-crotch trousers, cinched at the ankle",
+        "shoes": "white leather low sneakers",
+        "accessories": "studio headphones, silver chain, leather gloves"
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DEADLINE: ATLANTA · 18 minutes to dawn</title>
+<meta name="description" content="18 minutes until the bombers hit Atlanta at dawn. Six gears, one elevator, a city full of the dead and a label run by vampires. A free top-down survival game that plays in your browser.">
+<meta name="claude:search" content="The official website of DEADLINE: ATLANTA, a free browser top-down zombie survival game on its own WebGL2 engine: home page with a gameplay loop hero, the pitch, the crew, the 18-minute run timeline, devlog and a play button. Blood-moon red and fire orange late-2000s action-game site. Also called the game's landing page or front door.">
+<meta property="og:title" content="DEADLINE: ATLANTA">
+<meta property="og:description" content="18 minutes to dawn. Six gears. One elevator. Play free in your browser.">
+<meta property="og:url" content="https://cfg-jabba.github.io/deadline-atlanta/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cfg-jabba.github.io/deadline-atlanta/site/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120202">
+<link rel="icon" href="site/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="site/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="site/fonts/dz-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site/css/site.css">
+<link rel="stylesheet" href="site/css/home.css">
+<script type="module" src="site/js/pages/home.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main"><!--nav--><div class="wrap"><a class="brand" href="index.html" aria-label="DEADLINE: ATLANTA home"><b>DEADLINE</b><span>ATLANTA</span></a><ul id="navlist"><li><a href="site/how-to-play.html">How to Play</a></li><li><a href="site/crew.html">The Crew</a></li><li><a href="site/bestiary.html">Bestiary</a></li><li><a href="site/arsenal.html">Arsenal</a></li><li><a href="site/unlockables.html">Unlocks</a></li><li><a href="site/world.html">World</a></li><li><a href="site/media.html">Media</a></li><li><a href="site/faq.html">FAQ</a></li></ul><div class="play"><a class="btn sm gold" href="game/index.html">Play now</a></div></div><!--/nav--></nav>
+<div class="site">
+
+<header class="hero home-hero" id="top">
+  <div class="bg">
+    <video id="herovid" muted loop playsinline preload="none" poster="site/media/hero.jpg" aria-hidden="true"></video>
+  </div>
+  <div class="wrap">
+    <div class="kicker">A free browser game · our own engine · no download</div>
+    <h1 class="logo"><span class="l1">DEADLINE</span><span class="l2">ATLANTA</span></h1>
+    <div class="clockline" aria-live="off">
+      <div class="clock"><span id="clock">18:00</span><small>until the bombs</small></div>
+      <p class="pitch">The dead took Atlanta at midnight and the label execs drink blood now. The bombers come at dawn. Find <b class="cyan">six Extraction Gears</b>, fix the elevator in the Outerscope Spire and hold the roof for the heli.</p>
+    </div>
+    <div class="ctas">
+      <a class="btn big gold" href="game/index.html">Play now <span class="tri" aria-hidden="true"></span></a>
+      <a class="btn big ghost" href="site/how-to-play.html">How to play</a>
+    </div>
+    <p class="devices small"><span>Keyboard &amp; mouse</span><span>Gamepad</span><span>Touch</span><span>WebGL2 browser</span></p>
+  </div>
+  <a class="scrollcue" href="#pitch" aria-label="Scroll down"><span></span></a>
+</header>
+
+<main id="main">
+  <svg class="torn" data-torn="#0b0404"></svg>
+  <section class="band dark" id="pitch">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The run</div><h2>One night. <span class="red">Three jobs.</span></h2></div>
+        <p>Every run is eighteen minutes of a burning city. The clock doesn't stop for menus, mercy or level-ups.</p></div>
+      <div class="beats" id="beats"></div>
+    </div>
+  </section>
+
+  <section class="band" id="box">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">What's in the box</div><h2>Counted from the game itself</h2></div>
+        <p>These numbers are read from the game's own files every time this page loads. Change the game, and this page changes with it.</p></div>
+      <div class="figs" id="figs"></div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#2a0306" data-seed="crew"></svg>
+  <section class="band blood" id="crew">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The crew</div><h2>Pick a rider</h2></div>
+        <p>Seven bike messengers who stayed when the city sealed. Live, on our own engine: the same models, lights and renderer as the game. Drag to turn.</p></div>
+      <div class="crewstage">
+        <div class="viewer" id="lineup"><canvas aria-label="The seven riders, rendered live by the game's engine"></canvas><span class="vlabel">LIVE · DZ ENGINE</span></div>
+        <div class="crewlist" id="crewlist"></div>
+      </div>
+      <p style="margin-top:22px"><a class="btn" href="site/crew.html">Meet the crew</a></p>
+    </div>
+  </section>
+  <svg class="torn down" data-torn="#2a0306" data-seed="crew2"></svg>
+
+  <section class="band" id="timeline">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The 18 minutes</div><h2>The clock is the boss</h2></div>
+        <p>Gear signals come in one at a time. Hordes get closer together. The Count rises twice. Scrub the night below; the full breakdown is on <a href="site/how-to-play.html#timeline">How to Play</a>.</p></div>
+      <div id="tl"></div>
+    </div>
+  </section>
+
+  <section class="band dark" id="news">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Devlog</div><h2>From the studio</h2></div>
+        <p>What changed, written from the game's own data where we can, and by hand where we can't.</p></div>
+      <div class="grid g3" id="newsgrid"></div>
+    </div>
+  </section>
+
+  <section class="band" id="media">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Media</div><h2>Straight from the engine</h2></div><p>No renders, no paintovers: every frame is the game.</p></div>
+      <div class="shots" id="shots"></div>
+      <p style="margin-top:22px"><a class="btn ghost" href="site/media.html">All media</a></p>
+    </div>
+  </section>
+
+  <section class="band final">
+    <div class="wrap">
+      <h2>The bombers <span class="red">don't wait.</span></h2>
+      <p class="lede">Free. In your browser. Seconds to start. Bring a gamepad if you've got one.</p>
+      <a class="btn big gold" href="game/index.html">Play DEADLINE <span class="tri" aria-hidden="true"></span></a>
+    </div>
+  </section>
+</main>
+</div>
+<footer class="foot" id="foot"><!--foot--><div class="wrap"><div class="cols"><div><a class="brand" href="index.html" style="display:inline-flex"><b>DEADLINE</b><span>ATLANTA</span></a><p style="margin-top:16px;max-width:38ch">Eighteen minutes until the bombers hit Atlanta at dawn. Six gears. One elevator. Free, in your browser, on our own engine.</p><a class="btn sm" href="game/index.html">Play now</a></div><div><h4>The game</h4><ul><li><a href="site/how-to-play.html">How to Play</a></li><li><a href="site/crew.html">The Crew</a></li><li><a href="site/bestiary.html">Bestiary</a></li><li><a href="site/arsenal.html">Arsenal</a></li></ul></div><div><h4>More</h4><ul><li><a href="site/unlockables.html">Unlocks</a></li><li><a href="site/world.html">World</a></li><li><a href="site/media.html">Media</a></li><li><a href="site/faq.html">FAQ</a></li></ul></div><div><h4>Studio</h4><ul><li><a href="studio/index.html">The studio</a></li><li><a href="site/faq.html#credits">Credits</a></li></ul></div></div><div class="legal"><span>© 2026 Crystal Frog Games · DZ engine · DZ Gothic and Inter type, no plugins, nothing tracked.</span><span>Outerscope Records, the Count and every name in DEADLINE are made up. Any resemblance to a real label is a coincidence the vampires would deny.</span></div></div><!--/foot--></footer>
+<noscript><p style="position:relative;z-index:5;text-align:center;padding:20px;background:#200">DEADLINE runs in your browser and needs JavaScript. <a href="game/index.html">Play</a></p></noscript>
+</body>
+</html>

@@ -1,0 +1,1344 @@
+{
+  "wing": {
+    "id": "gt",
+    "name": "GOTHIC TRENCH",
+    "subtitle": "Long coats and last rites for the city's final night",
+    "note": "The South buries its dead with ceremony, and the last night gets the full service. Twenty keepers of the old rites, from deacons, ushers and gravediggers to a rootworker and a self-made bishop, each in a long coat worn like a vestment. It hides stakes and scrip, and from a rooftop it reads as a shadow before it reads as food.",
+    "palette": [
+      [
+        0.08,
+        0.08,
+        0.09
+      ],
+      [
+        0.36,
+        0.08,
+        0.1
+      ],
+      [
+        0.84,
+        0.8,
+        0.72
+      ],
+      [
+        0.08,
+        0.26,
+        0.17
+      ],
+      [
+        0.36,
+        0.13,
+        0.46
+      ],
+      [
+        0.54,
+        0.72,
+        0.72
+      ]
+    ]
+  },
+  "fits": [
+    {
+      "id": "gt_old_fourth_deacon",
+      "name": "Old Fourth Deacon",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 0,
+      "price": 200,
+      "story": "Hands out stakes in the Old Fourth Ward like gospel tracts. Repent, reload, ride out before dawn.",
+      "top": [
+        0.82,
+        0.8,
+        0.74
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.5,
+        0.5,
+        0.52
+      ],
+      "shoes": [
+        0.36,
+        0.08,
+        0.1
+      ],
+      "accent": [
+        0.72,
+        0.56,
+        0.32
+      ],
+      "trim": [
+        0.72,
+        0.56,
+        0.32
+      ],
+      "finish": "leather",
+      "accessories": [
+        "beanie",
+        "cross_pendant",
+        "sling_bag",
+        "rings"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "trench",
+        "bottom": "stacked",
+        "shoes": "combat_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "bone cotton shirt, buttoned to the throat, no tie",
+        "outer": "black leather trench, double-breasted, belt cinched",
+        "bottom": "stone-wash grey denim, stacked in rings above the boot",
+        "shoes": "oxblood eight-eye combat boots, toe caps scuffed",
+        "accessories": "black rib beanie, brass cross, satchel of stakes, rings"
+      }
+    },
+    {
+      "id": "gt_haint_blue",
+      "name": "Haint Blue",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 0,
+      "price": 250,
+      "story": "Painted her coat haint blue like every old porch ceiling in Lakewood. Haints pass her by. The horde is undecided.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.54,
+        0.72,
+        0.72
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "accent": [
+        0.18,
+        0.32,
+        0.72
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "bucket_hat",
+        "rosary",
+        "rings",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "coat",
+        "bottom": "flare",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "canvas",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black heavyweight tee, collar gone soft",
+        "outer": "knee-length canvas coat, brushed porch-ceiling blue",
+        "bottom": "black denim flares, hems frayed over the creepers",
+        "shoes": "white double-sole creepers, scrubbed every morning",
+        "accessories": "black bucket hat, black rosary, cobalt cross, rings, chain"
+      }
+    },
+    {
+      "id": "gt_eight_feet_down",
+      "name": "Eight Feet Down",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 0,
+      "price": 300,
+      "story": "Digs every grave in Southview eight feet deep now. Six, it turns out, was only ever a suggestion.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.46,
+        0.24,
+        0.15
+      ],
+      "bottom": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "shoes": [
+        0.3,
+        0.2,
+        0.13
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.62,
+        0.38,
+        0.24
+      ],
+      "finish": "denim",
+      "accessories": [
+        "bandana",
+        "knee_pads",
+        "belt_chain",
+        "backpack"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "duster",
+        "bottom": "cargo",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "waxed_denim",
+        "bottom": "canvas"
+      },
+      "pattern": "distressed",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black waffle henley, sleeves shoved to the elbow",
+        "outer": "clay-rust waxed duster, wax cracked white to the hem",
+        "bottom": "black canvas cargos, knees caked in Georgia clay",
+        "shoes": "brown harness moto boots, ring buckle",
+        "accessories": "clay-stiff bandana, rubber knee pads, chain, shovel pack"
+      }
+    },
+    {
+      "id": "gt_ash_wednesday",
+      "name": "Ash Wednesday",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 0,
+      "price": 150,
+      "story": "Ash on the brow, ash on the coat, ash over all of Midtown. Lent never ended, and nobody's giving up.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.46,
+        0.46,
+        0.48
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.36,
+        0.36,
+        0.38
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.78,
+        0.77,
+        0.75
+      ],
+      "finish": "knit",
+      "accessories": [
+        "shades",
+        "chain",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "duster",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "wool",
+        "bottom": "denim"
+      },
+      "pattern": "painted",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black ribbed turtleneck, rolled to the jaw",
+        "outer": "ash-grey wool duster, flecked pale where the ash settles",
+        "bottom": "black denim flares, hems frayed over the platform",
+        "shoes": "smoke-grey suede platforms, three-inch sole",
+        "accessories": "black shades, thin silver chain, steel cuffs"
+      }
+    },
+    {
+      "id": "gt_broad_street_prophet",
+      "name": "Broad Street Prophet",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 0,
+      "price": 350,
+      "story": "Preached the end on the same Broad Street corner for twenty years. Being right has made him unbearable.",
+      "top": [
+        0.2,
+        0.2,
+        0.22
+      ],
+      "outer": [
+        0.3,
+        0.31,
+        0.2
+      ],
+      "bottom": [
+        0.38,
+        0.4,
+        0.44
+      ],
+      "shoes": [
+        0.8,
+        0.78,
+        0.72
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.88,
+        0.86,
+        0.78
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "bucket_hat",
+        "safety_pins",
+        "fingerless_gloves"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "cape",
+        "bottom": "baggy",
+        "shoes": "sneaker"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "canvas",
+        "bottom": "denim"
+      },
+      "pattern": "graphic",
+      "patternOn": "top",
+      "print": "SOON",
+      "print2": "THE END IS NIGH",
+      "motif": "cross",
+      "layers": {
+        "top": "charcoal tee printed in bone: SOON, a cross, THE END IS NIGH",
+        "outer": "army-surplus rain cape in olive canvas, bone lining",
+        "bottom": "grey washed denim, baggy, cuffs dragged to threads",
+        "shoes": "off-white canvas sneakers, soles taped back on",
+        "accessories": "bone bucket hat, safety pins, cut-finger gloves"
+      }
+    },
+    {
+      "id": "gt_watch_night",
+      "name": "Watch Night",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 0,
+      "price": 250,
+      "story": "Watch Night used to mean waiting up for the New Year. In Summerhill they wait up for dawn now, every night.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.09,
+        0.26,
+        0.3
+      ],
+      "bottom": [
+        0.24,
+        0.24,
+        0.26
+      ],
+      "shoes": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "finish": "knit",
+      "accessories": [
+        "wide_hat",
+        "cape_clasp",
+        "cross_pendant",
+        "gloves"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "cape",
+        "bottom": "flare",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "wool",
+        "bottom": "wool"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black wool turtleneck, Sunday-weight",
+        "outer": "midnight-teal wool cape, cream satin lining, high collar",
+        "bottom": "charcoal wool flares, pressed sharp for service",
+        "shoes": "cream leather pointed boots, low church heel",
+        "accessories": "cream church hat, silver clasp and cross, black gloves"
+      }
+    },
+    {
+      "id": "gt_head_usher",
+      "name": "Head Usher",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 0,
+      "price": 300,
+      "story": "Has ushered the 11AM service in Vine City for forty years. One finger up, and even the dead wait to be seated.",
+      "top": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "outer": [
+        0.34,
+        0.07,
+        0.14
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.42,
+        0.42,
+        0.44
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.34,
+        0.07,
+        0.14
+      ],
+      "finish": "knit",
+      "accessories": [
+        "lanyard",
+        "chain",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "coat",
+        "bottom": "drop_crotch",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "wool",
+        "bottom": "wool"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "white usher shirt, collar buttoned high",
+        "outer": "wine wool usher-board coat, knee-length, notch lapels",
+        "bottom": "black wool drop-crotch trousers, pressed for Sunday",
+        "shoes": "grey suede square-toes, quiet on the aisle carpet",
+        "accessories": "usher badge on a wine lanyard, gold chain, rings, belt"
+      }
+    },
+    {
+      "id": "gt_mechanicsville_embalmer",
+      "name": "Mechanicsville Embalmer",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 0,
+      "price": 200,
+      "story": "Embalms out of a Mechanicsville garage, 20 scrip a body. Open casket, closed casket, or locked casket.",
+      "top": [
+        0.82,
+        0.8,
+        0.74
+      ],
+      "outer": [
+        0.6,
+        0.4,
+        0.42
+      ],
+      "bottom": [
+        0.2,
+        0.2,
+        0.22
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.74,
+        0.74,
+        0.76
+      ],
+      "finish": "latex",
+      "accessories": [
+        "gloves",
+        "harness",
+        "holster",
+        "belt"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "coat",
+        "bottom": "kilt",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "latex",
+        "bottom": "wool"
+      },
+      "pattern": "stripes",
+      "patternOn": "bottom",
+      "stripe": "chalk",
+      "layers": {
+        "top": "bone cotton shirt, starched collar, stained cuffs",
+        "outer": "dusty-rose rubber coat, the exact pink of embalming fluid",
+        "bottom": "charcoal pinstripe apron-kilt over matching trousers",
+        "shoes": "black creepers on gum crepe, mopped clean",
+        "accessories": "black rubber gloves, leather braces, trocar holster, belt"
+      }
+    },
+    {
+      "id": "gt_decoration_day",
+      "name": "Decoration Day",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 1,
+      "price": 650,
+      "story": "Keeps Decoration Day at the family plot in Ellenwood: scrub the stones, fresh plastic lilies, restake the loose.",
+      "top": [
+        0.62,
+        0.58,
+        0.5
+      ],
+      "outer": [
+        0.3,
+        0.34,
+        0.38
+      ],
+      "bottom": [
+        0.44,
+        0.1,
+        0.12
+      ],
+      "shoes": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "finish": "knit",
+      "accessories": [
+        "cap",
+        "scarf",
+        "gloves"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "coat",
+        "bottom": "kilt",
+        "shoes": "moto_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "wool",
+        "bottom": "wool"
+      },
+      "pattern": "plaid",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "oatmeal fisherman knit, cables unravelling at the hem",
+        "outer": "slate wool knee coat, collar up against the damp",
+        "bottom": "oxblood-and-black tartan kilt over tartan trousers",
+        "shoes": "black engineer boots, iron-shod heels",
+        "accessories": "wool flat cap, long grave-black scarf, scrubbing gloves"
+      }
+    },
+    {
+      "id": "gt_rice_street_chaplain",
+      "name": "Rice Street Chaplain",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 1,
+      "price": 500,
+      "story": "Still takes confession on Rice Street. The cells are empty, but something in there keeps knocking.",
+      "top": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "outer": [
+        0.12,
+        0.15,
+        0.32
+      ],
+      "bottom": [
+        0.56,
+        0.56,
+        0.58
+      ],
+      "shoes": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "choker",
+        "rosary",
+        "holster"
+      ],
+      "cut": {
+        "top": "button",
+        "outer": "trench",
+        "bottom": "bootcut",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "cotton",
+        "bottom": "wool"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black clerical shirt, bone tab at the throat",
+        "outer": "ink-navy gabardine trench, epaulettes, belt knotted",
+        "bottom": "dove-grey wool trousers, pressed bootcut",
+        "shoes": "black square-toe boots, mirror shine",
+        "accessories": "black clerical choker, bone rosary, stake-driver holster"
+      }
+    },
+    {
+      "id": "gt_stone_mountain_monk",
+      "name": "Stone Mountain Monk",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 1,
+      "price": 750,
+      "story": "Took a vow of silence on top of Stone Mountain. The horde hunts by sound, so it's less a vow than a plan.",
+      "top": [
+        0.52,
+        0.47,
+        0.4
+      ],
+      "outer": [
+        0.28,
+        0.2,
+        0.14
+      ],
+      "bottom": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "shoes": [
+        0.48,
+        0.4,
+        0.3
+      ],
+      "accent": [
+        0.4,
+        0.42,
+        0.45
+      ],
+      "trim": [
+        0.46,
+        0.38,
+        0.3
+      ],
+      "finish": "knit",
+      "accessories": [
+        "hood_up",
+        "respirator",
+        "cape_clasp",
+        "belt"
+      ],
+      "cut": {
+        "top": "knit",
+        "outer": "cape",
+        "bottom": "drop_crotch",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "mohair",
+        "outer": "wool",
+        "bottom": "cotton"
+      },
+      "pattern": "patchwork",
+      "patternOn": "outer",
+      "layers": {
+        "top": "mushroom mohair sweater, moth-holed and darned",
+        "outer": "hooded umber wool cape, patched from old altar cloths",
+        "bottom": "black drop-crotch trousers, wrapped at the shin",
+        "shoes": "sand suede square-toes, soft and silent on granite",
+        "accessories": "deep cowl, black respirator, iron clasp, black cinch belt"
+      }
+    },
+    {
+      "id": "gt_beltline_circuit_rider",
+      "name": "BeltLine Circuit Rider",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 1,
+      "price": 550,
+      "story": "Rides the BeltLine loop the way circuit preachers rode Georgia: a sermon every mile, a stake for every heckler.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.6,
+        0.53,
+        0.42
+      ],
+      "bottom": [
+        0.3,
+        0.33,
+        0.38
+      ],
+      "shoes": [
+        0.18,
+        0.13,
+        0.1
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "leather",
+      "accessories": [
+        "wide_hat",
+        "bandana",
+        "bullet_belt"
+      ],
+      "cut": {
+        "top": "tank",
+        "outer": "duster",
+        "bottom": "bootcut",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "suede",
+        "bottom": "denim"
+      },
+      "pattern": "bleached",
+      "patternOn": "bottom",
+      "layers": {
+        "top": "black ribbed tank, burn hole over the heart",
+        "outer": "sand suede duster, split to the hip for riding",
+        "bottom": "bleach-splashed grey denim, long bootcut",
+        "shoes": "dark brown pointed boots, stacked heel",
+        "accessories": "black wide-brim hat, black bandana, belt of silver stakes"
+      }
+    },
+    {
+      "id": "gt_moreland_martyr",
+      "name": "Moreland Martyr",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 1,
+      "price": 700,
+      "story": "Every stud on this coat is a fang he pulled out on Moreland Avenue. He's running out of coat.",
+      "top": [
+        0.2,
+        0.2,
+        0.22
+      ],
+      "outer": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "bottom": [
+        0.62,
+        0.6,
+        0.56
+      ],
+      "shoes": [
+        0.36,
+        0.08,
+        0.1
+      ],
+      "accent": [
+        0.9,
+        0.86,
+        0.74
+      ],
+      "trim": [
+        0.9,
+        0.86,
+        0.74
+      ],
+      "finish": "leather",
+      "accessories": [
+        "spiked_collar",
+        "safety_pins",
+        "studded_belt",
+        "wrist_cuffs"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "coat",
+        "bottom": "skinny",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "leather",
+        "bottom": "leather"
+      },
+      "pattern": "studs_all",
+      "patternOn": "outer",
+      "layers": {
+        "top": "torn smoke-black mesh tee, safety-pinned shut",
+        "outer": "black leather knee coat, studded collar to hem in fangs",
+        "bottom": "stone leather skinnies, zips at the ankle",
+        "shoes": "oxblood creepers on gum crepe, silver buckles",
+        "accessories": "spiked collar, safety pins, studded belt, bone wrist cuffs"
+      }
+    },
+    {
+      "id": "gt_goofer_dust",
+      "name": "Goofer Dust",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 1,
+      "price": 450,
+      "story": "Sells graveyard dirt and mojo bags out of a Capitol View candle shop. Not one customer has come back to complain.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.08,
+        0.26,
+        0.17
+      ],
+      "bottom": [
+        0.4,
+        0.09,
+        0.11
+      ],
+      "shoes": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "accent": [
+        0.74,
+        0.56,
+        0.3
+      ],
+      "trim": [
+        0.46,
+        0.1,
+        0.12
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "veil",
+        "rosary",
+        "rings",
+        "sling_bag"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "cape",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "lace",
+        "outer": "velvet",
+        "bottom": "velvet"
+      },
+      "pattern": "lace",
+      "patternOn": "top",
+      "layers": {
+        "top": "black blouse under oxblood lace, high collar",
+        "outer": "bottle-green velvet cape, oxblood lining, standing collar",
+        "bottom": "oxblood velvet flares, hems dusted with graveyard dirt",
+        "shoes": "black platform boots, brass eyelets",
+        "accessories": "oxblood net veil, oxblood beads, brass cross, mojo satchel"
+      }
+    },
+    {
+      "id": "gt_oxblood_testament",
+      "name": "Oxblood Testament",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 2,
+      "price": 1200,
+      "story": "The leather was tan when he left Bankhead at midnight. By dawn it was this colour.",
+      "top": [
+        0.82,
+        0.78,
+        0.7
+      ],
+      "outer": [
+        0.36,
+        0.08,
+        0.1
+      ],
+      "bottom": [
+        0.76,
+        0.72,
+        0.64
+      ],
+      "shoes": [
+        0.3,
+        0.07,
+        0.09
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "finish": "leather",
+      "accessories": [
+        "shades",
+        "double_chain",
+        "lock_pendant",
+        "belt_chain"
+      ],
+      "cut": {
+        "top": "tee",
+        "outer": "trench",
+        "bottom": "stacked",
+        "shoes": "creeper"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "denim"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "bone heavyweight tee, boxy and raw-hemmed",
+        "outer": "oxblood calf trench, storm shield, hem cut on the bias",
+        "bottom": "ecru denim stacked deep over the creeper",
+        "shoes": "oxblood leather creepers on gum crepe",
+        "accessories": "black shades, two silver chains, padlock, wallet chain"
+      }
+    },
+    {
+      "id": "gt_copperhead_revival",
+      "name": "Copperhead Revival",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 2,
+      "price": 1650,
+      "story": "Handled copperheads under a Forest Park revival tent for thirty years. Faith was the only antivenom. Still is.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.62,
+        0.4,
+        0.26
+      ],
+      "bottom": [
+        0.82,
+        0.78,
+        0.68
+      ],
+      "shoes": [
+        0.62,
+        0.4,
+        0.26
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.26,
+        0.13,
+        0.08
+      ],
+      "finish": "leather",
+      "accessories": [
+        "wide_hat",
+        "shades",
+        "rosary",
+        "rings",
+        "belt"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "duster",
+        "bottom": "flare",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "leather",
+        "bottom": "wool"
+      },
+      "pattern": "snakeskin",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black fine-gauge turtleneck, no label",
+        "outer": "copper python duster, chestnut scales, sweeping the floor",
+        "bottom": "cream wool flares, the tent-revival white, hemmed long",
+        "shoes": "copper python pointed boots, gold heel tips",
+        "accessories": "chestnut preacher hat, gold-rim shades, rosary, signets"
+      }
+    },
+    {
+      "id": "gt_dowager_of_the_fox",
+      "name": "Dowager of the Fox",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 2,
+      "price": 1500,
+      "story": "Lives alone in the Fox Theatre now. At 3AM the old organ still rises from the pit and plays her in.",
+      "top": [
+        0.12,
+        0.12,
+        0.13
+      ],
+      "outer": [
+        0.58,
+        0.57,
+        0.56
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.74,
+        0.74,
+        0.76
+      ],
+      "accent": [
+        0.8,
+        0.82,
+        0.86
+      ],
+      "trim": [
+        0.22,
+        0.22,
+        0.24
+      ],
+      "finish": "fur",
+      "accessories": [
+        "shades",
+        "choker",
+        "gloves"
+      ],
+      "cut": {
+        "top": "mesh",
+        "outer": "fur_coat",
+        "bottom": "flare",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "mesh",
+        "outer": "fur",
+        "bottom": "leather"
+      },
+      "pattern": "leopard",
+      "patternOn": "outer",
+      "layers": {
+        "top": "sheer black mesh top, high neck, long sleeves",
+        "outer": "floor-length snow-leopard faux fur, smoke and charcoal",
+        "bottom": "black leather flares, split at the hem",
+        "shoes": "silver platform boots, five-inch sole",
+        "accessories": "black shades, velvet choker, black opera gloves"
+      }
+    },
+    {
+      "id": "gt_sitting_up",
+      "name": "Sitting Up",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 2,
+      "price": 950,
+      "story": "Sits up with the dead all night, the old way, in an English Avenue parlor. Somebody ought to be awake when they wake.",
+      "top": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "outer": [
+        0.24,
+        0.15,
+        0.1
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.4,
+        0.4,
+        0.42
+      ],
+      "accent": [
+        0.9,
+        0.88,
+        0.82
+      ],
+      "trim": [
+        0.9,
+        0.88,
+        0.82
+      ],
+      "finish": "fur",
+      "accessories": [
+        "veil",
+        "double_chain",
+        "gloves",
+        "belt"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "fur_coat",
+        "bottom": "kilt",
+        "shoes": "square_toe"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "fur",
+        "bottom": "wool"
+      },
+      "pattern": "none",
+      "patternOn": "none",
+      "layers": {
+        "top": "black wool turtleneck, Sunday-weight",
+        "outer": "chocolate church mink, shawl collar worn to the leather",
+        "bottom": "black wool skirt over black trousers, ankle length",
+        "shoes": "grey suede square-toe church shoes, low heel",
+        "accessories": "pearl net veil, two strands of pearls, black kid gloves"
+      }
+    },
+    {
+      "id": "gt_bishop_of_cascade",
+      "name": "Bishop of Cascade",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 3,
+      "price": 4500,
+      "story": "Made himself bishop of Cascade Road the night the pastors fled. The dead still line up every Sunday to kiss the ring.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.36,
+        0.13,
+        0.46
+      ],
+      "bottom": [
+        0.07,
+        0.07,
+        0.08
+      ],
+      "shoes": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "accent": [
+        0.85,
+        0.68,
+        0.3
+      ],
+      "trim": [
+        0.88,
+        0.72,
+        0.34
+      ],
+      "finish": "cotton",
+      "accessories": [
+        "crown_thorns",
+        "shades",
+        "cross_pendant",
+        "rings",
+        "gloves",
+        "belt"
+      ],
+      "cut": {
+        "top": "turtleneck",
+        "outer": "trench",
+        "bottom": "flare",
+        "shoes": "pointed_boot"
+      },
+      "mat": {
+        "top": "knit",
+        "outer": "velvet",
+        "bottom": "leather"
+      },
+      "pattern": "stitched",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black clerical turtleneck, high and tight",
+        "outer": "episcopal-violet velvet trench, gold piping on every edge",
+        "bottom": "black leather flares, floor-length, split at the hem",
+        "shoes": "gold leather pointed boots, polished like plate",
+        "accessories": "gold thorn crown, shades, pectoral cross, ring, black gloves"
+      }
+    },
+    {
+      "id": "gt_last_white_coat",
+      "name": "Last White Coat",
+      "collection": "GOTHIC TRENCH",
+      "rarity": 3,
+      "price": 3800,
+      "story": "The only white coat left in the whole burning city. Six hundred nights, not one drop on it. Ask him how.",
+      "top": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "outer": [
+        0.84,
+        0.8,
+        0.72
+      ],
+      "bottom": [
+        0.09,
+        0.09,
+        0.1
+      ],
+      "shoes": [
+        0.86,
+        0.83,
+        0.76
+      ],
+      "accent": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "trim": [
+        0.1,
+        0.1,
+        0.11
+      ],
+      "finish": "leather",
+      "accessories": [
+        "visor_shades",
+        "cross_pendant",
+        "gloves",
+        "belt_chain",
+        "rings"
+      ],
+      "cut": {
+        "top": "longsleeve",
+        "outer": "trench",
+        "bottom": "stacked",
+        "shoes": "platform_boot"
+      },
+      "mat": {
+        "top": "cotton",
+        "outer": "leather",
+        "bottom": "leather"
+      },
+      "pattern": "cobweb",
+      "patternOn": "outer",
+      "layers": {
+        "top": "black jersey longsleeve, thumbholes, nothing else",
+        "outer": "bone lambskin trench, black cobweb painted over one shoulder",
+        "bottom": "black leather pants, stacked like poured ink",
+        "shoes": "bone leather platform boots, not a scuff on them",
+        "accessories": "black visor shades, big jet cross, black gloves, black rings"
+      }
+    }
+  ]
+}

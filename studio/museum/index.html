@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEADLINE: ATLANTA · The Fashion Museum</title>
+<meta name="description" content="200 original fits for the last night in Atlanta. The cosmetics museum of DEADLINE: ATLANTA, inspired by Atlanta's after-dark rap fashion.">
+<link rel="stylesheet" href="museum.css">
+</head>
+<body>
+<header class="hero">
+  <svg id="skyline" class="skyline" viewBox="0 0 1600 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="hero-in">
+    <div>
+      <div class="presents">DEADLINE: ATLANTA presents · The Messengers' Wardrobe</div>
+      <h1 class="logo"><small>THE</small>FASHION<br>MUSEUM</h1>
+      <div class="tagline">200 FITS FOR THE LAST NIGHT IN ATLANTA</div>
+      <p class="lede">Ten rooms, twenty works in each, open <b>from midnight until dawn</b>. Every piece is an original
+        design cut for the Messengers: black leather and silver crosses, flared and stacked denim, fur for the
+        last cold snap, capes for the ones who learned to drink the night. <b>Inspired by Atlanta's after-dark rap fashion.</b>
+        Every work hangs twice: as a drawn plate on the wall, and in its vitrine on a real game rider, dressed by the
+        same code the game runs.</p>
+      <div class="ticket"><b>ADMIT ONE</b><span>Night exhibition</span><span id="ticket-no">No. 000666</span></div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="spot" id="spot" title="Open tonight's relic"></div>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div>NOW SHOWING: <b>200 FITS</b> · TEN ROOMS · OPEN UNTIL DAWN · NO FLASH PHOTOGRAPHY · THE HORDE IS NOT ADMITTED · <b>TONIGHT'S RELIC</b> ON THE MEZZANINE · PRICES IN SCRIP · STAKES CHECKED AT THE DOOR · CLICK ANY WORK TO OPEN THE VITRINE · ARROW KEYS WALK THE HALL · PRESS 2 FOR FIRE LIGHT, 3 FOR THE IN-GAME READ · LAST MARTA TRAIN LEFT AT 1AM · MIND THE KUDZU ON THE STEPS · THE SPIRE IS NOT OPEN TO VISITORS ·</div></div>
+
+<section class="lobby">
+  <div>
+    <h2>THE FLOOR PLAN</h2>
+    <p>Start in Room I, the house style, and walk east into leather, fur and denim. The south wing holds tour
+      merch, vampire couture, scavenged utility, techwear, down and the long coats of the last sermon.
+      Click a room to walk straight in. Sorting by price or rarity opens the Grand Hall, where every room
+      hangs together.</p>
+    <p><a class="impact" href="kit.html" style="font-size:16px;letter-spacing:2px">&rarr; THE KIT ROOM</a> <span style="font-size:12px;color:#b9a">the low-poly chain, shades, collars and beanie that dress the riders in the game, fitted live on a rider.</span></p>
+  </div>
+  <svg id="plan" class="plan" role="navigation" aria-label="Museum floor plan"></svg>
+</section>
+
+<nav class="bar" aria-label="Filters">
+  <div class="bar-in">
+    <div class="grp"><label for="f-wing">ROOM</label><select id="f-wing"></select></div>
+    <div class="grp" id="f-rar" aria-label="Rarity"></div>
+    <div class="grp"><label>COLOUR</label><span class="grp" id="f-col"></span></div>
+    <div class="grp"><label for="f-mat">MATERIAL</label><select id="f-mat"></select></div>
+    <div class="grp"><input id="f-q" type="search" placeholder="search: fur, cross, flare..." aria-label="Search"></div>
+    <div class="grp"><label for="f-sort">HANG BY</label><select id="f-sort"><option value="cat">Catalogue (rooms)</option><option value="rar">Rarity</option><option value="up">Price, low to high</option><option value="down">Price, high to low</option><option value="name">Name</option></select></div>
+    <button class="chip rack" id="f-rack" title="Show only the fits you added to your rack">&#9829; MY RACK</button>
+    <button class="chip" id="f-reset">RESET</button>
+    <span class="count" id="count"></span>
+  </div>
+</nav>
+
+<main id="rooms"></main>
+
+<footer>
+  <div class="badges">
+    <div class="b88" style="background:#7a0008;color:#fff"><b>DEADLINE</b>ATL · 2026</div>
+    <div class="b88" style="background:#ffcc33;color:#000"><b>OPEN</b>till dawn</div>
+    <div class="b88" style="background:#111;color:#7f7"><b>NO FLASH</b>photography</div>
+    <div class="b88" style="background:#2a5ab0;color:#fff"><b>200</b>original fits</div>
+    <div class="b88" style="background:#e9dfcc;color:#300"><b>STAKE-FREE</b>zone</div>
+  </div>
+  <p>Every fit in this museum is an original concept drawn procedurally for DEADLINE: ATLANTA, inspired by after-dark rap
+    fashion. No photographs were used and no real person is depicted: the plates are faceless dress forms. The same 200 fits
+    are exported for the game as <code>game/src/cosmetics.js</code>, with the code that paints them on a rider.</p>
+  <p><a href="kit.html">The Kit Room: 3D accessory models</a> · <a href="../../game/index.html">Play DEADLINE: ATLANTA</a> · <a href="../index.html">Studio front door</a></p>
+  <div>You are visitor <span class="hits" id="hits">0000666</span></div>
+</footer>
+
+<div class="vit" id="vitrine" hidden role="dialog" aria-modal="true" aria-label="Fit detail">
+  <div class="vit-box">
+    <button class="vit-x" aria-label="Close">&times;</button>
+    <button class="navb prev" aria-label="Previous work">&#8249;</button>
+    <button class="navb next" aria-label="Next work">&#8250;</button>
+    <div class="vit-stage">
+      <div class="vit-tabs"><button data-v="rider">THE MODEL</button><button data-v="gallery" class="sel">THE PLATE</button><button data-v="fire">3AM FIRE</button></div>
+      <div class="vit-fig" title="Click to inspect"></div>
+      <div class="vit-fire"></div><div class="vit-ember"></div>
+      <div class="vit-rider">
+        <canvas id="rider-cv" aria-label="The fit as a 3D game model, turning"></canvas>
+        <div class="rider-plate" title="The plate on the wall"></div>
+        <div class="rider-btns"><button id="r-light" title="F">3AM FIRE</button><button id="r-cam" title="G">GAME CAMERA</button><button id="r-pose" title="P">POSE: TURN</button></div>
+        <div class="rider-bar"><span class="rider-pick" role="group" aria-label="Rider"></span></div>
+        <div class="rider-cap">A real game rider wearing this fit, painted by the same code the game runs. Drag to turn it.</div>
+        <div class="rider-err" hidden></div>
+      </div>
+      <div class="vit-hint">&larr; &rarr; · 1 2 3 · esc</div>
+    </div>
+    <div class="vit-info"></div>
+  </div>
+</div>
+
+<script src="plate.js"></script>
+<script src="fits.js"></script>
+<script src="dress.js"></script>
+<script src="rider.js"></script>
+<script src="museum.js"></script>
+</body>
+</html>

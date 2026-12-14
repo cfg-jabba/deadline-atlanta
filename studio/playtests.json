@@ -1,0 +1,4 @@
+{
+  "how": "One object per playtest in 'tests', newest last. Fields: date (YYYY-MM-DD), build (BUILD.json id or a short note), tester, seed, rider (nick), result (EXTRACTED / DIED / NUKED / QUIT), time (m:ss survived), level, gears (0-6), notes (one line), fun (scorecard % from the studio's IS IT FUN section). The studio shows empty slots until these fill.",
+  "tests": []
+}

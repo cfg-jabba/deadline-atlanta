@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World &amp; Lore · DEADLINE: ATLANTA</title>
+<meta name="description" content="Atlanta, the night it fell: the Outerscope Records release party, SUPERFAN, the Spire, the districts from Zone 6 to Buckhead, the factions of the night, and Dispatch on the radio.">
+<meta property="og:title" content="World &amp; Lore · DEADLINE: ATLANTA">
+<meta property="og:description" content="How Atlanta fell in one night, and who's still out there.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cfg-jabba.github.io/deadline-atlanta/site/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120202">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="fonts/dz-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script type="module" src="js/pages/world.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main"><!--nav--><div class="wrap"><a class="brand" href="../index.html" aria-label="DEADLINE: ATLANTA home"><b>DEADLINE</b><span>ATLANTA</span></a><ul id="navlist"><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html" aria-current="page">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul><div class="play"><a class="btn sm gold" href="../game/index.html">Play now</a></div></div><!--/nav--></nav>
+<div class="site">
+
+<header class="hero page-hero">
+  <div class="bg"><img src="media/bg_world.jpg" alt="" width="1600" height="900"></div>
+  <div class="wrap">
+    <div class="kicker">World &amp; lore</div>
+    <h1>Atlanta, <em>midnight.</em></h1>
+    <p class="lede">Outerscope Records threw the release party of the decade at the foot of its Spire on Peachtree. Ten thousand people, free cans of SUPERFAN, a countdown to midnight. The countdown hit zero and so did the city.</p>
+    <nav class="toc" aria-label="On this page"><a href="#story">The night</a><a href="#outerscope">Outerscope</a><a href="#districts">The city</a><a href="#factions">Factions</a><a href="#found">Found in the streets</a><a href="#radio">Dispatch</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <svg class="torn" data-torn="#0b0404"></svg>
+  <section class="band dark" id="story">
+    <div class="wrap split" style="align-items:start">
+      <div>
+        <div class="kicker">The night</div><h2>How it went down</h2>
+        <div class="lede">
+          <p><b>7 PM.</b> The plaza fills. <span data-band>VIGIL</span>'s album <i>NO DAYLIGHT</i> drops at midnight, and Outerscope is handing out the drink from the ad: SUPERFAN, free, ten thousand cans.</p>
+          <p><b>9 PM.</b> The first ones fall down. The ones who get back up are hungry. At 9:30 the riot line holds the Spire plaza for eleven minutes.</p>
+          <p><b>11:40 PM.</b> Outerscope pulls the six drive gears out of the Spire's executive elevator. Nobody leaves the tower unless the Count says so.</p>
+          <p><b>11:52 PM.</b> Somebody authorises Operation PHOENIX. At dawn the bombers erase Atlanta.</p>
+          <p><b>Midnight.</b> You: a bike messenger with a pistol, eighteen minutes and a bite on your arm that should have killed you. It didn't. It gave you a taste for it.</p>
+        </div>
+      </div>
+      <div class="panel cut" id="mapbox"><h3>The map</h3><p class="muted">The studio's map of the city, district by district.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="outerscope">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The label</div><h2>Outerscope Records</h2></div>
+        <p>Made up from top to bottom. Any resemblance to a real record label is a coincidence the vampires would deny.</p></div>
+      <div id="labelbox"></div>
+    </div>
+  </section>
+
+  <svg class="torn" data-torn="#2a0306" data-seed="dist"></svg>
+  <section class="band blood" id="districts">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">The city</div><h2>Inside the Perimeter</h2></div>
+        <p id="distnote">Every neighborhood went down its own way.</p></div>
+      <div class="districts" id="distgrid"></div>
+    </div>
+  </section>
+  <svg class="torn down" data-torn="#2a0306" data-seed="dist2"></svg>
+
+  <section class="band" id="factions">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Factions</div><h2>Who's out there</h2></div>
+        <p>Not everything in the city wants the same thing. Most of it wants you.</p></div>
+      <div class="factions" id="facgrid"></div>
+    </div>
+  </section>
+
+  <section class="band dark" id="found">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">Found in the streets</div><h2>Things people dropped</h2></div>
+        <p>Scraps from the story bible: the things you'd find in the gutter on the way to the Spire.</p></div>
+      <div class="scraps" id="scraps"></div>
+    </div>
+  </section>
+
+  <section class="band" id="radio">
+    <div class="wrap">
+      <div class="head"><div><div class="kicker">On the radio</div><h2>Dispatch</h2></div>
+        <p>The voice in your ear all night. Nobody knows where Dispatch is broadcasting from. Nobody's asked.</p></div>
+      <div class="ticker" id="ticker" aria-label="Dispatch radio lines"></div>
+      <div class="grid g2" style="margin-top:24px" id="radiolog"></div>
+    </div>
+  </section>
+
+  <section class="band final">
+    <div class="wrap">
+      <h2>See it <span class="red">burn.</span></h2>
+      <a class="btn big gold" href="../game/index.html">Play now <span class="tri" aria-hidden="true"></span></a>
+    </div>
+  </section>
+</main>
+</div>
+<footer class="foot" id="foot"><!--foot--><div class="wrap"><div class="cols"><div><a class="brand" href="../index.html" style="display:inline-flex"><b>DEADLINE</b><span>ATLANTA</span></a><p style="margin-top:16px;max-width:38ch">Eighteen minutes until the bombers hit Atlanta at dawn. Six gears. One elevator. Free, in your browser, on our own engine.</p><a class="btn sm" href="../game/index.html">Play now</a></div><div><h4>The game</h4><ul><li><a href="how-to-play.html">How to Play</a></li><li><a href="crew.html">The Crew</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li></ul></div><div><h4>More</h4><ul><li><a href="unlockables.html">Unlocks</a></li><li><a href="world.html">World</a></li><li><a href="media.html">Media</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h4>Studio</h4><ul><li><a href="../studio/index.html">The studio</a></li><li><a href="faq.html#credits">Credits</a></li></ul></div></div><div class="legal"><span>© 2026 Crystal Frog Games · DZ engine · DZ Gothic and Inter type, no plugins, nothing tracked.</span><span>Outerscope Records, the Count and every name in DEADLINE are made up. Any resemblance to a real label is a coincidence the vampires would deny.</span></div></div><!--/foot--></footer>
+</body>
+</html>

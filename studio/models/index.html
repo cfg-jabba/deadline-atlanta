@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="dz-build" content="shipped">
+<script>/* dz storage guard */(function(){try{var k="__dz";localStorage.setItem(k,"1");localStorage.removeItem(k);}catch(e){var m={},s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};Object.defineProperty(s,"length",{get:function(){return Object.keys(m).length}});try{Object.defineProperty(window,"localStorage",{value:s,configurable:true})}catch(e2){}}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEADLINE: ATLANTA · Models</title>
+<meta name="claude:search" content="A model gallery and turntable viewer for DEADLINE: ATLANTA, rendered by the game's own WebGL2 engine at its HIGH, PS3 or RETRO quality under the game's night lighting. Pick a rider, the dead, a sheet character, a weapon, a city-kit building or an accessory, play idle, walk and attack frames, switch camera, light and quality, or line a whole group up against a height ruler. Dark blood-red early-2000s game look. Also called a model viewer, turntable, asset browser or character lineup.">
+<style>
+:root { --red:#e0141e; --gold:#ffcc33; --cyan:#77ffff; --line:#4a1818; color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: #050202; color: #eee; font: 14px/1.5 Verdana, Tahoma, sans-serif; overflow-x: clip;
+  background-image: radial-gradient(ellipse 120% 50% at 50% -10%, rgba(200,20,10,.4), rgba(0,0,0,0) 60%); }
+a { color: var(--gold); }
+h1, h2, h3, h4, .imp { font-family: Impact, "Arial Black", sans-serif; font-weight: normal; letter-spacing: 1px; margin: 0; line-height: 1.05; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-block: 14px 10px; }
+.logo { font: clamp(34px, 6vw, 56px)/.9 Impact, "Arial Black", sans-serif; color: #ff1a25; letter-spacing: 3px; transform: skew(-6deg); display: inline-block;
+  text-shadow: 3px 3px 0 #000, 0 0 24px rgba(255,40,20,.7); text-decoration: none; }
+.logo small { font-size: .42em; color: #fff; letter-spacing: 8px; text-shadow: 2px 2px 0 #000; margin-left: 10px; }
+.btn, .seg button { font: 14px Impact, "Arial Black", sans-serif; letter-spacing: 1px; color: #fff; text-decoration: none; cursor: pointer; display: inline-block;
+  background: linear-gradient(#b3121b, #5d0309); border: 2px solid #000; box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 3px 0 #000; padding: 7px 11px; text-shadow: 1px 1px 0 #000; min-height: 38px; }
+.btn:hover, .seg button:hover { background: linear-gradient(#e01a25, #7a0610); }
+.btn:active, .seg button:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 1px 0 #000; }
+.btn.gold, .seg button.on { background: linear-gradient(#ffcc33, #b37a00); color: #000; text-shadow: none; }
+.seg button:disabled { filter: grayscale(1) brightness(.45); cursor: default; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 3px; align-items: center; }
+.seg > span { font: 12px Impact, sans-serif; color: var(--gold); letter-spacing: 1px; margin-right: 3px; }
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; margin-top: 6px; }
+@media (max-width: 900px) { .stage { grid-template-columns: 1fr; } }
+.view { position: relative; background: #000; border: 2px solid #000; outline: 1px solid #5a1a1a; box-shadow: 0 10px 40px #000; }
+#gl { display: block; width: 100%; height: min(72vh, 680px); min-height: 360px; cursor: grab; touch-action: none; }
+#gl:active { cursor: grabbing; }
+#ov { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.hud { position: absolute; left: 10px; top: 8px; pointer-events: none; text-shadow: 2px 2px 0 #000; }
+.hud b { font: 34px/1 Impact, sans-serif; color: #fff; display: block; letter-spacing: 1px; }
+.hud span { font: 13px Impact, sans-serif; color: var(--gold); letter-spacing: 2px; }
+.badge { position: absolute; right: 10px; top: 10px; font: 12px Impact, sans-serif; letter-spacing: 1px; background: rgba(0,0,0,.7); border: 1px solid #5a1a1a; padding: 2px 8px; color: #f96; pointer-events: none; }
+.frame { position: absolute; left: 10px; bottom: 10px; font: 16px Impact, sans-serif; letter-spacing: 2px; color: var(--cyan); text-shadow: 2px 2px 0 #000; pointer-events: none; }
+.tip { position: absolute; right: 10px; bottom: 10px; font-size: 11px; color: #a77; text-shadow: 1px 1px 0 #000; pointer-events: none; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px 14px; padding: 10px; background: linear-gradient(#170606, #0a0202); border: 2px solid #000; border-top: 0; }
+.panel { background: rgba(14,6,6,.92); border: 2px solid #000; outline: 1px solid #5a1a1a; padding: 12px 14px; }
+.panel h2 { font-size: 30px; color: #ff2a33; text-shadow: 2px 2px 0 #000; }
+.panel .sub { color: #ccc; font-size: 12px; margin: 4px 0 8px; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; font-size: 13px; margin-top: 8px; }
+.kv b { font: 15px Impact, sans-serif; color: #fff; letter-spacing: 1px; text-align: right; font-weight: normal; }
+.pal { display: flex; gap: 2px; margin-top: 8px; height: 22px; border: 1px solid #000; }
+.pal div { flex: 1; }
+.blurb { font-style: italic; color: #fc9; font-size: 13px; margin: 8px 0 4px; } .perk { color: #7f7; font-weight: bold; font-size: 13px; }
+select { background: #100; border: 1px solid #533; color: #fff; padding: 7px; font: 16px Verdana, sans-serif; max-width: 100%; }
+h3 { font-size: 26px; color: #ff3a40; text-shadow: 2px 2px 0 #000; margin: 26px 0 4px; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+h3 small { font: 12px Verdana, sans-serif; color: #c99; letter-spacing: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; margin-top: 8px; }
+.card { background: linear-gradient(170deg, #2a1414, #0d0606 70%); border: 2px solid #000; outline: 1px solid #5a1a1a; padding: 0 0 6px; cursor: pointer; text-align: center; color: #eee; font: inherit; display: block; width: 100%; }
+.card:hover { outline-color: #f96; } .card.on { outline: 2px solid var(--gold); box-shadow: 0 0 14px rgba(255,204,51,.5); }
+.card canvas { width: 100%; aspect-ratio: 4 / 5; display: block; background: #120505; }
+.card b { display: block; font: 17px/1.1 Impact, sans-serif; letter-spacing: 1px; color: #fff; margin-top: 5px; padding: 0 4px; }
+.card span { font-size: 10px; color: #c99; display: block; padding: 0 4px; }
+.empty { padding: 18px; border: 2px dashed #3a1212; color: #c99; font-size: 13px; }
+footer { text-align: center; padding: 30px 16px 40px; font-size: 11px; color: #a77; letter-spacing: 2px; }
+#err { display: none; padding: 20px; color: #f88; }
+#thumbgl { position: fixed; left: -10000px; top: 0; width: 128px; height: 160px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="../index.html">DEADLINE<small>MODELS</small></a>
+  <div class="seg"><a class="btn" href="../index.html">◀ STUDIO</a><a class="btn" href="../museum/index.html">MUSEUM</a><a class="btn gold" href="../../game/index.html">PLAY ▶</a></div>
+</div></header>
+<main class="wrap">
+  <div class="stage">
+    <div>
+      <div class="view">
+        <canvas id="gl" aria-label="Model turntable. Drag to turn, scroll to zoom."></canvas><canvas id="ov"></canvas>
+        <div class="hud"><b id="h-name">LOADING</b><span id="h-sub">the crew</span></div>
+        <div class="badge" id="h-res">HIGH · DZ ENGINE</div>
+        <div class="frame" id="h-frame"></div>
+        <div class="tip">drag to turn · scroll to zoom · ← → next model</div>
+      </div>
+      <div class="bar">
+        <div class="seg" id="g-play"><span>FRAMES</span><button data-v="idle" class="on">IDLE</button><button data-v="walk">WALK</button><button data-v="attack">ATTACK</button><button data-v="step">STEP ▶</button></div>
+        <div class="seg" id="g-cam"><span>CAMERA</span><button data-v="spin" class="on">TURNTABLE</button><button data-v="front">FRONT</button><button data-v="side">SIDE</button><button data-v="back">BACK</button><button data-v="game">GAME CAM</button><button data-v="lineup">LINEUP</button></div>
+        <div class="seg" id="g-light"><span>LIGHT</span><button data-v="fire" class="on">FIRE BARREL</button><button data-v="moon">BLOOD MOON</button><button data-v="torch">FLASHLIGHT</button><button data-v="flat">NEUTRAL</button></div>
+        <div class="seg" id="g-res"><span>QUALITY</span><button data-v="high" class="on" title="native res, 2K shadows">HIGH</button><button data-v="ps3" title="720p HDR, bloom, shadows">PS3</button><button data-v="retro" title="the original 270p pixel look">RETRO</button><button data-v="potato" title="lowest cost">POTATO</button></div>
+        <div class="seg" id="g-opt"><span>LOOK</span><select id="variant" aria-label="Variant or fit"></select><button data-v="lord">NIGHT LORD</button><button data-v="scan" class="on">SCANLINES</button></div>
+      </div>
+    </div>
+    <aside class="panel" id="info"><h2>—</h2></aside>
+  </div>
+  <div id="err" class="panel"></div>
+  <h3>THE CREW <small>the NYC Messengers, re-homed to Atlanta</small></h3><div class="grid" id="gr-crew"></div>
+  <h3>THE DEAD <small>one mesh, recoloured and rescaled by the game for every kind</small></h3><div class="grid" id="gr-dead"></div>
+  <h3>SHEET CHARACTERS <small id="chars-note">from the character sheets, as they are modelled</small></h3><div id="gr-chars"></div>
+  <h3>THE ARSENAL <small id="weapons-note">every gun and gadget, in hand and on display</small></h3><div class="grid" id="gr-weapons"></div>
+  <h3>THE CITY KIT <small id="world-note">landmarks and street pieces, true scale</small></h3><div class="grid" id="gr-world"></div>
+  <h3 id="h-other" hidden>EVERYTHING ELSE <small>objects, the fits' accessories, and new models until they get a shelf of their own</small></h3><div id="gr-other"></div>
+  <p class="foot-note" id="total-note" style="color:#a77;font-size:12px;margin:18px 0 0"></p>
+</main>
+<footer>DZ ENGINE · .dzm MESHES · RENDERED BY THE GAME'S OWN RENDERER</footer>
+<canvas id="thumbgl" aria-hidden="true"></canvas>
+<script type="module" src="models.js"></script>
+</body>
+</html>
