@@ -108,7 +108,7 @@ export class UI {
     this.show('settings'); const st = this.eng.settings;
     $('#set-q').innerHTML = [['hd', 'HD'], ['crisp', 'MEDIUM'], ['potato', 'LOW'], ['classic', 'RETRO PIXEL']].map(([q, n]) => `<button class="${st.quality === q ? 'sel' : ''}" data-act="quality" data-arg="${q}">${n}</button>`).join('');
     $('#set-z').innerHTML = [150, 260, 380].map((q) => `<button class="${st.maxZ === q ? 'sel' : ''}" data-act="maxz" data-arg="${q}">${q}</button>`).join('');
-    $('#set-vol').value = st.vol; $('#set-shake').textContent = st.shake ? 'ON' : 'OFF'; $('#set-scan').textContent = st.scan ? 'ON' : 'OFF';
+    $('#set-vol').value = st.vol; $('#set-shake').textContent = st.shake ? 'ON' : 'OFF'; $('#set-zoom').textContent = (st.zoom || 0) <= 0.15 ? 'CLOSE' : st.zoom < 0.75 ? 'MID' : 'FAR'; $('#set-scan').textContent = st.scan ? 'ON' : 'OFF';
     if (this.keepFocus) { const el = document.querySelector(`#settings [data-act="${this.keepFocus[0]}"]${this.keepFocus[1] ? `[data-arg="${this.keepFocus[1]}"]` : ''}`); if (el) this.focus(el); this.keepFocus = null; }
   }
   act(a, arg, el, src) {
@@ -134,6 +134,7 @@ export class UI {
       case 'quality': this.cb.quality(arg); this.keepFocus = ['quality', arg]; this.settings(); break;
       case 'maxz': st.maxZ = +arg; this.eng.persist(); this.keepFocus = ['maxz', arg]; this.settings(); break;
       case 'shake': st.shake = !st.shake; this.eng.persist(); this.keepFocus = ['shake']; this.settings(); break;
+      case 'zoom': st.zoom = (st.zoom || 0) <= 0.15 ? 0.5 : st.zoom < 0.75 ? 1 : 0; this.eng.persist(); this.keepFocus = ['zoom']; this.settings(); break;   // the mouse wheel also zooms in a run
       case 'scan': st.scan = !st.scan; this.eng.R.post.scan = st.scan ? 1 : 0; this.eng.persist(); this.keepFocus = ['scan']; this.settings(); break;
       case 'how': this.howFrom = $('#pause').classList.contains('on') ? 'pause' : null; this.show('how'); break;
       case 'back':
@@ -361,14 +362,16 @@ export class UI {
     }
     c.globalAlpha = 1;
     // you are here: a bobbing chevron over the rider's head, gold on a dark outline, so the main character never gets lost in the horde
-    if (g.phase !== 'lost') { const s = R.project(p.x, py + 2.75, p.z); if (s) { const x = s[0], yy = s[1] - 6 + Math.sin(time * 4) * 3;
+    if (g.phase !== 'lost') { const s = R.project(p.x, py + 2.35, p.z); if (s) { const x = s[0], yy = s[1] - 6 + Math.sin(time * 4) * 3;
       c.lineJoin = 'round'; c.beginPath(); c.moveTo(x - 14, yy - 14); c.lineTo(x + 14, yy - 14); c.lineTo(x, yy + 5); c.closePath();
       c.shadowColor = 'rgba(255,216,74,.7)'; c.shadowBlur = 12; c.lineWidth = 5; c.strokeStyle = 'rgba(0,0,0,.85)'; c.stroke(); c.fillStyle = p.hp / g.s.hpMax < 0.25 && (this.frame >> 3) % 2 ? '#ff4a3a' : '#ffd84a'; c.fill(); c.shadowBlur = 0;
       const nm = (g.cast.nick || g.cast.name || '').toUpperCase(); c.font = FONT(15); c.textAlign = 'center'; c.lineWidth = 4; c.strokeStyle = 'rgba(0,0,0,.9)'; c.strokeText(nm, x, yy - 20); c.fillStyle = '#fff'; c.fillText(nm, x, yy - 20); } }
     // run start: the rider's name, big, so nobody watching a demo wonders who they are playing
-    if (g.t < 4 && g.phase !== 'lost') { const a = Math.min(1, g.t * 2, (4 - g.t) * 1.5); c.globalAlpha = a; c.textAlign = 'center'; c.lineWidth = 8; c.strokeStyle = 'rgba(0,0,0,.85)';
-      c.font = FONT(64); const nm = (g.cast.nick || '').toUpperCase(); c.strokeText(nm, w / 2, h * 0.36); c.fillStyle = '#fff'; c.fillText(nm, w / 2, h * 0.36);
-      if (g.cast.crew === 'opium') { c.font = FONT(20); c.lineWidth = 5; c.strokeText('OPIUM', w / 2, h * 0.36 + 34); c.fillStyle = '#ffd84a'; c.fillText('OPIUM', w / 2, h * 0.36 + 34); }
+    if (g.t < 4 && g.phase !== 'lost') { const a = Math.min(1, g.t * 2, (4 - g.t) * 1.5); c.globalAlpha = a; c.textAlign = 'center'; c.lineWidth = 5; c.strokeStyle = 'rgba(0,0,0,.85)';
+      // a lower third: PLAYING AS in gold, the name under it, the crew under that
+      const ly = h * 0.74, nm = (g.cast.nick || '').toUpperCase(); c.font = FONT(14); c.lineWidth = 4; c.strokeText('PLAYING AS', w / 2, ly - 30); c.fillStyle = '#ffd84a'; c.fillText('PLAYING AS', w / 2, ly - 30);
+      c.font = FONT(34); c.lineWidth = 5; c.strokeText(nm, w / 2, ly); c.fillStyle = '#fff'; c.fillText(nm, w / 2, ly);
+      if (g.cast.crew === 'opium') { c.font = FONT(13); c.lineWidth = 4; c.strokeText('OPIUM', w / 2, ly + 20); c.fillStyle = 'rgba(255,255,255,.7)'; c.fillText('OPIUM', w / 2, ly + 20); }
       c.globalAlpha = 1; }
     // stamina: a small wheel beside the rider, only while it is being spent
     const sf = p.stam / g.s.stamMax; this.stamA = Math.max(0, Math.min(1, (this.stamA || 0) + (sf < 0.995 ? dt * 6 : -dt * 2)));

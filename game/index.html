@@ -235,6 +235,7 @@ body.nav #cards .cardwrap.focus .card { outline: 2px solid #fff; }
   <div class="setrow"><span>Max zombies</span><div id="set-z" class="row" style="margin:0;justify-content:flex-start"></div></div>
   <div class="setrow"><span>Volume</span><input type="range" id="set-vol" min="0" max="1" step="0.05" oninput="window.__deadline.eng.A.setVol(+this.value);window.__deadline.eng.settings.vol=+this.value;window.__deadline.eng.persist()"></div>
   <div class="setrow"><span>Screen shake</span><button id="set-shake" data-act="shake"></button></div>
+  <div class="setrow"><span>Camera zoom</span><button id="set-zoom" data-act="zoom"></button></div>
   <div class="setrow"><span>Scanlines</span><button id="set-scan" data-act="scan"></button></div>
   <div class="setrow"><span>Run seed</span><input id="seed" placeholder="random"> <small style="color:var(--dim);text-transform:none;letter-spacing:0">same seed, same city</small></div>
   <div class="row"><button data-act="back" data-first>BACK</button></div></div></div>

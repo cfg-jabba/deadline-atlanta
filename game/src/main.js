@@ -15,7 +15,7 @@ const R = new Renderer(canvas), A = new Audio(), I = new Input(canvas), pad = ne
 // internal render height. HD is the default; CLASSIC is the old chunky-pixel look, kept only as an option
 const QUALITY = { potato: 360, classic: 270, crisp: 540, hd: 900 };
 const save = Object.assign({ scrip: 0, unlocked: [], wins: 0, best: 0, runs: 0, m666: false, hero: 'lonely', skin: 'street' }, JSON.parse(localStorage.getItem('deadline_save') || '{}'));
-const settings = Object.assign({ quality: 'hd', maxZ: 260, vol: 0.5, scan: false, shake: true }, JSON.parse(localStorage.getItem('deadline_settings') || '{}'));
+const settings = Object.assign({ quality: 'hd', maxZ: 260, vol: 0.5, scan: false, shake: true, zoom: 0 }, JSON.parse(localStorage.getItem('deadline_settings') || '{}'));
 if (!save.v3) { save.v3 = 1; save.hero = 'lonely'; }   // the owner: Destroy Lonely is the main character
 if (!settings.v2) { settings.v2 = 1; settings.quality = 'hd'; settings.scan = false; }   // the owner: no voxel look. Old saves move off the pixel default once.
 const eng = {
@@ -157,14 +157,28 @@ function finish(g) {
 
 // ---------------------------------------------------------------- draw
 const camS = { x: 0, z: 0, y: 0 };
+// the mouse wheel zooms the play camera (and keeps it): Settings > Camera zoom sets the same value
+let zoomSave = 0;
+canvas.addEventListener('wheel', (e) => {
+  if (!game) return;
+  e.preventDefault();
+  settings.zoom = clamp((settings.zoom || 0) + Math.sign(e.deltaY) * 0.08, 0, 1);
+  clearTimeout(zoomSave); zoomSave = setTimeout(() => eng.persist(), 400);
+}, { passive: false });
 function draw(g, dt, time) {
   const p = g.p, s = g.s, wd = g.world, roof = g.onRoof();
   // camera: high top-down, leaning toward the aim like the old GTA cams
-  let fx = p.x, fz = p.z, fy = p.y || 0, H = 14.5, D = 12, fov = 42;   // 18.8 m: close enough that the rider reads as himself
+  let fx = p.x, fz = p.z, fy = p.y || 0, H = 10.5, D = 8.5, fov = 42;
   if (game) {
+    // owner: "default it zoomed in so you can see that youre playing with destroy lonely". settings.zoom 0..1 (Settings:
+    // CLOSE / MID / FAR, or the mouse wheel in a run): 0 is 9.9 m out, the rider about a fifth of the screen tall;
+    // 1 is the old wide shot.
+    const zm = clamp(settings.zoom || 0, 0, 1);
+    H = 7.5 + 11.5 * zm; D = 6.5 + 9.5 * zm;
+    const leanMax = 2.2 + 3.8 * zm;   // close in, a smaller lean keeps him in frame
     let lx = 0, lz = 0;
-    if (I.usingPad) { const lean = I.padAimActive || I.padFire ? 4.5 : 2; lx = Math.cos(p.aim) * lean; lz = Math.sin(p.aim) * lean; }
-    else { const aim = R.unproject(I.mx, I.my, fy + 1.2); lx = (aim[0] - p.x) * 0.22; lz = (aim[1] - p.z) * 0.22; const ll = Math.hypot(lx, lz); if (ll > 6) { lx *= 6 / ll; lz *= 6 / ll; } }
+    if (I.usingPad) { const lean = (I.padAimActive || I.padFire ? 4.5 : 2) * leanMax / 6; lx = Math.cos(p.aim) * lean; lz = Math.sin(p.aim) * lean; }
+    else { const aim = R.unproject(I.mx, I.my, fy + 1.2); lx = (aim[0] - p.x) * 0.22; lz = (aim[1] - p.z) * 0.22; const ll = Math.hypot(lx, lz); if (ll > leanMax) { lx *= leanMax / ll; lz *= leanMax / ll; } }
     if (!I.isTouch) { fx += lx; fz += lz; }
     if (roof) { H = 24; D = 19; }
   } else if (['title', 'how', 'settings', 'boosters'].includes(ui.screen)) {

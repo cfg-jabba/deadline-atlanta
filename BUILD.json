@@ -1,9 +1,9 @@
 {
  "name": "DEADLINE: ATLANTA",
- "built": "2026-12-14 07:28 UTC",
- "id": "ae8d5b1f66",
+ "built": "2026-12-14 07:42 UTC",
+ "id": "61f2a751ed",
  "files": 528,
- "bytes": 23203204,
+ "bytes": 23204774,
  "models": 157,
  "pages": [
   "game/index.html",
@@ -201,7 +201,7 @@
   },
   "game": {
    "files": 300,
-   "bytes": 8749078
+   "bytes": 8750648
   },
   "site": {
    "files": 43,
@@ -231,7 +231,7 @@
   },
   {
    "file": "game/assets/models/chars/a_opium_skin.dzm",
-   "bytes": 648844
+   "bytes": 649060
   }
  ],
  "baseUrl": "https://cfg-jabba.github.io/deadline-atlanta/"
